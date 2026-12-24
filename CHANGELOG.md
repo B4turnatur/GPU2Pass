@@ -2,6 +2,19 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [5.6.1] – 2026-12-24
+
+### Changed
+- **Everything closes the same way.** Every window now closes with its button, with <kbd>Esc</kbd> or with a click next to it. If you have typed something or it is still working, a click next to it keeps it open.
+
+### Fixed
+- Messages with a button, such as the one after an update, stayed for a minute and could not be closed
+- In small windows, the timeline covered the **Done** button while cropping
+- <kbd>Esc</kbd> closed the log only in Shrink, and the guided tour only after a click into it
+- **Report error** in the diagnostic report and **Open form** in the test bench did nothing
+- Audio: the box with the saved file can be closed, and naming a preset or look can be cancelled with a button
+- The filter bar of the queue stayed open after <kbd>Esc</kbd>
+
 ## [5.6.0] – 2026-12-24
 
 ### Added
@@ -210,6 +223,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[5.6.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.1
 [5.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.0
 [5.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.5.0
 [5.4.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.4.0
