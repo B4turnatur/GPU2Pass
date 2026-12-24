@@ -112,6 +112,10 @@ Ist dein Video schon stark komprimiert, lässt sich wenig sparen. GPU2Pass behä
 
 Nimm den Bildschirm, ein Fenster oder einen Ausschnitt auf, mit PC-Ton und Mikrofon auf getrennten Spuren. Der Replay-Puffer behält die letzten 15 Sekunden bis 10 Minuten. So kannst du einen Moment auch noch sichern, wenn er schon vorbei ist. Ohne dein Zutun wird nichts aufgenommen.
 
+### Clip teilen in zwei Klicks
+
+Rechtsklick auf ein Video, **Teilen …**, dann <kbd>Strg</kbd> + <kbd>V</kbd> in Discord oder WhatsApp. GPU2Pass bringt den Clip unter die Größengrenze und sagt vorher, wie er aussehen wird. Im Spiel erledigt das eine einzige Taste mit deinem letzten Replay. Hochgeladen wird nichts.
+
 ### Die besten Momente finden
 
 <img src="images/highlights.webp" alt="Lange Aufnahme mit drei lauten Stellen, die in der Zeitleiste markiert sind" width="100%">
@@ -124,13 +128,13 @@ Wenn du magst, beschreibt ein kleines KI-Modell auf deinem eigenen PC deine Clip
 
 <img src="images/library.webp" alt="Mediathek mit zwölf Videos als große Vorschaubilder, links Ordner und Hilfen zum Aufräumen" width="100%">
 
-Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig.
+Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig. Dazu zeigt sie Clips von diesem Tag vor einem Monat oder Jahr, spielt auf Wunsch einen zufälligen und blickt auf deinen Monat oder dein Jahr zurück.
 
 ### Videoeditor
 
 <img src="images/editor.webp" alt="Der Videoeditor spielt vier Clips mit Titeln ab, darunter die Zeitleiste mit Bild- und Tonspuren." width="100%">
 
-Mehrere Bild- und Tonspuren, Titel, Übergänge, Schlüsselbilder, Masken, Verfolgen, Tempokurven und Mehrkamera. Farbkorrektur und Freistellen gehören dazu. Mit einem Klick passend für YouTube, Discord oder WhatsApp ausgeben.
+Mehrere Bild- und Tonspuren, Titel, Übergänge, Schlüsselbilder, Masken, Verfolgen, Tempokurven und Mehrkamera. Farbkorrektur und Freistellen gehören dazu. Einen Moment betonst du in zwei Klicks mit Zoom, Zeitlupe oder Standbild und passendem Ton. Mit einem Klick passend für YouTube, Discord oder WhatsApp ausgeben.
 
 ### Erst die richtige Qualität finden
 
@@ -206,16 +210,20 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Bildschirm, Fenster oder Ausschnitt in AV1, HEVC oder H.264, 15 bis 240 Bilder je Sekunde
 - PC-Ton und Mikrofon als getrennte Spuren oder nur der Ton eines Programms
 - Replay-Puffer, Marker, Zeitplan, automatisch teilen, Kamerabild
+- Eine Taste, die das Replay sichert und fertig zum Teilen macht
 
 **Mediathek und Highlights**
 - Vorschau, Suche, Sterne, Sammlungen, Notizen
+- Clips von diesem Tag aus früheren Monaten und Jahren, zufälliger Clip, alles nacheinander abspielen, Rückblick auf Monat und Jahr
 - Große und doppelte Dateien finden, umbenennen (<kbd>F2</kbd>) und einsortieren mit Rückgängig
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
 - Auf Wunsch eine KI auf deinem PC, die Clips beschreibt, sortiert und die Beschreibungen durchsuchbar macht
 
 **Verkleinern**
 - Ziel als Qualität, Prozent, Dateigröße oder Bitrate
-- Warteschlange mit Ordnern und Unterordnern, Dateien darin verschieben, kopieren und umbenennen, alles mit Rückgängig
+- Clip für Discord oder WhatsApp teilen, direkt in die Zwischenablage, auch aus dem Windows-Explorer
+- Warteschlange mit Ordnern und Unterordnern, Dateien und ganze Ordner darin verschieben und umbenennen, alles mit Rückgängig
+- Zusammenfassung am Ende, Meilensteine für den gesparten Platz
 - Überwachte Ordner mit eigenem Profil, jederzeit Pause
 - Erkennt Videos, die es schon verkleinert hat, auch nach dem Umbenennen
 - Drei Fragen, ein passender Vorschlag
@@ -251,6 +259,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Stille herausschneiden, an Szenen teilen, Kapitel für YouTube
 - Musik leiser bei Sprache, Marker im Takt, Hochkant-Fassung
 - Masken, Verpixeln mit Verfolgen, Tempokurven, Mehrkamera, Untertitel Wort für Wort
+- Momente betonen, 20 Effekttöne, farbige Emojis, Zoom im Takt
 - Frühere Stände des Projekts, auch nach einem Absturz
 
 **Ton**

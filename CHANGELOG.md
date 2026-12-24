@@ -2,6 +2,25 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [5.6.0] – 2026-12-24
+
+### Added
+- **Share in two clicks.** Right-click a video, **Share …**, then <kbd>Ctrl</kbd> + <kbd>V</kbd> in Discord or WhatsApp. GPU2Pass makes the clip fit the size limit, tells you beforehand how it will look and puts it on the clipboard. It is also in Windows Explorer, in Record, the library, Highlights and the editor. Nothing is uploaded, your original stays.
+- **Share from inside a game.** One key saves the replay, makes it small and puts it on the clipboard. If you already had the in-game keys switched on, assign this one yourself under Record.
+- **Rediscover old clips.** The library shows clips from this day a week, a month or a year ago. <kbd>U</kbd> surprises you with a random one, **Play all** plays a folder, collection or search in a row, and **Recap** looks back on a month or year.
+- **Emphasise a moment in the editor.** Zoom, slow motion, freeze frame, shake or black and white with a matching sound, in two clicks. Plus 20 sound effects, colour emojis and a zoom to the beat of your music.
+- **A summary when the queue is done**, with before, after and the biggest saving, and milestones for the total space you saved.
+- **More for folders and files.** Paste videos from Windows Explorer with <kbd>Ctrl</kbd> + <kbd>V</kbd>, rename or move whole folders, even to another drive, and rename several files at once with <kbd>F2</kbd>. All with undo.
+- Tips on the start page, which you can switch off
+- AI control can get a clip ready to send
+
+### Fixed
+- After renaming or moving a recording, its Highlights results and AI descriptions were gone. They now stay with it, and Audio and Tools follow the new name too.
+- Editor: beat markers drifted away from the music when a freeze frame or slow motion was added before them
+- Library: the setting to play the next video afterwards was not remembered
+- Messages could stop appearing after renaming files in the library
+- A few hints in text fields stayed German in the English version
+
 ## [5.5.0] – 2026-12-24
 
 ### Added
@@ -191,6 +210,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[5.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.0
 [5.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.5.0
 [5.4.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.4.0
 [5.3.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.1

@@ -112,6 +112,10 @@ If your video is already heavily compressed, there is little to save. GPU2Pass c
 
 Record the screen, a window or a region, with PC sound and microphone on separate tracks. The replay buffer keeps the last 15 seconds to 10 minutes, so you can save a moment after it happened. Nothing is recorded until you start it.
 
+### Share a clip in two clicks
+
+Right-click a video, press **Share …**, then <kbd>Ctrl</kbd> + <kbd>V</kbd> in Discord or WhatsApp. GPU2Pass makes it fit the size limit and tells you beforehand how it will look. In a game, one key does all of it with your last replay. Nothing is uploaded.
+
 ### Find the best moments
 
 <img src="images/highlights.webp" alt="A long recording with three loud moments marked on the timeline" width="100%">
@@ -124,13 +128,13 @@ If you like, a small AI model on your own PC describes your clips and puts the b
 
 <img src="images/library.webp" alt="Library with twelve videos as large thumbnails, folders and tidy-up tools on the left" width="100%">
 
-The library shows your folders with previews, search, stars and collections. It finds the largest files and duplicates, and renames or sorts files with a preview and undo.
+The library shows your folders with previews, search, stars and collections. It finds the largest files and duplicates, and renames or sorts files with a preview and undo. It also brings back clips from this day a month or a year ago, plays a random one, and looks back on your month or year.
 
 ### Video editor
 
 <img src="images/editor.webp" alt="The video editor plays four clips with titles above a timeline with video and audio tracks." width="100%">
 
-Multiple video and audio tracks, titles, transitions, keyframes, masks, motion tracking, speed curves and multicam. Colour correction and keying are included. Export for YouTube, Discord or WhatsApp with one click.
+Multiple video and audio tracks, titles, transitions, keyframes, masks, motion tracking, speed curves and multicam. Colour correction and keying are included. Emphasise a moment with a zoom, slow motion or freeze frame and a matching sound in two clicks. Export for YouTube, Discord or WhatsApp with one click.
 
 ### Find the right quality first
 
@@ -204,16 +208,20 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Screen, window or region in AV1, HEVC or H.264, 15 to 240 frames per second
 - PC sound and microphone as separate tracks, or the sound of a single program
 - Replay buffer, markers, schedule, automatic splitting, camera picture
+- One key to save the replay and get it ready to share
 
 **Library and highlights**
 - Previews, search, stars, collections, notes
+- Clips from this day in earlier months and years, random clip, play all in a row, monthly and yearly recap
 - Find large files and duplicates, rename (<kbd>F2</kbd>) and sort with undo
 - Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
 - Optional AI on your own PC that describes clips, ranks them and lets you search the descriptions
 
 **Shrinking**
 - Target by quality, percentage, file size or bitrate
-- Queue with folders and subfolders, move, copy and rename files in it, all with undo
+- Share a clip for Discord or WhatsApp, straight to the clipboard, also from Windows Explorer
+- Queue with folders and subfolders, move, copy and rename files and whole folders in it, all with undo
+- Summary when the queue is done, milestones for the space you saved
 - Watched folders with their own profile, pause at any time
 - Recognises videos it has already shrunk, even after renaming
 - Three questions, one fitting suggestion
@@ -249,6 +257,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Cut out silence, split at scenes, chapters for YouTube
 - Quieter music during speech, markers on the beat, vertical version
 - Masks, blurring with tracking, speed curves, multicam, word-by-word subtitles
+- Emphasise a moment, 20 sound effects, colour emojis, zoom to the beat
 - Earlier versions of your project, also after a crash
 
 **Audio**

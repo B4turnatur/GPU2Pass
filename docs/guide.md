@@ -2,7 +2,7 @@
 
 [Back to the project page](../README.md) · [Troubleshooting](troubleshooting.md) · [Benchmarks](benchmarks.md)
 
-**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
+**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
 
 The bar on the left switches between the workspaces. The start page offers a card for every common job, and you can drop a video straight onto it. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
 
@@ -65,12 +65,28 @@ Click a finished file and press **Compare**, or press <kbd>V</kbd>.
 
 In the difference view, black means identical. Faint outlines along edges are normal for compressed video.
 
+## Share a clip
+
+1. Right-click a video and press **Share …**. You can also drop a video onto **For sharing** on the start page.
+2. Pick where it goes, for example Discord with 10 or 20 MB, and which part: all of it, the last 15, 30 or 60 seconds, or drag the handles.
+3. Press **Share**, then <kbd>Ctrl</kbd> + <kbd>V</kbd> in Discord or WhatsApp.
+
+- The window says beforehand how the clip will look. If it would get blurry, it suggests a shorter part.
+- A video that already fits is not encoded again.
+- Shared files are saved in `Videos\GPU2Pass\Shared` (`Geteilt` on a German Windows). Your original stays as it is, and nothing is uploaded.
+- In Highlights, <kbd>T</kbd> shares exactly the selected moment.
+- **From a game:** switch on **In-game keys** and the replay buffer under Record, then press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F6</kbd>. The progress is shown at the edge of the screen.
+- **From Windows Explorer:** switch on **Offer in Explorer** in the settings, then right-click a video and choose **Share with GPU2Pass**.
+
 ## Whole folders
 
 - Drag a folder into the queue. It stays a folder: click to fold it, double-click to go in, <kbd>Backspace</kbd> goes back. Videos that GPU2Pass has already shrunk are skipped.
 - Right-click a folder to process only this one, skip it, sort it or give all its files a profile.
 - The button next to **⋯** opens the **large list** with columns you can sort. <kbd>Esc</kbd> closes it.
 - Drag files onto a folder to move them, hold <kbd>Ctrl</kbd> to copy. <kbd>F5</kbd> looks for new files.
+- Copy videos or folders in Windows Explorer and press <kbd>Ctrl</kbd> + <kbd>V</kbd> to add them to the queue.
+- **Rename folder …** and **Move folder to …** in a folder's right-click menu change the folder on your drive, with everything in it. This works across drives too: the old folder goes only after everything has been copied and compared.
+- When the queue is done, a summary shows what you saved. Switch it off under **Settings → Notifications**.
 - <kbd>Del</kbd> only takes files off the list. <kbd>Ctrl</kbd> + <kbd>Del</kbd> puts the file itself into the recycle bin and always asks first. <kbd>Ctrl</kbd> + <kbd>Z</kbd> brings both back.
 - **Settings → Queue** can skip small or already efficient files and decides what happens at the end, for example shutting down the PC.
 - **Settings → Watch folders** adds new videos automatically while the app is open.
@@ -80,7 +96,7 @@ In the difference view, black means identical. Faint outlines along edges are no
 - Right-click a file for **several versions**, for example one for the archive and one for Discord.
 - **Settings → Hours and pauses** lets the queue run only at night and pauses it for games, on battery or when the card gets hot.
 - After a crash or power cut, GPU2Pass offers to carry on at the next start.
-- <kbd>F2</kbd> renames the selected video file itself. It also works in the editor, in Record and in the library.
+- <kbd>F2</kbd> renames the selected video file itself. It also works in the editor, in Record and in the library. With several files selected, you rename them all with a pattern and a preview.
 - Select several files with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click. The right mouse button shows everything you can do with them.
 
 ## Keep or replace originals
@@ -112,6 +128,10 @@ Finished videos carry a small signature, so GPU2Pass recognises them later, even
 4. Press **Export …** and pick a preset.
 
 Right-click a clip to **cut out silence** or **split at scenes**. The project menu turns your markers into **chapters for YouTube**.
+
+**Emphasise a moment:** put the playhead on it and press <kbd>E</kbd> or **Emphasise** above the timeline. Pick zoom, slow motion, freeze frame, shake or black and white, with or without sound. One <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes it, and you can still change every part.
+
+**Extras** on the left holds 20 sound effects and emojis. For a zoom on every beat, select the clip with the music, press **Find the beat …**, then **Zoom to the beat …**.
 
 **YouTube – best quality** makes large files on purpose. For small ones choose **Small and good – AV1**.
 
@@ -157,6 +177,11 @@ While you record, a running queue pauses and continues afterwards. HDR screens a
 ## Library
 
 Add folders with **Add folder**. Double-click plays a video, <kbd>1</kbd> to <kbd>5</kbd> gives stars, <kbd>F2</kbd> renames, <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes the last file action. **Tidy up** on the left finds the largest files, duplicates and broken videos. Deleted files go to the recycle bin.
+
+- **On this day** at the top shows clips from a week, a month or a year ago, if there are any.
+- <kbd>U</kbd> plays a random clip, preferably a good one you haven't watched in a while.
+- **Play all** plays everything you see in a row, <kbd>S</kbd> shuffles.
+- **Recap** on the left sums up a month or a year and can hand the best clips to Highlights or the editor. Stars improve the selection.
 
 ## Highlights
 
