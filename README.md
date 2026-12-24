@@ -116,7 +116,9 @@ Record the screen, a window or a region, with PC sound and microphone on separat
 
 <img src="images/highlights.webp" alt="A long recording with three loud moments marked on the timeline" width="100%">
 
-Highlights goes through long recordings and marks loud and lively moments. Keep or discard each one, then save them as clips, put them in the queue or build a film cut to the beat of your music. It works with plain measurements on your computer, without AI and without uploads.
+Highlights goes through long recordings and marks loud and lively moments. Keep or discard each one, then save them as clips, put them in the queue or build a film cut to the beat of your music. All of this happens on your computer, without uploads.
+
+If you like, a small AI model on your own PC describes your clips and puts the best ones first. It is optional and not part of the installer: one click downloads it (3.4 GB), one click removes it. It can be wrong, so it marks its guesses.
 
 ### All your videos in one place
 
@@ -207,10 +209,13 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Previews, search, stars, collections, notes
 - Find large files and duplicates, rename (<kbd>F2</kbd>) and sort with undo
 - Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
+- Optional AI on your own PC that describes clips, ranks them and lets you search the descriptions
 
 **Shrinking**
 - Target by quality, percentage, file size or bitrate
-- Whole folders, queue, pause, watched folders with their own profile
+- Queue with folders and subfolders, move, copy and rename files in it, all with undo
+- Watched folders with their own profile, pause at any time
+- Recognises videos it has already shrunk, even after renaming
 - Three questions, one fitting suggestion
 - Several versions of a file in one go
 - Work only at night, pause for games, on battery or when the card gets hot
@@ -257,6 +262,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Light, dark, black and high contrast, your own accent colour, larger text
 - Small window, custom shortcuts, statistics
 - Updates itself when you close it, or only when you ask
+- Can be operated by Claude, Codex and other AI apps from the chat, off by default
 - Custom profiles, undo, history that exports to Excel
 - Diagnostic report without names and paths for bug reports
 
@@ -269,7 +275,12 @@ Stabilisation, text overlays, burned-in subtitles and WebP also need a full ffmp
 <details>
 <summary><b>Are my videos uploaded anywhere?</b></summary>
 <br>
-No. Encoding and measuring run entirely on your computer. The app goes online for one thing only: updates. Once a day at most, it asks GitHub for the latest version, downloads it if there is one and installs it when you close the app. You can switch that off under Settings → Updates and about.
+No. Encoding and measuring run entirely on your computer. The app itself goes online for two things only:
+
+- **Updates.** Once a day at most, it asks GitHub for the latest version, downloads it if there is one and installs it when you close the app. You can switch that off under Settings → Updates and about.
+- **The optional AI for Highlights.** Only if you click install, it downloads the model from Hugging Face and GitHub. After that it works without internet.
+
+If you switch on AI control and connect an app such as Claude or Codex, that app sees file names and details of your videos. When it looks into a video, single pictures go to its provider. AI control is off by default.
 </details>
 
 <details>

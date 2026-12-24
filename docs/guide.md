@@ -2,7 +2,7 @@
 
 [Back to the project page](../README.md) · [Troubleshooting](troubleshooting.md) · [Benchmarks](benchmarks.md)
 
-**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
+**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
 
 The bar on the left switches between the workspaces. The start page offers a card for every common job, and you can drop a video straight onto it. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
 
@@ -67,7 +67,11 @@ In the difference view, black means identical. Faint outlines along edges are no
 
 ## Whole folders
 
-- Drag a folder into the queue. Files that GPU2Pass made earlier are skipped.
+- Drag a folder into the queue. It stays a folder: click to fold it, double-click to go in, <kbd>Backspace</kbd> goes back. Videos that GPU2Pass has already shrunk are skipped.
+- Right-click a folder to process only this one, skip it, sort it or give all its files a profile.
+- The button next to **⋯** opens the **large list** with columns you can sort. <kbd>Esc</kbd> closes it.
+- Drag files onto a folder to move them, hold <kbd>Ctrl</kbd> to copy. <kbd>F5</kbd> looks for new files.
+- <kbd>Del</kbd> only takes files off the list. <kbd>Ctrl</kbd> + <kbd>Del</kbd> puts the file itself into the recycle bin and always asks first. <kbd>Ctrl</kbd> + <kbd>Z</kbd> brings both back.
 - **Settings → Queue** can skip small or already efficient files and decides what happens at the end, for example shutting down the PC.
 - **Settings → Watch folders** adds new videos automatically while the app is open.
 - **Settings → Queue → Rules for new files** picks a profile automatically, for example for everything from 1440p up.
@@ -90,6 +94,15 @@ Originals are never touched unless you ask for it. Under **Output** you can set:
 
 > [!WARNING]
 > Watched folders run without questions, even with direct deletion switched on.
+
+## Signature
+
+Finished videos carry a small signature, so GPU2Pass recognises them later, even after renaming or on another PC. In the library they have a badge and their own filter.
+
+- It holds the version, date, format, quality and the size before, never names or paths.
+- Switch it off under **Output → More about the output**.
+- For older videos, press <kbd>Ctrl</kbd> + <kbd>K</kbd> and search for **Sign existing videos**. Picture and sound stay exactly the same.
+- It prevents mix-ups. It is not proof against deliberate forgery.
 
 ## Video editor
 
@@ -152,6 +165,24 @@ Add folders with **Add folder**. Double-click plays a video, <kbd>1</kbd> to <kb
 3. Save them as separate files, as one file or as chapters, or open them in the editor.
 
 Under **Custom search** you teach GPU2Pass a sound or a sign on the screen, for example a victory message. It then finds it in other recordings too. Expect some false hits, so look through the list before you save.
+
+**Watch with AI (optional):** A small AI model on your own PC describes your clips and puts the best ones first.
+
+1. Press **Install AI** in Highlights or under **Settings → AI for Highlights**. It downloads 3.4 GB once. You can cancel and carry on later, and remove it again on the same settings page.
+2. Type what you are looking for, for example *only wins*, or leave the field empty.
+3. Press **Watch all**. Every clip gets a title, a sentence and a score, and you can search the descriptions.
+
+It needs an NVIDIA card with about 5 GB of free video memory, so close games first. It reads large on-screen text well and guesses more often with everything else. It doesn't hear sound, but a loud reaction on a separate microphone track moves a clip up.
+
+## AI control
+
+Claude, Codex, Antigravity, Gemini CLI, LM Studio, Cursor and other apps that support MCP can operate GPU2Pass for you.
+
+1. Open **Settings → AI control** and press **Connect** next to your app. For other apps, copy the entry shown there.
+2. Restart that app once.
+3. Ask in the chat, for example: *Make yesterday's clips smaller than 50 MB.*
+
+By default, GPU2Pass asks you in its own window before it deletes, replaces or overwrites anything. The connected app sees file names and details of your videos. When it looks into a video, single pictures go to its provider, unless the AI runs on your PC.
 
 ## Settings and updates
 

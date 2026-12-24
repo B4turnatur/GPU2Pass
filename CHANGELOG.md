@@ -2,6 +2,18 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [5.5.0] – 2026-12-24
+
+### Added
+- **Folders in the queue.** Drop in a folder and it stays a folder, with subfolders you can fold. Open it with a double-click, sort by columns in the new large list, and move, copy or rename files or put them in the recycle bin, all with undo. <kbd>Del</kbd> still only takes a file off the list.
+- **GPU2Pass recognises its own videos.** Finished videos carry a small signature with date, quality and the size before. They get a badge, even after renaming or on another PC, and are left out when you add a whole folder. It holds no names or paths and can be switched off under Output. Older videos can be signed afterwards without encoding them again.
+- **Watch with AI in Highlights (optional).** A small AI model on your own PC describes your clips and puts the best ones first. It is not part of the installer: one click downloads it (3.4 GB), one click removes it. Needs an NVIDIA card with about 5 GB of free video memory. Your videos never leave your PC. It can be wrong, so guesses are marked.
+- **Loud reactions count.** If you get loud on the microphone, the clip moves up when the AI watches it. This needs the microphone on its own audio track.
+- **AI control.** Claude, Codex, Antigravity, Gemini CLI, LM Studio, Cursor and other apps that support MCP can operate GPU2Pass from the chat. It is off until you switch it on under Settings → AI control. By default, GPU2Pass asks you in its window before it deletes or replaces anything.
+
+### Fixed
+- Highlights: shouts could be missed when noise suppression makes the pauses completely silent
+
 ## [5.4.0] – 2026-12-24
 
 ### Added
@@ -179,6 +191,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[5.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.5.0
 [5.4.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.4.0
 [5.3.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.1
 [5.3.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.0

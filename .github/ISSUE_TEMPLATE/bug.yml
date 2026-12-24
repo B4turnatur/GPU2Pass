@@ -19,7 +19,7 @@ body:
     attributes:
       label: GPU2Pass version
       description: Shown at the top left, next to the name
-      placeholder: 5.4.0
+      placeholder: 5.5.0
     validations: { required: true }
   - type: input
     id: gpu

@@ -116,7 +116,9 @@ Nimm den Bildschirm, ein Fenster oder einen Ausschnitt auf, mit PC-Ton und Mikro
 
 <img src="images/highlights.webp" alt="Lange Aufnahme mit drei lauten Stellen, die in der Zeitleiste markiert sind" width="100%">
 
-Highlights geht lange Aufnahmen durch und markiert laute und bewegte Stellen. Du behältst oder verwirfst sie und speicherst sie als Clips, gibst sie in die Warteschlange oder baust einen Film im Takt deiner Musik. Das sind einfache Messungen auf deinem Rechner, ohne KI und ohne Hochladen.
+Highlights geht lange Aufnahmen durch und markiert laute und bewegte Stellen. Du behältst oder verwirfst sie und speicherst sie als Clips, gibst sie in die Warteschlange oder baust einen Film im Takt deiner Musik. Das alles läuft auf deinem Rechner, ohne Hochladen.
+
+Wenn du magst, beschreibt ein kleines KI-Modell auf deinem eigenen PC deine Clips und stellt die besten nach oben. Es ist freiwillig und steckt nicht im Setup: Ein Klick lädt es (3,4 GB), ein Klick entfernt es wieder. Es kann sich irren, deshalb markiert es Vermutungen.
 
 ### Alle Videos an einem Ort
 
@@ -209,10 +211,13 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Vorschau, Suche, Sterne, Sammlungen, Notizen
 - Große und doppelte Dateien finden, umbenennen (<kbd>F2</kbd>) und einsortieren mit Rückgängig
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
+- Auf Wunsch eine KI auf deinem PC, die Clips beschreibt, sortiert und die Beschreibungen durchsuchbar macht
 
 **Verkleinern**
 - Ziel als Qualität, Prozent, Dateigröße oder Bitrate
-- Ganze Ordner, Warteschlange, Pause, überwachte Ordner mit eigenem Profil
+- Warteschlange mit Ordnern und Unterordnern, Dateien darin verschieben, kopieren und umbenennen, alles mit Rückgängig
+- Überwachte Ordner mit eigenem Profil, jederzeit Pause
+- Erkennt Videos, die es schon verkleinert hat, auch nach dem Umbenennen
 - Drei Fragen, ein passender Vorschlag
 - Mehrere Fassungen einer Datei in einem Durchgang
 - Nur nachts arbeiten, Pause bei Spiel, Akku oder heißer Karte
@@ -259,6 +264,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Hell, dunkel, schwarz und hoher Kontrast, eigene Farbe, größere Schrift
 - Kleines Fenster, eigene Tasten, Statistik
 - Aktualisiert sich beim Beenden selbst, oder nur auf Knopfdruck
+- Lässt sich von Claude, Codex und anderen KI-Programmen über den Chat bedienen, ab Werk aus
 - Eigene Profile, Rückgängig, Verlauf auch als Tabelle für Excel
 - Diagnosebericht ohne Namen und Pfade für Fehlermeldungen
 
@@ -271,7 +277,12 @@ Stabilisieren, Text im Bild, eingebrannte Untertitel und WebP brauchen zusätzli
 <details>
 <summary><b>Werden meine Videos hochgeladen?</b></summary>
 <br>
-Nein. Encodieren und Messen laufen komplett auf deinem Rechner. Ins Netz geht das Programm nur für Updates: Höchstens einmal am Tag fragt es GitHub nach der neuesten Version, lädt sie, wenn es eine gibt, und spielt sie beim Beenden ein. Abschalten kannst du das unter Einstellungen → Updates und Info.
+Nein. Encodieren und Messen laufen komplett auf deinem Rechner. Ins Netz geht das Programm selbst nur für zwei Dinge:
+
+- **Updates.** Höchstens einmal am Tag fragt es GitHub nach der neuesten Version, lädt sie, wenn es eine gibt, und spielt sie beim Beenden ein. Abschalten kannst du das unter Einstellungen → Updates und Info.
+- **Die freiwillige KI für Highlights.** Nur wenn du auf Installieren klickst, lädt es das Modell von Hugging Face und GitHub. Danach geht sie ohne Internet.
+
+Schaltest du die KI-Steuerung ein und verbindest ein Programm wie Claude oder Codex, sieht dieses Programm Dateinamen und Angaben zu deinen Videos. Schaut es in ein Video hinein, gehen einzelne Bilder an seinen Anbieter. Die KI-Steuerung ist ab Werk aus.
 </details>
 
 <details>
