@@ -207,7 +207,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 
 **Mediathek und Highlights**
 - Vorschau, Suche, Sterne, Sammlungen, Notizen
-- Große und doppelte Dateien finden, umbenennen und einsortieren mit Rückgängig
+- Große und doppelte Dateien finden, umbenennen (<kbd>F2</kbd>) und einsortieren mit Rückgängig
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
 
 **Verkleinern**

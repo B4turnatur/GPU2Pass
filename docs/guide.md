@@ -76,6 +76,7 @@ In the difference view, black means identical. Faint outlines along edges are no
 - Right-click a file for **several versions**, for example one for the archive and one for Discord.
 - **Settings → Hours and pauses** lets the queue run only at night and pauses it for games, on battery or when the card gets hot.
 - After a crash or power cut, GPU2Pass offers to carry on at the next start.
+- <kbd>F2</kbd> renames the selected video file itself. It also works in the editor, in Record and in the library.
 - Select several files with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click. The right mouse button shows everything you can do with them.
 
 ## Keep or replace originals
@@ -176,6 +177,7 @@ This works from 5.2.0 on. If you have an older version, run the new installer on
 | <kbd>M</kbd>, <kbd>+</kbd> / <kbd>-</kbd> | sound on or off, louder or quieter |
 | <kbd>P</kbd> | preview encode from the playhead |
 | <kbd>V</kbd> | compare with the original |
+| <kbd>F2</kbd> | rename the file |
 | <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd> | undo or redo |
 | <kbd>Ctrl</kbd> + <kbd>1</kbd> to <kbd>9</kbd> | switch workspace, <kbd>0</kbd> opens the start page |
 | <kbd>Ctrl</kbd> + <kbd>,</kbd> | settings |

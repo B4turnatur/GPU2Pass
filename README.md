@@ -205,7 +205,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 
 **Library and highlights**
 - Previews, search, stars, collections, notes
-- Find large files and duplicates, rename and sort with undo
+- Find large files and duplicates, rename (<kbd>F2</kbd>) and sort with undo
 - Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
 
 **Shrinking**

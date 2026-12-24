@@ -2,6 +2,14 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [5.4.0] – 2026-12-24
+
+### Added
+- **Rename videos with <kbd>F2</kbd>** in Shrink, the editor and Record, not only in the library. The file itself gets the new name, so it also shows in Explorer. In Shrink and the editor, subtitles with the same name come along and there is an undo button. Cuts and settings stay, and existing files are never overwritten.
+
+### Fixed
+- Library: after renaming a video that was also in the queue or in the open editor project, the preview, history and project could still look for the old name
+
 ## [5.3.1] – 2026-12-24
 
 ### Changed
@@ -171,6 +179,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[5.4.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.4.0
 [5.3.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.1
 [5.3.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.0
 [5.2.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.2.1
