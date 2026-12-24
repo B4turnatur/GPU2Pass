@@ -1,0 +1,9 @@
+name: Feature request
+description: A wish for GPU2Pass (English or German)
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What is missing, and what would it help you with?
+    validations: { required: true }

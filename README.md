@@ -1,0 +1,304 @@
+<div align="center">
+
+<img src="images/banner.png" alt="GPU2Pass: Big videos. Small files. Next to it the app window with queue, preview and timeline." width="100%">
+
+<br><br>
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1c1c1c?style=flat-square)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-NVENC-a8e85a?style=flat-square)
+![Formats](https://img.shields.io/badge/AV1-HEVC%20%7C%20H.264-1c1c1c?style=flat-square)
+[![Version](https://img.shields.io/github/v/release/B4turnatur/GPU2Pass?style=flat-square&label=Version&color=a8e85a)](https://github.com/B4turnatur/GPU2Pass/releases/latest)
+
+<a href="https://github.com/B4turnatur/GPU2Pass/releases/latest/download/GPU2Pass-Setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-a8e85a?style=for-the-badge" alt="Download for Windows" height="38"></a>
+
+**English** · [Deutsch](README.de.md)
+
+[Get started](#get-started) · [Speed](#much-faster-than-the-cpu) · [Features](#features) · [Guide](docs/guide.md) · [Questions](#questions)
+
+</div>
+
+GPU2Pass makes big videos small on your NVIDIA graphics card, **without visible loss**. It takes a fraction of the time that 2-pass encoding on the CPU needs, and you see the measured quality of every result.
+
+<img src="images/shrink.webp" alt="Four videos are encoded one after another. Progress and saved space grow; in the end 378.6 MB became 56.3 MB." width="100%">
+
+<sub>Four 1440p clips, 379 MB in, 56 MB out. Real recording of the app at normal speed.</sub>
+
+## Get started
+
+1. Download and run **[GPU2Pass-Setup.exe](https://github.com/B4turnatur/GPU2Pass/releases/latest/download/GPU2Pass-Setup.exe)**. It contains everything and needs no admin rights.
+2. Drag your videos into the window.
+3. Press **Start**. The small file appears next to the original, which stays untouched.
+
+GPU2Pass is free to use and runs on Windows 10 and 11 (64-bit) with NVIDIA driver 610 or newer.
+
+| Graphics card | AV1 | HEVC | H.264 | Status |
+|---|:-:|:-:|:-:|---|
+| GeForce RTX 50 | ✅ | ✅ | ✅ | RTX 5070 Ti tested |
+| GeForce RTX 40 | ✅ | ✅ | ✅ | not tested yet |
+| GeForce RTX 30, RTX 20, GTX 16 | – | ✅ | ✅ | not tested yet |
+| GeForce GTX 10 and older | – | – | – | no driver 610 available |
+
+Do you have a card that isn't tested yet? A short [report](../../issues/new?template=graphics-card.yml) helps a lot, also when everything works.
+
+> [!NOTE]
+> The installer is not signed yet, so Windows may show a warning. The [release page](https://github.com/B4turnatur/GPU2Pass/releases/latest) has the checksum, and [this is how you compare it](docs/troubleshooting.md#installing).
+
+## Much faster than the CPU
+
+<img src="images/speed.webp" alt="Race between 2-pass encoding on the CPU and GPU2Pass for 60 seconds of 1440p60 video. HEVC 149.9 against 6.9 seconds, AV1 114.5 against 7.6, H.264 33.1 against 8.0." width="100%">
+
+Quality comparable to 2-pass encoding on the CPU in a fraction of the time, and the weak spots are better protected:
+
+| 60 s of 1440p60 | Time | File size | Average VMAF | Weakest second | Seconds below 90 |
+|---|--:|--:|--:|--:|--:|
+| **GPU2Pass, HEVC** | **6.9 s** | 123.6 MB | **94.4** | **91.3** | **0** |
+| x265 medium, 2-pass | 149.9 s | **115.8 MB** | 93.7 | 86.2 | 7 |
+| **GPU2Pass, AV1** | **7.6 s** | **94.2 MB** | 93.8 | **90.2** | **0** |
+| SVT-AV1 preset 6, 2-pass | 114.5 s | 95.9 MB | **94.4** | 86.8 | 7 |
+| **GPU2Pass, H.264** | **8.0 s** | 151.1 MB | 94.4 | **91.9** | **0** |
+| x264 medium, 2-pass | 33.1 s | **149.9 MB** | **94.6** | 89.3 | 2 |
+
+<sub>One clip, RTX 5070 Ti against Ryzen 9 9950X. [How this was measured](docs/benchmarks.md#gpu2pass-and-2-pass-encoding-on-the-cpu)</sub>
+
+On an RTX 5070 Ti, GPU2Pass reaches about 13× real time at 1080p60, 10× at 1440p60 and 5× to 7× at 4K60 ([all figures](docs/benchmarks.md#speed-by-resolution)).
+
+[VMAF](https://github.com/Netflix/vmaf) is a measurement method by Netflix. It estimates how good a picture looks to people, on a scale up to 100.
+
+## See the difference, or don't
+
+<img src="images/compare.webp" alt="A slider moves across the enlarged picture. Left the original with 98.2 MB, right the result with 18.3 MB. No difference is visible." width="100%">
+
+The built-in comparison shows original and result frame by frame. Left 98.2 MB, right 18.3 MB. If you don't trust your eyes, switch to the difference view: everything black is identical.
+
+## Why not just encode normally?
+
+All three methods ran on the same graphics card with the same AV1 encoder.
+
+<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 381 MB, GPU2Pass 226 MB; the original was 1,208 MB." width="100%">
+
+| Method | Size | Time | Average VMAF | Weakest second | Seconds below 90 |
+|---|--:|--:|--:|--:|--:|
+| **GPU2Pass Turbo, target 93** | 226 MB | **14.6 s** | 93.7 | **90.2** | **0** |
+| Fixed quality level (CQ 38.5) | 228 MB | 51.7 s | **94.3** | 87.1 | 13 |
+| Fixed bitrate (VBR) | **222 MB** | 51.5 s | 92.9 | 80.8 | 41 |
+| Fixed bitrate, 1.75× as high | 381 MB | 51.4 s | 96.8 | 90.5 | 0 |
+
+On average, the fixed quality level is even slightly ahead. But it leaves 13 seconds that look noticeably weaker, GPU2Pass leaves none.
+
+If your video is already heavily compressed, there is little to save. GPU2Pass can keep only results that are smaller than the original.
+
+<sub>One clip with 162 seconds. With very uniform recordings the gap is smaller. [How this was measured](docs/benchmarks.md#gpu2pass-fixed-quality-and-fixed-bitrate)</sub>
+
+### What about other tools?
+
+| | GPU2Pass | [HandBrake](https://handbrake.fr) | [ab-av1](https://github.com/alexheretic/ab-av1) | [Av1an](https://github.com/rust-av/Av1an) | [sptenc](https://github.com/hekmon/sptenc) |
+|---|:-:|:-:|:-:|:-:|:-:|
+| You set a quality target that is actually measured | ✅ | – | ✅ | ✅ | ✅ |
+| Encodes on the graphics card | ✅ | ✅ | ✅ | – | ✅ |
+| Window instead of command line | ✅ | ✅ | – | Terminal | – |
+| Multi-track video editor | ✅ | – | – | – | – |
+| Works without an NVIDIA card | – | ✅ | ✅ | ✅ | ✅ |
+| Open source | – | ✅ | ✅ | ✅ | ✅ |
+
+<sub>As of December 2026. "–" means: not described in the tool's documentation. Something out of date? Please open an issue.</sub>
+
+## Features
+
+<img src="images/start.webp" alt="Start page with eight ways to begin, from shrinking a video to finding the best moments" width="100%">
+
+### Record your screen
+
+<img src="images/record.webp" alt="A running recording with levels for PC sound and microphone, replay buffer and recent recordings" width="100%">
+
+Record the screen, a window or a region, with PC sound and microphone on separate tracks. The replay buffer keeps the last 15 seconds to 10 minutes, so you can save a moment after it happened. Nothing is recorded until you start it.
+
+### Find the best moments
+
+<img src="images/highlights.webp" alt="A long recording with three loud moments marked on the timeline" width="100%">
+
+Highlights goes through long recordings and marks loud and lively moments. Keep or discard each one, then save them as clips, put them in the queue or build a film cut to the beat of your music. It works with plain measurements on your computer, without AI and without uploads.
+
+### All your videos in one place
+
+<img src="images/library.webp" alt="Library with twelve videos as large thumbnails, folders and tidy-up tools on the left" width="100%">
+
+The library shows your folders with previews, search, stars and collections. It finds the largest files and duplicates, and renames or sorts files with a preview and undo.
+
+### Video editor
+
+<img src="images/editor.webp" alt="The video editor plays four clips with titles above a timeline with video and audio tracks." width="100%">
+
+Multiple video and audio tracks, titles, transitions, keyframes, masks, motion tracking, speed curves and multicam. Colour correction and keying are included. Export for YouTube, Discord or WhatsApp with one click.
+
+### Find the right quality first
+
+<img src="images/test-bench.webp" alt="Test bench: the same video in AV1 and HEVC at three quality levels each, with estimated size, saving and measured VMAF" width="100%">
+
+The test bench shrinks a short part of your video at several quality levels. You see the estimated size and the measured quality, compare the picture, and use the level you like with one click. A blind test tells you whether you can really see the difference.
+
+### Tools for everyday video jobs
+
+<img src="images/tools.webp" alt="Tools workspace with 29 helpers, from repairing a video to converting 360-degree footage" width="100%">
+
+### Everything else you need around it
+
+<table>
+<tr>
+<td width="50%"><img src="images/color.webp" alt="Colour controls next to a night landscape with a cinema look" width="100%"></td>
+<td width="50%"><img src="images/crop.webp" alt="A portrait crop frame over a landscape video" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Colour, looks and your own LUTs with live preview</sub></td>
+<td align="center"><sub>Crop, rotate, 9:16 for shorts</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/audio.webp" alt="Audio workshop with a large waveform" width="100%"></td>
+<td width="50%"><img src="images/converter.webp" alt="Converter listing for each file what stays unchanged" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Cut audio, match loudness, remove noise</sub></td>
+<td align="center"><sub>Convert formats, lossless where possible</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/system-load.webp" alt="Live graphs for graphics card, encoder, decoder and processor while encoding" width="100%"></td>
+<td width="50%"><img src="images/export.webp" alt="Export dialog with presets for YouTube, Discord and WhatsApp" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>See live what is holding things back</sub></td>
+<td align="center"><sub>Export presets for every purpose</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/difference.webp" alt="Almost black difference picture" width="100%"></td>
+<td width="50%"><img src="images/history.webp" alt="History with four finished files and 322.3 MB saved" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Difference view: black means identical</sub></td>
+<td align="center"><sub>History with everything you saved</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/search.webp" alt="Search field listing actions and settings for the word audio" width="100%"></td>
+<td width="50%"><img src="images/light.webp" alt="The same window in the light theme" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Find every function with Ctrl + K</sub></td>
+<td align="center"><sub>Light, dark or black, in your own colour</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/settings.webp" alt="Settings with eight pages, here colours, size and spacing" width="100%"></td>
+<td width="50%"><img src="images/updates.webp" alt="Updates page with the installed version and automatic updates" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>All app settings in one place, with search</sub></td>
+<td align="center"><sub>Updates itself when you close it</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>All features</b></summary>
+
+<br>
+
+**Recording**
+- Screen, window or region in AV1, HEVC or H.264, 15 to 240 frames per second
+- PC sound and microphone as separate tracks, or the sound of a single program
+- Replay buffer, markers, schedule, automatic splitting, camera picture
+
+**Library and highlights**
+- Previews, search, stars, collections, notes
+- Find large files and duplicates, rename and sort with undo
+- Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
+
+**Shrinking**
+- Target by quality, percentage, file size or bitrate
+- Whole folders, queue, pause, watched folders with their own profile
+- Three questions, one fitting suggestion
+- Several versions of a file in one go
+- Work only at night, pause for games, on battery or when the card gets hot
+- Carries on after a crash or power cut
+- Command line and batch files
+- Quality series, blind test and graphics card test
+- Rules for new files, file names from a pattern, find duplicates
+- Start at a set time, put the PC to sleep when done
+- Compare original and result with a slider, side by side or as a difference, and save the comparison as an image
+- Bitrate graph that follows playback
+- 10-bit and HDR
+- Estimate for every video whether shrinking is worth it
+- Replace the original only if enough space was saved and the quality is right
+
+**Picture**
+- Crop by hand or by numbers, rotate, mirror, detect black bars
+- Colour controls, looks, custom LUTs, vignette, film grain
+- Pixelate areas, watermark, text, stabilisation
+- Restore old videos, colour curves, white balance, straighten fisheye and horizon
+- Upscale to 2×, 1440p or 4K with a classic method
+
+**Cutting and converting**
+- Cut without re-encoding
+- Join files, create GIF and WebP
+- MP4, MKV, MOV, WebM, TS, AVI plus MP3, M4A, Opus, FLAC and WAV
+- Change the container without quality loss, GIF with a size limit, 360-degree footage to a normal picture
+- Repair videos, edit tracks and subtitles, remove private details, split into parts
+
+**Editor**
+- Subtitles, title templates, slow zoom and pan, freeze frame, speed changes
+- Cut out silence, split at scenes, chapters for YouTube
+- Quieter music during speech, markers on the beat, vertical version
+- Masks, blurring with tracking, speed curves, multicam, word-by-word subtitles
+- Earlier versions of your project, also after a crash
+
+**Audio**
+- Presets, equaliser, de-esser, noise gate, hum removal, reverb and echo
+- Loudness for YouTube, Spotify, podcasts and TV
+- Mix the tracks of a recording, record a voice-over
+- Join songs to a mix, repair spots, audiobooks with chapters, read text aloud
+
+**Handling**
+- Search all actions and settings with <kbd>Ctrl</kbd> + <kbd>K</kbd>, built-in help with search
+- Light, dark, black and high contrast, your own accent colour, larger text
+- Small window, custom shortcuts, statistics
+- Updates itself when you close it, or only when you ask
+- Custom profiles, undo, history that exports to Excel
+- Diagnostic report without names and paths for bug reports
+
+Stabilisation, text overlays, burned-in subtitles and WebP also need a full ffmpeg on your computer.
+
+</details>
+
+## Questions
+
+<details>
+<summary><b>Are my videos uploaded anywhere?</b></summary>
+<br>
+No. Encoding and measuring run entirely on your computer. The app goes online for one thing only: updates. Once a day at most, it asks GitHub for the latest version, downloads it if there is one and installs it when you close the app. You can switch that off under Settings → Updates and about.
+</details>
+
+<details>
+<summary><b>Does it work with AMD or Intel?</b></summary>
+<br>
+No, shrinking needs the encoder of an NVIDIA card.
+</details>
+
+<details>
+<summary><b>Is the app available in English?</b></summary>
+<br>
+Yes. GPU2Pass speaks English and German and follows your Windows language. You can switch under Settings → General.
+</details>
+
+<details>
+<summary><b>Where is the source code?</b></summary>
+<br>
+GPU2Pass is not open source at the moment. A release is planned for later, without a date yet.
+</details>
+
+## Help and feedback
+
+- [User guide](docs/guide.md): every step from the first video to whole folders
+- [Troubleshooting](docs/troubleshooting.md): messages and what to do about them
+- [Changelog](CHANGELOG.md): what is new
+- [Open an issue](../../issues/new/choose): bugs, ideas and reports about your graphics card
+
+## License
+
+© 2026 B4turnatur. All rights reserved, see [LICENSE](LICENSE). Images and texts on this page may not be reused without permission. The source code of the open source parts, such as FFmpeg, is in `GPU2Pass-Third-Party-Sources.zip` on every [release page](https://github.com/B4turnatur/GPU2Pass/releases/latest).
+
+NVIDIA, NVENC and GeForce are trademarks of NVIDIA Corporation. GPU2Pass is an independent project.

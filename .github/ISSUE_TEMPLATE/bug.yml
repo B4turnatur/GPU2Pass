@@ -1,0 +1,47 @@
+name: Bug report
+description: Something is not working (English or German)
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations: { required: true }
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options: [Shrink, Editor, Audio & Format, System load, Tools, Test bench, Installer, Somewhere else]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: GPU2Pass version
+      description: Shown at the top left, next to the name
+      placeholder: 5.3.0
+    validations: { required: true }
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card and driver version
+      placeholder: RTX 4070, driver 621.47
+    validations: { required: true }
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations: { required: true }
+  - type: input
+    id: source
+    attributes:
+      label: Video that causes the problem
+      description: Format, resolution and frame rate, if it only happens with certain videos
+      placeholder: H.264, 2560×1440, 60 fps, MP4
+  - type: textarea
+    id: log
+    attributes:
+      label: Diagnostic report
+      description: In the app under Settings → Updates and about → Diagnostic report. Names and paths are already removed, please have a quick look before you paste it.
+      render: text

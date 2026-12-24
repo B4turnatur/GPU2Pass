@@ -1,0 +1,184 @@
+# User guide
+
+[Back to the project page](../README.md) · [Troubleshooting](troubleshooting.md) · [Benchmarks](benchmarks.md)
+
+**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
+
+The bar on the left switches between the workspaces. The start page offers a card for every common job, and you can drop a video straight onto it. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
+
+## Your first video
+
+1. Drag a video into the window. Folders work too.
+2. Pick the profile **Turbo 3.0 – VMAF 93, only if smaller**. It keeps the result only if it is smaller than the original.
+3. Press **Start**.
+
+The new file is saved next to the original with `.g2p` in its name, for example `clip.g2p.mkv`. The original stays as it is.
+
+Not sure about the quality? Move the playhead to a difficult spot and press **Preview**. GPU2Pass encodes a few seconds with your current settings and opens the comparison.
+
+The queue also shows a rough estimate for every file, such as *much smaller* or *hardly worth it*. The **⋯** menu above the queue sorts by expected saving or skips what is hardly worth it. A preview gives you a real measurement.
+
+## Pick a job
+
+| Job | Use it to |
+|---|---|
+| **Smart 2-Pass** | shrink a video to the quality you choose |
+| **Simple encode** | use a fixed quality, bitrate or file size, or change speed, colour, text and other picture settings |
+| **Cut only** | cut without re-encoding. It takes seconds, but the start snaps to the keyframe before it |
+| **Audio only** | save the sound as MP3, M4A, Opus, FLAC or WAV |
+| **GIF / WebP** | make a short animated picture |
+| **Join** | put all videos in the queue into one file |
+
+## Pick a target
+
+With Smart 2-Pass you choose what matters most.
+
+| Target | Good for |
+|---|---|
+| **Quality (VMAF)** | most videos. 95 is the default, 93 is smaller and still very good, 97 is for archiving |
+| **Percent** | "make it half the size" |
+| **File size** | upload limits |
+| **Bitrate** | devices or platforms with a fixed limit |
+
+**Turbo** works with the quality target and handles sources up to 4K. If Turbo can't process a file, GPU2Pass tells you why and leaves it unchanged. Pick a Smart profile for such a file, or switch Turbo off for the smallest files.
+
+**Which video format?**
+
+| Format | File size | Plays on |
+|---|---|---|
+| AV1 | smallest | current devices and browsers |
+| HEVC (H.265) | about 31% larger in our test | most TVs and phones from recent years |
+| H.264 | about 57% larger in our test | almost everything |
+
+Choose MP4 as the file type for phones and TVs.
+
+## Check the result
+
+Click a finished file and press **Compare**, or press <kbd>V</kbd>.
+
+- **Slider**, **Side by side** or **Difference** with <kbd>1</kbd>, <kbd>2</kbd> and <kbd>3</kbd>
+- Zoom with the mouse wheel, move with the right mouse button
+- <kbd>X</kbd> switches between only the original and only the result. Differences are easiest to spot that way.
+- <kbd>L</kbd> repeats four seconds around the current spot, <kbd>,</kbd> and <kbd>.</kbd> change the speed, <kbd>T</kbd> switches the sound
+- <kbd>F</kbd> or a double-click shows it in full screen
+- <kbd>Ctrl</kbd> + <kbd>S</kbd> saves the comparison as a picture
+
+In the difference view, black means identical. Faint outlines along edges are normal for compressed video.
+
+## Whole folders
+
+- Drag a folder into the queue. Files that GPU2Pass made earlier are skipped.
+- **Settings → Queue** can skip small or already efficient files and decides what happens at the end, for example shutting down the PC.
+- **Settings → Watch folders** adds new videos automatically while the app is open.
+- **Settings → Queue → Rules for new files** picks a profile automatically, for example for everything from 1440p up.
+- The **⋯** menu above the queue finds duplicate videos, saves and loads the queue, and starts it at a set time.
+- **This file only** at the top right gives a single file its own settings. It appears as soon as there are two files in the queue.
+- Right-click a file for **several versions**, for example one for the archive and one for Discord.
+- **Settings → Hours and pauses** lets the queue run only at night and pauses it for games, on battery or when the card gets hot.
+- After a crash or power cut, GPU2Pass offers to carry on at the next start.
+- Select several files with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click. The right mouse button shows everything you can do with them.
+
+## Keep or replace originals
+
+Originals are never touched unless you ask for it. Under **Output** you can set:
+
+- **Keep only if smaller**, with a minimum saving below which the result is discarded
+- **Replace original**, optionally only from a certain saving and quality. The original goes to the recycle bin.
+- If the result can't be checked or misses the quality target, the original always stays.
+- **Delete directly, skip recycle bin**. The originals are then gone for good, so the app asks first.
+
+> [!WARNING]
+> Watched folders run without questions, even with direct deletion switched on.
+
+## Video editor
+
+1. Drag clips into the timeline, or add them with **+ Files** and press **Place all**.
+2. <kbd>S</kbd> splits, <kbd>Del</kbd> removes, <kbd>Shift</kbd> + <kbd>Del</kbd> removes and closes the gap, <kbd>T</kbd> adds a title, <kbd>Ctrl</kbd> + <kbd>D</kbd> adds a transition. To close a gap, click it and press <kbd>Del</kbd>.
+3. The panel on the right has a tab each for picture, effects, audio and speed.
+4. Press **Export …** and pick a preset.
+
+Right-click a clip to **cut out silence** or **split at scenes**. The project menu turns your markers into **chapters for YouTube**.
+
+**YouTube – best quality** makes large files on purpose. For small ones choose **Small and good – AV1**.
+
+## Audio and formats
+
+**Audio workshop:** mark a part of the waveform, then <kbd>Del</kbd> removes it, <kbd>K</kbd> keeps only that part and <kbd>M</kbd> mutes it. Loudness, noise, tone and silence are on the right. Save it as an audio file or put it back into the video.
+
+**Converter:** drop files, pick the target format. The list shows for every file what is copied without loss and what has to be re-encoded.
+
+## Tools
+
+Pick a tile, drop a file, choose the settings and start. Your originals stay unchanged.
+
+| You want to | Use |
+|---|---|
+| rescue a recording that stopped early | **Repair a video** |
+| remove the location and device before sharing | **Title and private details** |
+| add or shift subtitles | **Subtitles** |
+| fix sound that is out of sync | **Swap or shift the audio track** |
+| stay below an upload limit without re-encoding | **Split into parts** |
+| post a landscape video as a Short | **Vertical with a blurred border** |
+
+An MP4 file whose index was never written can't be rescued. The app tells you so.
+
+Other helpers find stutter, edit chapters, change the container without quality loss, make a GIF with a size limit and turn 360-degree footage into a normal picture.
+
+## Test bench
+
+- **Which quality is enough for me?** shrinks a short part at several levels. Press **Compare** to look closer and **Apply** to use a level.
+- **Can I see the difference?** is a blind test. It shows original and result without labels and tells you honestly whether your answers could be luck.
+- **How fast is my graphics card?** measures your card with a generated video. The numbers are lower than with long real videos because every short run includes the start.
+
+## Record
+
+1. Choose the screen, a window or a region, and which sound to record. PC sound and microphone go to separate tracks.
+2. Press **Record**. **Marker** sets a chapter mark, **Pause** interrupts.
+3. The file is saved in `Videos\GPU2Pass` unless you pick another folder. From the list you can send it straight to Shrink, Editor, Audio or Highlights.
+
+The **replay buffer** keeps the last 15 seconds to 10 minutes on your drive until you press **Save replay**. System-wide keys are off by default. Switch them on under **In-game keys** to control recordings from inside a game.
+
+While you record, a running queue pauses and continues afterwards. HDR screens are recorded as normal pictures.
+
+## Library
+
+Add folders with **Add folder**. Double-click plays a video, <kbd>1</kbd> to <kbd>5</kbd> gives stars, <kbd>F2</kbd> renames, <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes the last file action. **Tidy up** on the left finds the largest files, duplicates and broken videos. Deleted files go to the recycle bin.
+
+## Highlights
+
+1. Drag in a recording and press **Analyse**.
+2. Go through the moments: <kbd>J</kbd> keeps, <kbd>N</kbd> discards. The slider decides how many are shown.
+3. Save them as separate files, as one file or as chapters, or open them in the editor.
+
+Under **Custom search** you teach GPU2Pass a sound or a sign on the screen, for example a victory message. It then finds it in other recordings too. Expect some false hits, so look through the list before you save.
+
+## Settings and updates
+
+The cog at the bottom left, or <kbd>Ctrl</kbd> + <kbd>,</kbd>, opens everything that applies to the whole app: language, colours, queue, working hours, notifications, watched folders and updates. Settings for a video stay on the right in Shrink.
+
+**Updates:** GPU2Pass asks GitHub for a new version once a day at most, downloads it, compares the checksum and installs it when you close the app. Your settings, queue and profiles stay. Under **Settings → Updates and about** you can update right away, be told only, or switch the automatic check off.
+
+This works from 5.2.0 on. If you have an older version, run the new installer once by hand.
+
+## Shortcuts
+
+<kbd>F1</kbd> shows all shortcuts in the app, <kbd>Ctrl</kbd> + <kbd>K</kbd> finds every action and setting.
+
+| Key | Action |
+|---|---|
+| <kbd>Space</kbd> | play or pause |
+| <kbd>←</kbd> <kbd>→</kbd> | one frame back or forward, with <kbd>Shift</kbd> one second |
+| <kbd>I</kbd> / <kbd>O</kbd> | section starts or ends here |
+| <kbd>S</kbd> | split |
+| <kbd>C</kbd> | crop, rotate, mirror |
+| <kbd>F</kbd> | full screen |
+| <kbd>L</kbd> | repeat the section |
+| <kbd>M</kbd>, <kbd>+</kbd> / <kbd>-</kbd> | sound on or off, louder or quieter |
+| <kbd>P</kbd> | preview encode from the playhead |
+| <kbd>V</kbd> | compare with the original |
+| <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Y</kbd> | undo or redo |
+| <kbd>Ctrl</kbd> + <kbd>1</kbd> to <kbd>9</kbd> | switch workspace, <kbd>0</kbd> opens the start page |
+| <kbd>Ctrl</kbd> + <kbd>,</kbd> | settings |
+| <kbd>Ctrl</kbd> + <kbd>C</kbd> | copy the finished file, ready to paste |
+| <kbd>Ctrl</kbd> + <kbd>M</kbd> | small window |
+| <kbd>Ctrl</kbd> + <kbd>H</kbd> | history |

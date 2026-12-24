@@ -1,0 +1,179 @@
+# Changelog
+
+All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
+
+## [5.3.0] – 2026-12-24
+
+A friendlier interface. Everything you know is still there.
+
+### Changed
+- **Softer look in every workspace.** Rounder switches and sliders, clearly separated sections and custom drop-down lists. The colours are the same.
+- **Shrink:** jobs are in two columns, "Also applies" is at the end of the panel, and notches on the quality slider show where the next level begins
+- **Start page:** eight cards you can click or drop videos onto
+- **Editor:** the export window is split into clear sections, tabs have icons, and the keyframe button is to the right of the value
+- **Library:** a separate button for the sort direction, active filters shown as tags, picture size at the top
+- **Record:** source and purpose are picked with large buttons, folded sections show their current value
+
+### Fixed
+- **Thoroughness** and **Thorough lookahead** could stay hidden in Simple encode after using Smart 2-Pass with Turbo
+- Editor and audio workshop: the timeline or waveform could be drawn at the wrong size when the display scaling changed while the app was open
+
+## [5.2.1] – 2026-12-24
+
+### Fixed
+- Editor: the preview could turn black for a moment when playback reached a clip with very few keyframes, mostly in MKV files. Clips are now loaded earlier. If one still isn't ready, you see a small picture of the right spot instead.
+- After switching the language, one line below the bitrate graph stayed in the old language
+
+## [5.2.0] – 2026-12-24
+
+GPU2Pass now updates itself, and every workspace is easier to read.
+
+### Added
+- **Updates inside the app.** GPU2Pass looks for a new version once a day at most, checks the download against the checksum on GitHub and installs it when you close the app. You can also update right away or switch it off.
+- **Settings** have a workspace of their own with eight pages and a search: cog at the bottom left or <kbd>Ctrl</kbd> + <kbd>,</kbd>
+- **Highlights** can analyse all recordings in one go, and every recording in the list has a shortcut there
+
+### Changed
+- **Shrink:** the panel on the right only shows what belongs to the video. The quality is shown in words, "Also applies" sums up picture, audio and output, and rarely used settings are folded away.
+- **Editor:** labelled buttons above the timeline, properties in tabs, a shorter project menu, first steps in an empty project
+- **Audio & Format:** all five parts share the same layout
+- **Record** and **Highlights:** the essentials first, everything else folded away with its current value in the heading
+- **Library, Tools, Test bench, System load:** tools sorted by task, plain questions instead of technical names, and a clear answer to "What is slowing things down?"
+- If installing over an older version fails halfway, all old files come back
+
+### Fixed
+- Editor: **Place all** in the empty timeline didn't react to the mouse
+- Search with <kbd>Ctrl</kbd> + <kbd>K</kbd> said settings were hidden when it was opened from another workspace
+- Highlights: the curve could stay zoomed in to one second
+
+## [5.1.0] – 2026-12-24
+
+### Added
+- Volume slider in the preview and the comparison, the setting is kept
+- Full screen for both with <kbd>F</kbd>, <kbd>F11</kbd> or a double-click. The controls hide while the video plays.
+- Repeat the selected section in the preview, or four seconds around a spot in the comparison
+- Comparison: slow motion down to 0.25×, sound of the original or the result, and <kbd>X</kbd> to switch between showing only the original and only the result
+
+### Fixed
+- Turbo stopped with "The process cannot access the file" (os error 32) when another program, for example a virus scanner or cloud sync, briefly held a temporary file. It now waits until the file is free.
+
+## [5.0.0] – 2026-12-24
+
+Three new workspaces, a new layout and a faster Turbo.
+
+### Added
+- **Record:** screen, window or region in AV1, HEVC or H.264. PC sound and microphone as separate tracks, replay buffer up to ten minutes, system-wide keys, markers, schedule, automatic splitting, camera picture.
+- **Library:** all videos with previews, search, stars and collections. Finds large files, duplicates and broken videos, renames and sorts with preview and undo.
+- **Highlights:** finds loud and lively moments in long recordings, your own sounds and on-screen signs. Builds a film to the beat of your music and cuts out loading screens.
+- **Queue:** three questions for a fitting profile, profiles in folders, profiles for TVs, iPhone, Android and Plex, several versions of a file in one go, working hours and automatic breaks, carrying on after a crash, watched folders with their own profile, list of replaced originals with a way back, command line and batch files
+- **Editor:** masks, blurring with tracking, speed curves, multicam, more transitions, shapes, arrows and magnifier, word-by-word subtitles, earlier versions of a project
+- **Picture:** restore old videos, colour curves, single colours, white balance, straighten fisheye and horizon, save and share looks, before and after with a slider
+- **Audio:** split long recordings, join songs to a mix, repair spots, learn noise, audiobooks with chapters, read text aloud
+- **Tools and test bench:** 14 new tools, including stutter finder, chapters, GIF with a size limit, change of container without quality loss and 360-degree footage. Blind test with moving video.
+- Start page, built-in help with search, black theme, high contrast, your own colour and larger text
+
+### Changed
+- The workspaces are now in a bar on the left. You can sort and hide them.
+- **Less waiting at the end:** about 2 instead of 14 seconds in our test with a 14 GB video
+- **Reading a video at the start** took 0.03 instead of 9 seconds for a 14 GB MP4, and about 1 instead of 10 seconds for MKV on an SSD.
+- **Faster Turbo:** whole exports ran up to 15% faster in our tests, depending on length and format, at the same size and quality.
+- Turbo never switches to Smart on its own any more. If it can't process a file, it says why and leaves the file unchanged.
+
+### Fixed
+- *Repair a video* could mix up the order of frames in files with B-frames
+- MPEG-4 video with B-frames was decoded wrongly on the graphics card
+- The comparison could show the original one frame off
+
+## [4.5.0] – 2026-12-23
+
+The biggest update so far, with two new workspaces.
+
+### Added
+- **Tools:** 15 helpers for single files. Repair a video, find dropouts, compare two videos, checksums, file details in plain words, remove private details, subtitles, swap or shift audio, arrange tracks, pictures from a video and back, several videos in one picture, vertical with a blurred border, loop and boomerang, split into parts.
+- **Test bench:** see the same part of a video at several quality levels with estimated sizes, take a blind test, or test your graphics card and copy the result for a report
+- **Queue:** rules for new files, file names from a pattern, statistics, find duplicate videos, save and load the queue, filter and group, start at a set time, keep only the start or end, copy or drag out results, overview picture, small window, custom shortcuts, put the PC to sleep when done
+- **Editor:** subtitles, title templates and animations, slow zoom and pan, freeze frame, change the speed of a marked range, quieter music during speech, markers on the beat, vertical version, adjustment layer, project templates, export several versions in a row, cut out silence, split at scenes, chapters for YouTube
+- **Audio:** presets, equaliser, de-esser, noise gate, click and hum removal, reverb and echo, stereo tools, loudness for platforms, spectrogram, track mixer, microphone recording, batch processing, tags and cover picture
+- Quality report as a single HTML file, bitrate graph as picture or table, system load as a table
+
+### Fixed
+- HEVC and H.264 files in MKV reported 62.5 instead of 60 fps, or 125 instead of 120. Only the information in the file was wrong, the pictures were fine.
+- File names were partly translated in the English editor
+
+## [4.3.0] – 2026-12-23
+
+### Added
+- Rough estimate in the queue whether shrinking a video is worth it, with sorting and skipping
+- Diagnostic report for bug reports, without names and paths. Nothing is sent.
+- **Again** button for results and errors
+- Editor: close gaps, select everything from the playhead, zoom to the selection
+- Cover pictures from videos are kept in MP3, M4A and FLAC
+
+### Changed
+- When in doubt, the original always stays: after cancelling, when the result can't be checked, when the quality target was missed or when the original was changed in the meantime
+- Main window fits screens from 1024×600 and starts maximised when space is tight
+- The start screen explains a missing card, an old driver or a card without AV1
+- The audio workshop shows its controls only when a file is open
+- The system load view needs far less processing power and shows the card GPU2Pass really uses
+
+### Fixed
+- Originals could be replaced after cancelling during the final check, or with HEVC and H.264 without Turbo when the quality target was missed
+- Folders of your own named like a GPU2Pass working folder could be deleted
+- Replacing the original failed when the output folder was on another drive, or right after adding a short clip
+- A watched folder that was briefly unreadable was treated as completely new
+- "Skip" left out missing sections when some files already existed
+- Some AVI videos became far too large with *Simple encode*
+- "Remove silence" could cut at the wrong places after switching files
+- Cover pictures became a second video track in MKV
+- Editor: mono audio was 3 dB too quiet in the export, jumping during playback had no effect, inserting a title could separate picture and sound, and ten more
+- The comparison could not be closed with the mouse in narrow windows
+
+## [4.2.0] – 2026-12-23
+
+### Added
+- Save the comparison of original and result as a picture
+- Crop by numbers, for example exactly 1920×1080
+- Export the history as a table for Excel
+- Check for a new version, only when you press the button
+
+### Changed
+- The app checks what the graphics card can really do. Cards without AV1 use HEVC automatically.
+- Turbo adapts to the available video memory
+- Clear messages when no suitable card is found or the driver is too old
+
+### Fixed
+- Encoding with very long folder paths
+- Wrong savings when the speed was changed
+- Missing scene values after a restart
+
+## [4.1.2] – 2026-12-23
+
+### Fixed
+- Two labels that were still German in the English interface
+
+## [4.1.1] – 2026-12-23
+
+### Changed
+- All file and folder names in the installer and the source package are in English
+
+## [4.1.0] – 2026-12-23
+
+First public version.
+
+- Shrinks videos to AV1, HEVC or H.264 and shows the measured quality
+- Video editor with several video and audio tracks, titles and transitions
+- Audio workshop and format converter
+- Live view of graphics card and encoder load
+- English and German interface
+
+[5.3.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.0
+[5.2.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.2.1
+[5.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.2.0
+[5.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.1.0
+[5.0.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.0.0
+[4.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v4.5.0
+[4.3.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v4.3.0
+[4.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v4.2.0
+[4.1.2]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v4.1.2
+[4.1.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v4.1.1
+[4.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v4.1.0

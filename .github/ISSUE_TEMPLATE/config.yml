@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Troubleshooting
+    url: https://github.com/B4turnatur/GPU2Pass/blob/main/docs/troubleshooting.md
+    about: Quick answers to common messages and problems
+  - name: User guide
+    url: https://github.com/B4turnatur/GPU2Pass/blob/main/docs/guide.md
+    about: How to use GPU2Pass step by step

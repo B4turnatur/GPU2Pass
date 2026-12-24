@@ -1,0 +1,43 @@
+name: Graphics card report
+description: Tell us how GPU2Pass runs on your card, good or bad (English or German)
+title: "Card report: "
+body:
+  - type: markdown
+    attributes:
+      value: "So far only an RTX 5070 Ti has been tested. Every report from another card helps, also when everything works. The app can do most of it for you: Test bench → Test graphics card, then paste the text below."
+  - type: input
+    id: gpu
+    attributes:
+      label: Graphics card and video memory
+      placeholder: RTX 3060, 12 GB
+    validations: { required: true }
+  - type: input
+    id: driver
+    attributes:
+      label: Driver version
+      placeholder: "621.47"
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: GPU2Pass version
+      placeholder: 5.3.0
+    validations: { required: true }
+  - type: dropdown
+    id: formats
+    attributes:
+      label: Which formats worked?
+      multiple: true
+      options: [AV1, HEVC, H.264, Nothing worked]
+    validations: { required: true }
+  - type: dropdown
+    id: turbo
+    attributes:
+      label: Did Turbo run?
+      options: ["Yes", "No", Not sure]
+    validations: { required: true }
+  - type: textarea
+    id: result
+    attributes:
+      label: Your result
+      description: For example resolution and length of the video, time taken, size before and after. The diagnostic report (Settings → Updates and about) helps too.

@@ -1,0 +1,14 @@
+# Only the project page belongs here
+*
+!.gitignore
+!README.md
+!README.de.md
+!LICENSE
+!CHANGELOG.md
+!docs/
+!docs/*.md
+!images/
+!images/*.webp
+!images/*.png
+!.github/
+!.github/**

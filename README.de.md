@@ -1,0 +1,306 @@
+<div align="center">
+
+<img src="images/banner-de.png" alt="GPU2Pass: Große Videos. Kleine Dateien. Daneben das Programmfenster mit Warteschlange, Vorschau und Zeitleiste." width="100%">
+
+<br><br>
+
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-1c1c1c?style=flat-square)
+![NVIDIA](https://img.shields.io/badge/NVIDIA-NVENC-a8e85a?style=flat-square)
+![Formate](https://img.shields.io/badge/AV1-HEVC%20%7C%20H.264-1c1c1c?style=flat-square)
+[![Version](https://img.shields.io/github/v/release/B4turnatur/GPU2Pass?style=flat-square&label=Version&color=a8e85a)](https://github.com/B4turnatur/GPU2Pass/releases/latest)
+
+<a href="https://github.com/B4turnatur/GPU2Pass/releases/latest/download/GPU2Pass-Setup.exe"><img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Windows-a8e85a?style=for-the-badge" alt="Download für Windows" height="38"></a>
+
+[English](README.md) · **Deutsch**
+
+[Loslegen](#loslegen) · [Tempo](#viel-schneller-als-die-cpu) · [Funktionen](#funktionen) · [Anleitung (Englisch)](docs/guide.md) · [Fragen](#fragen)
+
+</div>
+
+GPU2Pass macht große Videos auf deiner NVIDIA-Grafikkarte klein, **ohne sichtbaren Verlust**. Es braucht nur einen Bruchteil der Zeit von 2-Pass auf der CPU, und zu jedem Ergebnis siehst du die gemessene Qualität.
+
+<img src="images/shrink.webp" alt="Vier Videos laufen nacheinander durch, Fortschritt und gesparte Größe wachsen. Am Ende sind aus 378,6 MB 56,3 MB geworden." width="100%">
+
+<sub>Vier Clips in 1440p, 379 MB rein, 56 MB raus. Echte Aufnahme des Programms in normalem Tempo.</sub>
+
+## Loslegen
+
+1. **[GPU2Pass-Setup.exe](https://github.com/B4turnatur/GPU2Pass/releases/latest/download/GPU2Pass-Setup.exe)** herunterladen und starten. Es enthält alles und braucht keine Adminrechte.
+2. Videos ins Fenster ziehen.
+3. **Start** drücken. Die kleine Datei liegt danach neben dem Original, das unverändert bleibt.
+
+GPU2Pass ist kostenlos und läuft unter Windows 10 und 11 (64 Bit) mit NVIDIA-Treiber 610 oder neuer.
+
+| Grafikkarte | AV1 | HEVC | H.264 | Stand |
+|---|:-:|:-:|:-:|---|
+| GeForce RTX 50 | ✅ | ✅ | ✅ | RTX 5070 Ti getestet |
+| GeForce RTX 40 | ✅ | ✅ | ✅ | noch nicht getestet |
+| GeForce RTX 30, RTX 20, GTX 16 | – | ✅ | ✅ | noch nicht getestet |
+| GeForce GTX 10 und älter | – | – | – | kein Treiber 610 verfügbar |
+
+Du hast eine Karte, die noch nicht getestet ist? Ein kurzer [Bericht](../../issues/new?template=graphics-card.yml) hilft sehr, auch wenn alles klappt.
+
+> [!NOTE]
+> Das Setup ist noch nicht signiert, deshalb warnt Windows möglicherweise. Die Prüfsumme steht auf der [Release-Seite](https://github.com/B4turnatur/GPU2Pass/releases/latest), und [so vergleichst du sie](docs/troubleshooting.md#installing) (Englisch).
+
+## Viel schneller als die CPU
+
+<img src="images/speed-de.webp" alt="Rennen zwischen 2-Pass auf der CPU und GPU2Pass für 60 Sekunden Video in 1440p60. HEVC 149,9 gegen 6,9 Sekunden, AV1 114,5 gegen 7,6, H.264 33,1 gegen 8,0." width="100%">
+
+Vergleichbare Qualität wie 2-Pass auf der CPU in einem Bruchteil der Zeit, und die schwachen Stellen sind besser geschützt:
+
+| 60 s in 1440p60 | Zeit | Größe | VMAF im Schnitt | Schwächste Sekunde | Sekunden unter 90 |
+|---|--:|--:|--:|--:|--:|
+| **GPU2Pass, HEVC** | **6,9 s** | 123,6 MB | **94,4** | **91,3** | **0** |
+| x265 medium, 2-Pass | 149,9 s | **115,8 MB** | 93,7 | 86,2 | 7 |
+| **GPU2Pass, AV1** | **7,6 s** | **94,2 MB** | 93,8 | **90,2** | **0** |
+| SVT-AV1 Preset 6, 2-Pass | 114,5 s | 95,9 MB | **94,4** | 86,8 | 7 |
+| **GPU2Pass, H.264** | **8,0 s** | 151,1 MB | 94,4 | **91,9** | **0** |
+| x264 medium, 2-Pass | 33,1 s | **149,9 MB** | **94,6** | 89,3 | 2 |
+
+<sub>Ein einzelner Clip, RTX 5070 Ti gegen Ryzen 9 9950X. [Wie gemessen wurde](docs/benchmarks.md#gpu2pass-and-2-pass-encoding-on-the-cpu) (Englisch)</sub>
+
+Auf einer RTX 5070 Ti schafft GPU2Pass rund 13-fache Echtzeit bei 1080p60, 10-fache bei 1440p60 und 5- bis 7-fache bei 4K60 ([alle Werte](docs/benchmarks.md#speed-by-resolution), Englisch).
+
+[VMAF](https://github.com/Netflix/vmaf) ist ein Messverfahren von Netflix. Es schätzt, wie gut ein Mensch das Bild findet, auf einer Skala bis 100.
+
+## Sieh den Unterschied, oder auch nicht
+
+<img src="images/compare.webp" alt="Ein Schieber fährt über das vergrößerte Bild. Links das Original mit 98,2 MB, rechts das Ergebnis mit 18,3 MB. Ein Unterschied ist nicht zu sehen." width="100%">
+
+Der eingebaute Vergleich zeigt Original und Ergebnis Bild für Bild. Links 98,2 MB, rechts 18,3 MB. Traust du deinen Augen nicht, schalte auf die Differenz um: Was schwarz ist, ist gleich.
+
+## Warum nicht einfach normal encodieren?
+
+Alle drei Verfahren liefen auf derselben Grafikkarte mit demselben AV1-Encoder.
+
+<img src="images/comparison-de.png" alt="Bei gleicher Dateigröße liegen mit fester Bitrate 41 Sekunden unter VMAF 90, mit fester Qualitätsstufe 13, mit GPU2Pass keine. Ohne schwache Sekunde braucht feste Bitrate 381 MB, GPU2Pass 226 MB, das Original hatte 1.208 MB." width="100%">
+
+| Verfahren | Größe | Zeit | VMAF im Schnitt | Schwächste Sekunde | Sekunden unter 90 |
+|---|--:|--:|--:|--:|--:|
+| **GPU2Pass Turbo, Ziel 93** | 226 MB | **14,6 s** | 93,7 | **90,2** | **0** |
+| Feste Qualitätsstufe (CQ 38,5) | 228 MB | 51,7 s | **94,3** | 87,1 | 13 |
+| Feste Bitrate (VBR) | **222 MB** | 51,5 s | 92,9 | 80,8 | 41 |
+| Feste Bitrate, 1,75-mal so hoch | 381 MB | 51,4 s | 96,8 | 90,5 | 0 |
+
+Im Durchschnitt liegt die feste Qualitätsstufe sogar leicht vorn. Sie lässt aber 13 Sekunden übrig, die sichtbar schwächer sind, GPU2Pass keine.
+
+Ist dein Video schon stark komprimiert, lässt sich wenig sparen. GPU2Pass behält auf Wunsch nur Ergebnisse, die kleiner sind als das Original.
+
+<sub>Ein einzelner Clip mit 162 Sekunden. Bei sehr gleichförmigen Aufnahmen ist der Abstand kleiner. [Wie gemessen wurde](docs/benchmarks.md#gpu2pass-fixed-quality-and-fixed-bitrate) (Englisch)</sub>
+
+### Und andere Programme?
+
+| | GPU2Pass | [HandBrake](https://handbrake.fr) | [ab-av1](https://github.com/alexheretic/ab-av1) | [Av1an](https://github.com/rust-av/Av1an) | [sptenc](https://github.com/hekmon/sptenc) |
+|---|:-:|:-:|:-:|:-:|:-:|
+| Du gibst ein Qualitätsziel vor, das nachgemessen wird | ✅ | – | ✅ | ✅ | ✅ |
+| Encodieren auf der Grafikkarte | ✅ | ✅ | ✅ | – | ✅ |
+| Fenster statt Kommandozeile | ✅ | ✅ | – | Terminal | – |
+| Videoeditor mit mehreren Spuren | ✅ | – | – | – | – |
+| Läuft auch ohne NVIDIA-Karte | – | ✅ | ✅ | ✅ | ✅ |
+| Quelloffen | – | ✅ | ✅ | ✅ | ✅ |
+
+<sub>Stand Dezember 2026. „–“ heißt: in der Anleitung des Programms nicht beschrieben. Stimmt etwas nicht mehr? Schreib gern ein Issue.</sub>
+
+## Funktionen
+
+<img src="images/start.webp" alt="Startseite mit acht Wegen, vom Verkleinern eines Videos bis zu den besten Momenten" width="100%">
+
+### Bildschirm aufnehmen
+
+<img src="images/record.webp" alt="Laufende Aufnahme mit Pegeln für PC-Ton und Mikrofon, Replay-Puffer und letzten Aufnahmen" width="100%">
+
+Nimm den Bildschirm, ein Fenster oder einen Ausschnitt auf, mit PC-Ton und Mikrofon auf getrennten Spuren. Der Replay-Puffer behält die letzten 15 Sekunden bis 10 Minuten. So kannst du einen Moment auch noch sichern, wenn er schon vorbei ist. Ohne dein Zutun wird nichts aufgenommen.
+
+### Die besten Momente finden
+
+<img src="images/highlights.webp" alt="Lange Aufnahme mit drei lauten Stellen, die in der Zeitleiste markiert sind" width="100%">
+
+Highlights geht lange Aufnahmen durch und markiert laute und bewegte Stellen. Du behältst oder verwirfst sie und speicherst sie als Clips, gibst sie in die Warteschlange oder baust einen Film im Takt deiner Musik. Das sind einfache Messungen auf deinem Rechner, ohne KI und ohne Hochladen.
+
+### Alle Videos an einem Ort
+
+<img src="images/library.webp" alt="Mediathek mit zwölf Videos als große Vorschaubilder, links Ordner und Hilfen zum Aufräumen" width="100%">
+
+Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig.
+
+### Videoeditor
+
+<img src="images/editor.webp" alt="Der Videoeditor spielt vier Clips mit Titeln ab, darunter die Zeitleiste mit Bild- und Tonspuren." width="100%">
+
+Mehrere Bild- und Tonspuren, Titel, Übergänge, Schlüsselbilder, Masken, Verfolgen, Tempokurven und Mehrkamera. Farbkorrektur und Freistellen gehören dazu. Mit einem Klick passend für YouTube, Discord oder WhatsApp ausgeben.
+
+### Erst die richtige Qualität finden
+
+<img src="images/test-bench.webp" alt="Prüfstand: dasselbe Video in AV1 und HEVC in je drei Qualitätsstufen, mit geschätzter Größe, Ersparnis und gemessenem VMAF" width="100%">
+
+Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. Du siehst die geschätzte Größe und die gemessene Qualität, vergleichst das Bild und übernimmst die passende Stufe mit einem Klick. Ein Blindtest zeigt dir, ob du den Unterschied wirklich siehst.
+
+### Werkzeuge für den Alltag
+
+<img src="images/tools.webp" alt="Bereich Werkzeuge mit 29 Helfern, vom Reparieren eines Videos bis zum Umrechnen von 360-Grad-Aufnahmen" width="100%">
+
+<sub>Die Bilder zeigen die englische Oberfläche, das Programm gibt es auch auf Deutsch.</sub>
+
+### Und alles, was man drumherum braucht
+
+<table>
+<tr>
+<td width="50%"><img src="images/color.webp" alt="Farbregler neben einer Nachtlandschaft mit Kino-Look" width="100%"></td>
+<td width="50%"><img src="images/crop.webp" alt="Hochkant-Ausschnitt über einem Landschaftsvideo" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Farbe, Looks und eigene LUTs mit Live-Vorschau</sub></td>
+<td align="center"><sub>Zuschneiden, drehen, 9:16 für Shorts</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/audio.webp" alt="Tonwerkstatt mit großer Wellenform" width="100%"></td>
+<td width="50%"><img src="images/converter.webp" alt="Formatwandler zeigt je Datei, was unverändert bleibt" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Ton schneiden, Lautheit angleichen, Rauschen mindern</sub></td>
+<td align="center"><sub>Formate umwandeln, verlustfrei wo es geht</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/system-load.webp" alt="Live-Kurven für Grafikkarte, Encoder, Decoder und Prozessor beim Encodieren" width="100%"></td>
+<td width="50%"><img src="images/export.webp" alt="Ausgabe-Dialog mit Vorlagen für YouTube, Discord und WhatsApp" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Live sehen, was gerade bremst</sub></td>
+<td align="center"><sub>Vorlagen für jeden Zweck</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/difference.webp" alt="Fast schwarzes Differenzbild" width="100%"></td>
+<td width="50%"><img src="images/history.webp" alt="Verlauf mit vier fertigen Dateien und 322,3 MB Ersparnis" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Differenz: Schwarz heißt gleich</sub></td>
+<td align="center"><sub>Verlauf mit allem, was du gespart hast</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/search.webp" alt="Suchfeld mit Aktionen und Einstellungen zum Wort audio" width="100%"></td>
+<td width="50%"><img src="images/light-de.webp" alt="Dasselbe Fenster in der hellen Darstellung" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Jede Funktion finden mit Strg + K</sub></td>
+<td align="center"><sub>Hell, dunkel oder schwarz, in deiner Farbe</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="images/settings.webp" alt="Einstellungen mit acht Seiten, hier Farben, Größe und Abstände" width="100%"></td>
+<td width="50%"><img src="images/updates.webp" alt="Seite Updates mit installierter Version und automatischen Updates" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><sub>Alle Einstellungen an einem Ort, mit Suche</sub></td>
+<td align="center"><sub>Aktualisiert sich beim Beenden selbst</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>Alle Funktionen</b></summary>
+
+<br>
+
+**Aufnehmen**
+- Bildschirm, Fenster oder Ausschnitt in AV1, HEVC oder H.264, 15 bis 240 Bilder je Sekunde
+- PC-Ton und Mikrofon als getrennte Spuren oder nur der Ton eines Programms
+- Replay-Puffer, Marker, Zeitplan, automatisch teilen, Kamerabild
+
+**Mediathek und Highlights**
+- Vorschau, Suche, Sterne, Sammlungen, Notizen
+- Große und doppelte Dateien finden, umbenennen und einsortieren mit Rückgängig
+- Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
+
+**Verkleinern**
+- Ziel als Qualität, Prozent, Dateigröße oder Bitrate
+- Ganze Ordner, Warteschlange, Pause, überwachte Ordner mit eigenem Profil
+- Drei Fragen, ein passender Vorschlag
+- Mehrere Fassungen einer Datei in einem Durchgang
+- Nur nachts arbeiten, Pause bei Spiel, Akku oder heißer Karte
+- Macht nach Absturz oder Stromausfall weiter
+- Kommandozeile und Batch-Dateien
+- Qualitätsreihe, Blindtest und Test der Grafikkarte
+- Regeln für neue Dateien, Namen nach Muster, doppelte Videos finden
+- Start zu einer Uhrzeit, PC danach schlafen legen
+- Vergleich von Original und Ergebnis mit Schieber, nebeneinander oder als Differenz, auch als Bild speicherbar
+- Bitratenverlauf, der beim Abspielen mitläuft
+- 10 Bit und HDR
+- Schätzung je Video, ob sich das Verkleinern lohnt
+- Original erst ersetzen, wenn genug gespart wurde und die Qualität stimmt
+
+**Bild**
+- Zuschneiden von Hand oder per Zahl, drehen, spiegeln, schwarze Ränder erkennen
+- Farbregler, Looks, eigene LUTs, Vignette, Filmkorn
+- Bereiche verpixeln, Wasserzeichen, Text, Stabilisieren
+- Alte Videos aufbereiten, Farbkurven, Weißabgleich, Fischauge und Horizont begradigen
+- Hochrechnen auf 2×, 1440p oder 4K mit klassischem Verfahren
+
+**Schneiden und Umwandeln**
+- Schneiden ohne neu zu encodieren
+- Dateien zusammenfügen, GIF und WebP erstellen
+- MP4, MKV, MOV, WebM, TS, AVI sowie MP3, M4A, Opus, FLAC und WAV
+- Format wechseln ohne Verlust, GIF mit Höchstgröße, 360-Grad-Video in ein normales Bild umrechnen
+- Videos reparieren, Spuren und Untertitel bearbeiten, private Angaben entfernen, in Teile zerlegen
+
+**Editor**
+- Untertitel, Titelvorlagen, Zoomfahrten, Standbild, Tempo ändern
+- Stille herausschneiden, an Szenen teilen, Kapitel für YouTube
+- Musik leiser bei Sprache, Marker im Takt, Hochkant-Fassung
+- Masken, Verpixeln mit Verfolgen, Tempokurven, Mehrkamera, Untertitel Wort für Wort
+- Frühere Stände des Projekts, auch nach einem Absturz
+
+**Ton**
+- Voreinstellungen, Equalizer, Zischlaute, Rauschsperre, Netzbrummen, Hall und Echo
+- Lautheit für YouTube, Spotify, Podcast und Fernsehen
+- Tonspuren einer Aufnahme mischen, Kommentar aufnehmen
+- Lieder zu einem Mix verbinden, Stellen reparieren, Hörbücher mit Kapiteln, Text vorlesen lassen
+
+**Bedienung**
+- Suche über alle Aktionen und Einstellungen mit <kbd>Strg</kbd> + <kbd>K</kbd>, eingebaute Hilfe mit Suche
+- Hell, dunkel, schwarz und hoher Kontrast, eigene Farbe, größere Schrift
+- Kleines Fenster, eigene Tasten, Statistik
+- Aktualisiert sich beim Beenden selbst, oder nur auf Knopfdruck
+- Eigene Profile, Rückgängig, Verlauf auch als Tabelle für Excel
+- Diagnosebericht ohne Namen und Pfade für Fehlermeldungen
+
+Stabilisieren, Text im Bild, eingebrannte Untertitel und WebP brauchen zusätzlich ein vollständiges ffmpeg auf dem Rechner.
+
+</details>
+
+## Fragen
+
+<details>
+<summary><b>Werden meine Videos hochgeladen?</b></summary>
+<br>
+Nein. Encodieren und Messen laufen komplett auf deinem Rechner. Ins Netz geht das Programm nur für Updates: Höchstens einmal am Tag fragt es GitHub nach der neuesten Version, lädt sie, wenn es eine gibt, und spielt sie beim Beenden ein. Abschalten kannst du das unter Einstellungen → Updates und Info.
+</details>
+
+<details>
+<summary><b>Geht es mit AMD oder Intel?</b></summary>
+<br>
+Nein, das Verkleinern braucht den Encoder einer NVIDIA-Karte.
+</details>
+
+<details>
+<summary><b>Welche Sprachen gibt es?</b></summary>
+<br>
+Deutsch und Englisch. Das Programm richtet sich nach Windows, umschalten kannst du unter Einstellungen → Allgemein.
+</details>
+
+<details>
+<summary><b>Wo ist der Quellcode?</b></summary>
+<br>
+GPU2Pass ist zurzeit nicht quelloffen. Eine Veröffentlichung ist für später geplant, einen Termin gibt es noch nicht.
+</details>
+
+## Hilfe und Rückmeldung
+
+- [Anleitung](docs/guide.md): jeder Schritt vom ersten Video bis zu ganzen Ordnern (Englisch)
+- [Problemlösung](docs/troubleshooting.md): Meldungen und was dagegen hilft (Englisch)
+- [Änderungen](CHANGELOG.md): was neu ist (Englisch)
+- [Issue schreiben](../../issues/new/choose): Fehler, Ideen und Berichte zu deiner Grafikkarte, gern auf Deutsch
+
+## Lizenz
+
+© 2026 B4turnatur. Alle Rechte vorbehalten, Einzelheiten in der [LICENSE](LICENSE). Bilder und Texte dieser Seite dürfen nicht ohne Erlaubnis weiterverwendet werden. Der Quellcode der quelloffenen Teile, zum Beispiel FFmpeg, liegt als `GPU2Pass-Third-Party-Sources.zip` auf jeder [Release-Seite](https://github.com/B4turnatur/GPU2Pass/releases/latest).
+
+NVIDIA, NVENC und GeForce sind Marken der NVIDIA Corporation. GPU2Pass ist ein unabhängiges Projekt.
