@@ -2,6 +2,11 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [5.3.1] – 2026-12-24
+
+### Changed
+- Updated licence texts and source package. The app itself works exactly as before.
+
 ## [5.3.0] – 2026-12-24
 
 A friendlier interface. Everything you know is still there.
@@ -166,6 +171,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[5.3.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.1
 [5.3.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.3.0
 [5.2.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.2.1
 [5.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.2.0
