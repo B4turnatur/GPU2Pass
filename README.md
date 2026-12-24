@@ -124,11 +124,17 @@ Highlights goes through long recordings and marks loud and lively moments. Keep 
 
 If you like, a small AI model on your own PC describes your clips and puts the best ones first. It is optional and not part of the installer: one click downloads it (3.4 GB), one click removes it. It can be wrong, so it marks its guesses.
 
+### Subtitles all by themselves
+
+GPU2Pass writes down what is said in your clip and puts finished subtitles on it, word by word if you like and with a colour for every voice. Correct a misheard name once and it is right everywhere. Or cut by text: select a sentence, press <kbd>Del</kbd>, and it is gone from the film.
+
+Speech recognition is optional, runs only on your PC and needs no graphics card. One click downloads it (584 MB), one click removes it. With loud game sound or several people at once it mishears more often.
+
 ### All your videos in one place
 
 <img src="images/library.webp" alt="Library with twelve videos as large thumbnails, folders and tidy-up tools on the left" width="100%">
 
-The library shows your folders with previews, search, stars and collections. It finds the largest files and duplicates, and renames or sorts files with a preview and undo. It also brings back clips from this day a month or a year ago, plays a random one, and looks back on your month or year.
+The library shows your folders with previews, search, stars and collections. Type what happened or what was said, and one click plays the clip from exactly there. It finds the largest files and duplicates, and renames or sorts files with a preview and undo. It also brings back clips from this day a month or a year ago, plays a random one, and looks back on your month or year.
 
 ### Video editor
 
@@ -215,7 +221,8 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Clips from this day in earlier months and years, random clip, play all in a row, monthly and yearly recap
 - Find large files and duplicates, rename (<kbd>F2</kbd>) and sort with undo
 - Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
-- Optional AI on your own PC that describes clips, ranks them and lets you search the descriptions
+- Optional AI on your own PC that describes clips step by step, ranks them and can look at new ones while you are away
+- Search by content: what was seen and what was said
 
 **Shrinking**
 - Target by quality, percentage, file size or bitrate
@@ -253,7 +260,9 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Repair videos, edit tracks and subtitles, remove private details, split into parts
 
 **Editor**
-- Subtitles, title templates, slow zoom and pan, freeze frame, speed changes
+- Automatic subtitles in five looks, a colour for every voice, edit by text, cut out ums and pauses
+- Write down what is said in a video, save it as SRT, VTT or text
+- Title templates, slow zoom and pan, freeze frame, speed changes
 - Cut out silence, split at scenes, chapters for YouTube
 - Quieter music during speech, markers on the beat, vertical version
 - Masks, blurring with tracking, speed curves, multicam, word-by-word subtitles
@@ -287,7 +296,7 @@ Stabilisation, text overlays, burned-in subtitles and WebP also need a full ffmp
 No. Encoding and measuring run entirely on your computer. The app itself goes online for two things only:
 
 - **Updates.** Once a day at most, it asks GitHub for the latest version, downloads it if there is one and installs it when you close the app. You can switch that off under Settings → Updates and about.
-- **The optional AI for Highlights.** Only if you click install, it downloads the model from Hugging Face and GitHub. After that it works without internet.
+- **The optional AI for Highlights and speech recognition.** Only if you click install, GPU2Pass downloads them from Hugging Face and GitHub. After that they work without internet.
 
 If you switch on AI control and connect an app such as Claude or Codex, that app sees file names and details of your videos. When it looks into a video, single pictures go to its provider. AI control is off by default.
 </details>

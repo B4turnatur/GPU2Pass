@@ -133,6 +133,15 @@ Right-click a clip to **cut out silence** or **split at scenes**. The project me
 
 **Extras** on the left holds 20 sound effects and emojis. For a zoom on every beat, select the clip with the music, press **Find the beat …**, then **Zoom to the beat …**.
 
+**Automatic subtitles:** open **Subtitles** on the left and press **Automatic subtitles…**. Pick a look and how many people are talking. The first time, GPU2Pass asks whether to download speech recognition. Then read through once, names are often misheard:
+
+- Click a subtitle to correct it. **Next** or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> plays the following one.
+- **Replace…** corrects a word in all subtitles at once.
+- The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker below.
+- A microphone on its own track is always recognised as you. Similar voices can be mixed up.
+
+**Edit by text** next to it lists everything that is said. Select words and press <kbd>Del</kbd> to cut them out of the film. **Ums and pauses…** tidies the whole film.
+
 **YouTube – best quality** makes large files on purpose. For small ones choose **Small and good – AV1**.
 
 ## Audio and formats
@@ -178,6 +187,8 @@ While you record, a running queue pauses and continues afterwards. HDR screens a
 
 Add folders with **Add folder**. Double-click plays a video, <kbd>1</kbd> to <kbd>5</kbd> gives stars, <kbd>F2</kbd> renames, <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes the last file action. **Tidy up** on the left finds the largest files, duplicates and broken videos. Deleted files go to the recycle bin.
 
+- **Search by content:** type what happened or what was said, for example *win* or *behind you*. The matching sentence appears below the picture, and a click plays from there. The AI has to watch the clips once first: select them, right-click, **Let the AI watch**. Speech is found once you have used **Write down what is said…**.
+- **⋯ → AI in the library …** lets the AI look at new clips while nobody is using the PC. It is off until you switch it on.
 - **On this day** at the top shows clips from a week, a month or a year ago, if there are any.
 - <kbd>U</kbd> plays a random clip, preferably a good one you haven't watched in a while.
 - **Play all** plays everything you see in a row, <kbd>S</kbd> shuffles.
@@ -197,7 +208,9 @@ Under **Custom search** you teach GPU2Pass a sound or a sign on the screen, for 
 2. Type what you are looking for, for example *only wins*, or leave the field empty.
 3. Press **Watch all**. Every clip gets a title, a sentence and a score, and you can search the descriptions.
 
-It needs an NVIDIA card with about 5 GB of free video memory, so close games first. It reads large on-screen text well and guesses more often with everything else. It doesn't hear sound, but a loud reaction on a separate microphone track moves a clip up.
+It needs an NVIDIA card with about 5 GB of free video memory, so close games first. It reads large on-screen text well and guesses more often with everything else. A loud reaction on a separate microphone track moves a clip up.
+
+**What happens in the video** shows a summary and the events step by step. Click a line to jump there. With speech recognition installed, **Listen as well** adds what was said.
 
 ## AI control
 

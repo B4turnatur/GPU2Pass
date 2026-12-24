@@ -124,11 +124,17 @@ Highlights geht lange Aufnahmen durch und markiert laute und bewegte Stellen. Du
 
 Wenn du magst, beschreibt ein kleines KI-Modell auf deinem eigenen PC deine Clips und stellt die besten nach oben. Es ist freiwillig und steckt nicht im Setup: Ein Klick lädt es (3,4 GB), ein Klick entfernt es wieder. Es kann sich irren, deshalb markiert es Vermutungen.
 
+### Untertitel von selbst
+
+GPU2Pass schreibt mit, was in deinem Clip gesagt wird, und legt fertige Untertitel darauf, auf Wunsch Wort für Wort und mit einer Farbe für jede Stimme. Einen falsch verstandenen Namen verbesserst du einmal, dann stimmt er überall. Oder du schneidest am Text: Satz markieren, <kbd>Entf</kbd> drücken, und er ist aus dem Film.
+
+Die Spracherkennung ist freiwillig, läuft nur auf deinem PC und braucht keine Grafikkarte. Ein Klick lädt sie (584 MB), ein Klick entfernt sie wieder. Bei lautem Spielton oder wenn mehrere gleichzeitig reden, verhört sie sich öfter.
+
 ### Alle Videos an einem Ort
 
 <img src="images/library.webp" alt="Mediathek mit zwölf Videos als große Vorschaubilder, links Ordner und Hilfen zum Aufräumen" width="100%">
 
-Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig. Dazu zeigt sie Clips von diesem Tag vor einem Monat oder Jahr, spielt auf Wunsch einen zufälligen und blickt auf deinen Monat oder dein Jahr zurück.
+Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Tipp ein, was passiert ist oder gesagt wurde, und ein Klick spielt den Clip genau ab dort. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig. Dazu zeigt sie Clips von diesem Tag vor einem Monat oder Jahr, spielt auf Wunsch einen zufälligen und blickt auf deinen Monat oder dein Jahr zurück.
 
 ### Videoeditor
 
@@ -217,7 +223,8 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Clips von diesem Tag aus früheren Monaten und Jahren, zufälliger Clip, alles nacheinander abspielen, Rückblick auf Monat und Jahr
 - Große und doppelte Dateien finden, umbenennen (<kbd>F2</kbd>) und einsortieren mit Rückgängig
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
-- Auf Wunsch eine KI auf deinem PC, die Clips beschreibt, sortiert und die Beschreibungen durchsuchbar macht
+- Auf Wunsch eine KI auf deinem PC, die Clips Schritt für Schritt beschreibt, sortiert und neue ansieht, während du weg bist
+- Suche nach Inhalt: was zu sehen war und was gesagt wurde
 
 **Verkleinern**
 - Ziel als Qualität, Prozent, Dateigröße oder Bitrate
@@ -255,7 +262,9 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Videos reparieren, Spuren und Untertitel bearbeiten, private Angaben entfernen, in Teile zerlegen
 
 **Editor**
-- Untertitel, Titelvorlagen, Zoomfahrten, Standbild, Tempo ändern
+- Automatische Untertitel in fünf Stilen, eine Farbe für jede Stimme, am Text schneiden, Ähs und Pausen entfernen
+- Aufschreiben, was in einem Video gesagt wird, als SRT, VTT oder Text
+- Titelvorlagen, Zoomfahrten, Standbild, Tempo ändern
 - Stille herausschneiden, an Szenen teilen, Kapitel für YouTube
 - Musik leiser bei Sprache, Marker im Takt, Hochkant-Fassung
 - Masken, Verpixeln mit Verfolgen, Tempokurven, Mehrkamera, Untertitel Wort für Wort
@@ -289,7 +298,7 @@ Stabilisieren, Text im Bild, eingebrannte Untertitel und WebP brauchen zusätzli
 Nein. Encodieren und Messen laufen komplett auf deinem Rechner. Ins Netz geht das Programm selbst nur für zwei Dinge:
 
 - **Updates.** Höchstens einmal am Tag fragt es GitHub nach der neuesten Version, lädt sie, wenn es eine gibt, und spielt sie beim Beenden ein. Abschalten kannst du das unter Einstellungen → Updates und Info.
-- **Die freiwillige KI für Highlights.** Nur wenn du auf Installieren klickst, lädt es das Modell von Hugging Face und GitHub. Danach geht sie ohne Internet.
+- **Die freiwillige KI für Highlights und die Spracherkennung.** Nur wenn du auf Installieren klickst, lädt GPU2Pass sie von Hugging Face und GitHub. Danach gehen sie ohne Internet.
 
 Schaltest du die KI-Steuerung ein und verbindest ein Programm wie Claude oder Codex, sieht dieses Programm Dateinamen und Angaben zu deinen Videos. Schaut es in ein Video hinein, gehen einzelne Bilder an seinen Anbieter. Die KI-Steuerung ist ab Werk aus.
 </details>

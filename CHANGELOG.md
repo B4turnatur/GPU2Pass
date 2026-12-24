@@ -2,6 +2,33 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.0.0] – 2026-12-24
+
+### Added
+- **Automatic subtitles.** GPU2Pass writes down what is said and puts finished subtitles on your film. Five looks, also word by word as in short videos: the spoken word lights up, sits in a box or stands alone.
+- **Every voice in its own colour.** Say how many people are talking and the subtitles show who is speaking. Names and colours can be changed, and lines can be moved to someone else.
+- **Fix anything by hand.** Split and merge subtitles, replace misheard names everywhere at once and drag each word to the right moment.
+- **Edit by text.** Read what was said, select a sentence, press <kbd>Del</kbd>, and it is gone from the film. Ums and long pauses can go all at once.
+- **Write down what is said** in any video, search it, copy it or save it as SRT, VTT or text.
+- **Find clips by their content.** The library search now also finds what happened and what was said. One click plays from exactly there. New: titles and points from the AI, **Best first** and filters such as wins.
+- **New clips are watched while you are away.** If you switch it on, the AI looks at new clips when nobody is using the PC, and stops as soon as you are back.
+- **What happens in the video.** Highlights shows a summary and the events step by step, together with what was said. Click a line to jump there.
+
+Speech recognition is optional and not part of the installer: one click downloads it (584 MB, plus 63 MB for telling voices apart), one click removes it. It runs only on your PC and needs no graphics card. It mishears more often with loud game sound, shouting or several people at once.
+
+### Changed
+- The AI for Highlights is better at telling whether you won, were out or were just spectating
+- After cancelling, the AI continues where it stopped
+- Subtitles stay with the right word when you cut, shorten or change the speed
+- Vertical export can follow the action
+- Move your recordings folder in GPU2Pass and new recordings go to the new place
+
+### Fixed
+- Editor: colours and fonts in the preview now match the finished film more closely
+- Editor: trimming two linked clips could shorten them twice
+- Library: a search for a win also found defeats in German, and impossible dates in file names were sorted wrongly
+- Older AI descriptions could disappear with large collections
+
 ## [5.6.1] – 2026-12-24
 
 ### Changed
@@ -223,6 +250,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.0.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.0.0
 [5.6.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.1
 [5.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.0
 [5.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.5.0
