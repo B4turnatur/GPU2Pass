@@ -2,6 +2,33 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.1.0] – 2026-12-25
+
+### Added
+- **Turbo in the editor.** Films now export with Turbo: a small file, at the quality you choose. The measured quality is shown when it is done.
+- **Choose straight from the library.** Wherever you open a video, music or an image, you now see your recordings with previews, search and filters. **From this PC …** still opens the Windows dialog.
+- **Subtitles that glow and move.** Eleven more ready-made looks from calm to gaming, with glow, hopping, waves, blur and more, also just for the spoken word. Spacing, shadow, box and position can all be changed, with room left for TikTok, Shorts and Reels. Save your own look and use it in every project.
+- **Everyone on screen at once.** When two people talk at the same time, both subtitles are shown, stacked or each in their own place. A second language works too.
+- **You and your friends, separately.** If a recording has its own microphone track, both sides appear in the text, even when you talk over each other.
+- **Your own words.** Add names and game terms so they are understood more often. Words GPU2Pass was not sure about are dotted: click, correct, done.
+
+### Changed
+- **Turbo is now the standard** in every profile with a target quality, including YouTube, vertical and sharing. New installations start with target 93. Your own profiles and settings stay as they are
+- Subtitles match the spoken word more closely
+- Writing down speech is several times as fast with an NVIDIA card, if the AI for Highlights is installed. Without it, everything works as before
+- The AI for Highlights took about a third less time in our test on an RTX 5070 Ti, reads on-screen messages more reliably and invents fewer fights and defeats
+- 1000 videos that the library already knows are in the queue in under a second instead of eight. New folders are read two to three times as fast
+- Previews in the library and the queue are ready before you scroll to them
+
+### Fixed
+- Files dropped in right after the start could go missing
+- Editor: the last automatic subtitle could reach past the end of the film and leave a black picture there
+- Editor: joining shortened subtitles could mix up the timing of their words
+- Highlights: a search for only wins also showed other moments
+- Some videos had no preview picture
+
+Exporting with Turbo needs some free disk space for a while: about 5 GB for eleven minutes in 1080p in our test.
+
 ## [6.0.0] – 2026-12-24
 
 ### Added
@@ -250,6 +277,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.1.0
 [6.0.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.0.0
 [5.6.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.1
 [5.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.0

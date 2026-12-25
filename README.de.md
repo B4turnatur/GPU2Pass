@@ -126,15 +126,15 @@ Wenn du magst, beschreibt ein kleines KI-Modell auf deinem eigenen PC deine Clip
 
 ### Untertitel von selbst
 
-GPU2Pass schreibt mit, was in deinem Clip gesagt wird, und legt fertige Untertitel darauf, auf Wunsch Wort für Wort und mit einer Farbe für jede Stimme. Einen falsch verstandenen Namen verbesserst du einmal, dann stimmt er überall. Oder du schneidest am Text: Satz markieren, <kbd>Entf</kbd> drücken, und er ist aus dem Film.
+GPU2Pass schreibt mit, was in deinem Clip gesagt wird, und legt fertige Untertitel darauf, auf Wunsch Wort für Wort, leuchtend oder bewegt und mit einer Farbe für jede Stimme. Reden zwei gleichzeitig, stehen beide da. Einen falsch verstandenen Namen verbesserst du einmal, dann stimmt er überall. Oder du schneidest am Text: Satz markieren, <kbd>Entf</kbd> drücken, und er ist aus dem Film.
 
-Die Spracherkennung ist freiwillig, läuft nur auf deinem PC und braucht keine Grafikkarte. Ein Klick lädt sie (584 MB), ein Klick entfernt sie wieder. Bei lautem Spielton oder wenn mehrere gleichzeitig reden, verhört sie sich öfter.
+Die Spracherkennung ist freiwillig, läuft nur auf deinem PC und geht auch ohne Grafikkarte. Ein Klick lädt sie (584 MB), ein Klick entfernt sie wieder. Bei lautem Spielton oder wenn mehrere gleichzeitig reden, verhört sie sich öfter.
 
 ### Alle Videos an einem Ort
 
 <img src="images/library.webp" alt="Mediathek mit zwölf Videos als große Vorschaubilder, links Ordner und Hilfen zum Aufräumen" width="100%">
 
-Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Tipp ein, was passiert ist oder gesagt wurde, und ein Klick spielt den Clip genau ab dort. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig. Dazu zeigt sie Clips von diesem Tag vor einem Monat oder Jahr, spielt auf Wunsch einen zufälligen und blickt auf deinen Monat oder dein Jahr zurück.
+Die Mediathek zeigt deine Ordner mit Vorschau, Suche, Sternen und Sammlungen. Tipp ein, was passiert ist oder gesagt wurde, und ein Klick spielt den Clip genau ab dort. Auch wenn du irgendwo in GPU2Pass eine Datei öffnest, wählst du sie direkt hier aus. Sie findet die größten Dateien und doppelte Videos. Umbenennen und Einsortieren geht mit Vorschau und Rückgängig. Dazu zeigt sie Clips von diesem Tag vor einem Monat oder Jahr, spielt auf Wunsch einen zufälligen und blickt auf deinen Monat oder dein Jahr zurück.
 
 ### Videoeditor
 
@@ -225,6 +225,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
 - Auf Wunsch eine KI auf deinem PC, die Clips Schritt für Schritt beschreibt, sortiert und neue ansieht, während du weg bist
 - Suche nach Inhalt: was zu sehen war und was gesagt wurde
+- Videos, Musik und Bilder überall aus der Mediathek wählen, mit Vorschau und Filtern
 
 **Verkleinern**
 - Ziel als Qualität, Prozent, Dateigröße oder Bitrate
@@ -262,7 +263,8 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Videos reparieren, Spuren und Untertitel bearbeiten, private Angaben entfernen, in Teile zerlegen
 
 **Editor**
-- Automatische Untertitel in fünf Stilen, eine Farbe für jede Stimme, am Text schneiden, Ähs und Pausen entfernen
+- Automatische Untertitel in 16 Stilen mit Leuchten und Bewegung, eine Farbe für jede Stimme, mehrere gleichzeitig, am Text schneiden, Ähs und Pausen entfernen
+- Ausgabe mit Turbo in der Qualität, die du wählst
 - Aufschreiben, was in einem Video gesagt wird, als SRT, VTT oder Text
 - Titelvorlagen, Zoomfahrten, Standbild, Tempo ändern
 - Stille herausschneiden, an Szenen teilen, Kapitel für YouTube

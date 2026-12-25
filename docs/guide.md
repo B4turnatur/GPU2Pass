@@ -35,7 +35,7 @@ With Smart 2-Pass you choose what matters most.
 
 | Target | Good for |
 |---|---|
-| **Quality (VMAF)** | most videos. 95 is the default, 93 is smaller and still very good, 97 is for archiving |
+| **Quality (VMAF)** | most videos. 93 is the default, 95 is larger and closer to the original, 97 is for archiving |
 | **Percent** | "make it half the size" |
 | **File size** | upload limits |
 | **Bitrate** | devices or platforms with a fixed limit |
@@ -125,7 +125,7 @@ Finished videos carry a small signature, so GPU2Pass recognises them later, even
 1. Drag clips into the timeline, or add them with **+ Files** and press **Place all**.
 2. <kbd>S</kbd> splits, <kbd>Del</kbd> removes, <kbd>Shift</kbd> + <kbd>Del</kbd> removes and closes the gap, <kbd>T</kbd> adds a title, <kbd>Ctrl</kbd> + <kbd>D</kbd> adds a transition. To close a gap, click it and press <kbd>Del</kbd>.
 3. The panel on the right has a tab each for picture, effects, audio and speed.
-4. Press **Export …** and pick a preset.
+4. Press **Export …** and pick a preset. **Turbo** is already selected: a small file at a quality you can change under the details. It needs some free disk space while it works.
 
 Right-click a clip to **cut out silence** or **split at scenes**. The project menu turns your markers into **chapters for YouTube**.
 
@@ -138,7 +138,12 @@ Right-click a clip to **cut out silence** or **split at scenes**. The project me
 - Click a subtitle to correct it. **Next** or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> plays the following one.
 - **Replace…** corrects a word in all subtitles at once.
 - The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker below.
+- Dotted words under **Write down what is said…** were not clear. Click one, correct it and press <kbd>Enter</kbd>. Names and game terms go under **Settings → Speech recognition → Your own words**.
 - A microphone on its own track is always recognised as you. Similar voices can be mixed up.
+
+**Style subtitles:** click one and choose **Choose a ready-made look…** on the right, or set glow, outline, shadow, box, motion and position yourself. At the top you decide whether that applies to all or only the selected ones. **Save look…** keeps yours for every project.
+
+**Two people at once:** in **Automatic subtitles…** you choose whether both are stacked, each gets their own place or they follow one another. For a second language, load another subtitle file and add it to the existing ones.
 
 **Edit by text** next to it lists everything that is said. Select words and press <kbd>Del</kbd> to cut them out of the film. **Ums and pauses…** tidies the whole film.
 
@@ -186,6 +191,8 @@ While you record, a running queue pauses and continues afterwards. HDR screens a
 ## Library
 
 Add folders with **Add folder**. Double-click plays a video, <kbd>1</kbd> to <kbd>5</kbd> gives stars, <kbd>F2</kbd> renames, <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes the last file action. **Tidy up** on the left finds the largest files, duplicates and broken videos. Deleted files go to the recycle bin.
+
+All of this is also there when you open a file elsewhere in GPU2Pass: double-click a preview, or select several with the tick or <kbd>Ctrl</kbd>. **From this PC …** opens the Windows dialog.
 
 - **Search by content:** type what happened or what was said, for example *win* or *behind you*. The matching sentence appears below the picture, and a click plays from there. The AI has to watch the clips once first: select them, right-click, **Let the AI watch**. Speech is found once you have used **Write down what is said…**.
 - **⋯ → AI in the library …** lets the AI look at new clips while nobody is using the PC. It is off until you switch it on.

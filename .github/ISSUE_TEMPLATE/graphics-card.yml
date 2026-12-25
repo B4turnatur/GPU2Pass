@@ -21,7 +21,7 @@ body:
     id: version
     attributes:
       label: GPU2Pass version
-      placeholder: 6.0.0
+      placeholder: 6.1.0
     validations: { required: true }
   - type: dropdown
     id: formats
