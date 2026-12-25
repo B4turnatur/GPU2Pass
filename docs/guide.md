@@ -2,7 +2,7 @@
 
 [Back to the project page](../README.md) · [Troubleshooting](troubleshooting.md) · [Benchmarks](benchmarks.md)
 
-**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
+**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI on your PC](#the-ai-on-your-pc) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
 
 The bar on the left switches between the workspaces. The start page offers a card for every common job, and you can drop a video straight onto it. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
 
@@ -138,7 +138,7 @@ Right-click a clip to **cut out silence** or **split at scenes**. The project me
 - Click a subtitle to correct it. **Next** or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> plays the following one.
 - **Replace…** corrects a word in all subtitles at once.
 - The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker below.
-- Dotted words under **Write down what is said…** were not clear. Click one, correct it and press <kbd>Enter</kbd>. Names and game terms go under **Settings → Speech recognition → Your own words**.
+- Dotted words under **Write down what is said…** were not clear. Click one, correct it and press <kbd>Enter</kbd>. Names and game terms go under **AI → Speech recognition → Your own words**. If the AI is installed, it has already checked unclear words: a star marks what it changed, **Bring back the first text** undoes it.
 - A microphone on its own track is always recognised as you. Similar voices can be mixed up.
 
 **Style subtitles:** click one and choose **Choose a ready-made look…** on the right, or set glow, outline, shadow, box, motion and position yourself. At the top you decide whether that applies to all or only the selected ones. **Save look…** keeps yours for every project.
@@ -211,7 +211,7 @@ Under **Custom search** you teach GPU2Pass a sound or a sign on the screen, for 
 
 **Watch with AI (optional):** A small AI model on your own PC describes your clips and puts the best ones first.
 
-1. Press **Install AI** in Highlights or under **Settings → AI for Highlights**. It downloads 3.4 GB once. You can cancel and carry on later, and remove it again on the same settings page.
+1. Press **Install AI** in Highlights or under **AI**. It downloads 3.4 GB once. You can cancel and carry on later, and remove it again under **AI → AI model**.
 2. Type what you are looking for, for example *only wins*, or leave the field empty.
 3. Press **Watch all**. Every clip gets a title, a sentence and a score, and you can search the descriptions.
 
@@ -219,11 +219,23 @@ It needs an NVIDIA card with about 5 GB of free video memory, so close games fir
 
 **What happens in the video** shows a summary and the events step by step. Click a line to jump there. With speech recognition installed, **Listen as well** adds what was said.
 
+## The AI on your PC
+
+Everything about it is under **AI** in the bar on the left, or press <kbd>Ctrl</kbd> + <kbd>I</kbd>. It needs an NVIDIA card. Nothing leaves your PC.
+
+- **Chat:** ask about your clips or press **+ Clip** to talk about one. If you name a time such as *0:20*, it looks exactly there. **Thinking** decides whether it thinks first, and you can read along. It only talks and cannot change anything on your PC.
+- **Names for clips:** in the library, select clips, right-click, **Let the AI name them …**. You see every name first and can ask for another suggestion. For one file, <kbd>F2</kbd> and **Name from the AI**. <kbd>Ctrl</kbd> + <kbd>Z</kbd> undoes it.
+- **Your AI:** your own rules, styles, what matters to you, and settings for a single game. Enter yourself and your friends under **People**, then they appear in names. **Automatic** lets it work while nobody is using the PC.
+- **AI model:** larger models understand more and take longer. Each one says whether it fits your PC. Models from LM Studio or a folder of yours work too. If your card and driver can run the **Speed pack**, it is recommended here.
+- **How it got there …:** next to a clip in the library, shows what the AI saw, heard and made of it.
+
+If something else needs the graphics card, for example your queue or a recording, the AI makes room.
+
 ## AI control
 
 Claude, Codex, Antigravity, Gemini CLI, LM Studio, Cursor and other apps that support MCP can operate GPU2Pass for you.
 
-1. Open **Settings → AI control** and press **Connect** next to your app. For other apps, copy the entry shown there.
+1. Open **AI → AI control** and press **Connect** next to your app. For other apps, copy the entry shown there.
 2. Restart that app once.
 3. Ask in the chat, for example: *Make yesterday's clips smaller than 50 MB.*
 

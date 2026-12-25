@@ -124,6 +124,12 @@ Highlights geht lange Aufnahmen durch und markiert laute und bewegte Stellen. Du
 
 Wenn du magst, beschreibt ein kleines KI-Modell auf deinem eigenen PC deine Clips und stellt die besten nach oben. Es ist freiwillig und steckt nicht im Setup: Ein Klick lädt es (3,4 GB), ein Klick entfernt es wieder. Es kann sich irren, deshalb markiert es Vermutungen.
 
+### Eine KI, die deine Clips kennt
+
+Frag sie, welcher Clip der witzigste war, lass dir Titel vorschlagen oder häng einen Clip an und frag, was darin passiert. Du kannst ihr beim Nachdenken zusehen. Sie gibt deinen Clips auch richtige Namen, mit dem besten Satz, der gefallen ist, und den Freunden, die dabei waren. Du siehst jeden Namen, bevor sich etwas ändert.
+
+Wie sie schreibt, bestimmst du: eigene Vorschriften, ein anderer Stil für jedes Spiel, ein größeres Modell, wenn deine Grafikkarte Platz dafür hat. Das alles bleibt auf deinem PC.
+
 ### Untertitel von selbst
 
 GPU2Pass schreibt mit, was in deinem Clip gesagt wird, und legt fertige Untertitel darauf, auf Wunsch Wort für Wort, leuchtend oder bewegt und mit einer Farbe für jede Stimme. Reden zwei gleichzeitig, stehen beide da. Einen falsch verstandenen Namen verbesserst du einmal, dann stimmt er überall. Oder du schneidest am Text: Satz markieren, <kbd>Entf</kbd> drücken, und er ist aus dem Film.
@@ -224,6 +230,8 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Große und doppelte Dateien finden, umbenennen (<kbd>F2</kbd>) und einsortieren mit Rückgängig
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
 - Auf Wunsch eine KI auf deinem PC, die Clips Schritt für Schritt beschreibt, sortiert und neue ansieht, während du weg bist
+- Clips von der KI benennen lassen, mit Vorschau und Rückgängig, in deinem Stil und je Spiel anders
+- Mit der KI über deine Clips reden und nachlesen, wie sie auf einen Titel kam
 - Suche nach Inhalt: was zu sehen war und was gesagt wurde
 - Videos, Musik und Bilder überall aus der Mediathek wählen, mit Vorschau und Filtern
 
@@ -300,7 +308,7 @@ Stabilisieren, Text im Bild, eingebrannte Untertitel und WebP brauchen zusätzli
 Nein. Encodieren und Messen laufen komplett auf deinem Rechner. Ins Netz geht das Programm selbst nur für zwei Dinge:
 
 - **Updates.** Höchstens einmal am Tag fragt es GitHub nach der neuesten Version, lädt sie, wenn es eine gibt, und spielt sie beim Beenden ein. Abschalten kannst du das unter Einstellungen → Updates und Info.
-- **Die freiwillige KI für Highlights und die Spracherkennung.** Nur wenn du auf Installieren klickst, lädt GPU2Pass sie von Hugging Face und GitHub. Danach gehen sie ohne Internet.
+- **Die freiwillige KI und die Spracherkennung.** Nur wenn du auf Installieren klickst, lädt GPU2Pass sie, größere Modelle und das Tempo-Paket von Hugging Face und GitHub. Danach gehen sie ohne Internet.
 
 Schaltest du die KI-Steuerung ein und verbindest ein Programm wie Claude oder Codex, sieht dieses Programm Dateinamen und Angaben zu deinen Videos. Schaut es in ein Video hinein, gehen einzelne Bilder an seinen Anbieter. Die KI-Steuerung ist ab Werk aus.
 </details>

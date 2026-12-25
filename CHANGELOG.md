@@ -2,6 +2,24 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.5.0] – 2026-12-25
+
+### Added
+- **A place of its own for the AI.** Click **AI** in the bar on the left or press <kbd>Ctrl</kbd> + <kbd>I</kbd>. You see what it has watched, your newest clips and what it says about them, and all its settings.
+- **Chat with the AI on your PC.** Ask about your clips, get ideas for titles, or attach a clip and ask what happens at 0:20. You can watch it think, or tell it to answer right away. Nothing you write leaves your PC.
+- **Clips with proper names.** The AI listens and watches, then suggests a name: the best line word for word, what happened, and which of your friends were there. You see every name before anything is renamed, and undo works. A single file goes with <kbd>F2</kbd>, and if you like it names new clips by itself while nobody is using the PC.
+- **Your AI, your rules.** Write down what it should always keep in mind, pick one of six styles or your own, and decide what matters to you. It can be different for every game, and you can add your own events for it to look for. Try everything on a real clip before you decide.
+- **Choose the model.** Take a larger one if your graphics card has room for it, or use a model you already have, for example from LM Studio.
+- **Speed pack.** An optional download (656 MB) that makes the AI faster. On an RTX 5070 Ti, watching a 45-second clip took 12 instead of 17 seconds, and 40 instead of 81 with a large model. GPU2Pass recommends it if your card and driver can run it (GTX 16, RTX 20 or newer).
+- **How the AI got there.** For every clip you can read what the AI saw and heard, what it made of it and which titles it rejected.
+
+### Changed
+- **Transcripts and automatic subtitles get more words right** if the AI is installed: it checks unclear words. In our test with voices over game sound, wrong words went down from 9.9 to 9.0 percent, and in one clip at normal volume from 7 to 3. A star marks every change, and one click brings back the first text. What you correct by hand stays
+- Descriptions now also tell you what people were talking about. **Describe again** updates older clips
+- The settings for the AI, speech recognition and AI control have moved from **Settings** to **AI**
+
+Everything the AI does is optional and runs on your PC. It needs an NVIDIA card and can be wrong, especially the small model.
+
 ## [6.1.0] – 2026-12-25
 
 ### Added
@@ -277,6 +295,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.5.0
 [6.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.1.0
 [6.0.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.0.0
 [5.6.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v5.6.1

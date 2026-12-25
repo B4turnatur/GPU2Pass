@@ -124,6 +124,12 @@ Highlights goes through long recordings and marks loud and lively moments. Keep 
 
 If you like, a small AI model on your own PC describes your clips and puts the best ones first. It is optional and not part of the installer: one click downloads it (3.4 GB), one click removes it. It can be wrong, so it marks its guesses.
 
+### An AI that knows your clips
+
+Ask it which clip was the funniest, let it suggest titles, or attach a clip and ask what happens in it. You can watch it think. It also gives your clips proper names, with the best line someone said and the friends who were there, and you see every name before anything changes.
+
+You decide how it writes: your own rules, a different style for every game, a larger model if your graphics card has room for it. All of this stays on your PC.
+
 ### Subtitles all by themselves
 
 GPU2Pass writes down what is said in your clip and puts finished subtitles on it, word by word if you like, glowing or moving, and with a colour for every voice. When two people talk at once, both are shown. Correct a misheard name once and it is right everywhere. Or cut by text: select a sentence, press <kbd>Del</kbd>, and it is gone from the film.
@@ -222,6 +228,8 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Find large files and duplicates, rename (<kbd>F2</kbd>) and sort with undo
 - Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
 - Optional AI on your own PC that describes clips step by step, ranks them and can look at new ones while you are away
+- Let the AI name clips, with preview and undo, in your own style and different for every game
+- Chat with the AI about your clips and read how it came up with a title
 - Search by content: what was seen and what was said
 - Pick videos, music and images from the library everywhere, with previews and filters
 
@@ -298,7 +306,7 @@ Stabilisation, text overlays, burned-in subtitles and WebP also need a full ffmp
 No. Encoding and measuring run entirely on your computer. The app itself goes online for two things only:
 
 - **Updates.** Once a day at most, it asks GitHub for the latest version, downloads it if there is one and installs it when you close the app. You can switch that off under Settings → Updates and about.
-- **The optional AI for Highlights and speech recognition.** Only if you click install, GPU2Pass downloads them from Hugging Face and GitHub. After that they work without internet.
+- **The optional AI and speech recognition.** Only if you click install, GPU2Pass downloads them, larger models and the speed pack from Hugging Face and GitHub. After that they work without internet.
 
 If you switch on AI control and connect an app such as Claude or Codex, that app sees file names and details of your videos. When it looks into a video, single pictures go to its provider. AI control is off by default.
 </details>
