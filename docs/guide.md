@@ -127,7 +127,7 @@ Finished videos carry a small signature, so GPU2Pass recognises them later, even
 1. Drag clips into the timeline, or add them with **+ Files** and press **Place all**.
 2. <kbd>S</kbd> splits, <kbd>Del</kbd> removes, <kbd>Shift</kbd> + <kbd>Del</kbd> removes and closes the gap, <kbd>T</kbd> adds a title, <kbd>Ctrl</kbd> + <kbd>D</kbd> adds a transition. To close a gap, click it and press <kbd>Del</kbd>.
 3. The panel on the right has a tab each for picture, effects, audio and speed.
-4. Press **Export …** and pick a preset. **Turbo** is already selected: a small file at a quality you can change under the details. It needs some free disk space while it works.
+4. Press **Export …** and pick a preset. **Turbo** is already selected: a small file at a quality you can change under the details. Films that only have cuts are done fastest. With titles or effects it takes longer and needs some free disk space.
 
 Right-click a clip to **cut out silence** or **split at scenes**. The project menu turns your markers into **chapters for YouTube**.
 

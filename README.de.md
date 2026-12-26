@@ -296,7 +296,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 
 **Editor**
 - Automatische Untertitel in 16 Stilen mit Leuchten und Bewegung, eine Farbe für jede Stimme, mehrere gleichzeitig, mit oder ohne KI, direkt im Bild schreiben, jedes Wort nach Gehör setzen, am Text schneiden, Ähs und Pausen entfernen
-- Ausgabe mit Turbo in der Qualität, die du wählst
+- Schnelle Ausgabe mit Turbo in der Qualität, die du wählst
 - Aufschreiben, was in einem Video gesagt wird, als SRT, VTT oder Text
 - Titelvorlagen, Zoomfahrten, Standbild, Tempo ändern
 - Stille herausschneiden, an Szenen teilen, Kapitel für YouTube

@@ -294,7 +294,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 
 **Editor**
 - Automatic subtitles in 16 looks with glow and motion, a colour for every voice, several at once, with or without AI, type right in the picture, set every word by ear, edit by text, cut out ums and pauses
-- Export with Turbo at the quality you choose
+- Fast export with Turbo at the quality you choose
 - Write down what is said in a video, save it as SRT, VTT or text
 - Title templates, slow zoom and pan, freeze frame, speed changes
 - Cut out silence, split at scenes, chapters for YouTube
