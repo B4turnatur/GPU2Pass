@@ -234,6 +234,8 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Pick videos, music and images from the library everywhere, with previews and filters
 
 **Shrinking**
+- Takes almost any video: MKV, MP4, MOV, AVI, WMV, DVD, DV, MPG, TS, FLV, WebM, ProRes, GIF and many more, up to 8K
+- Old recordings from camcorder, DVD and TV without stripes
 - Target by quality, percentage, file size or bitrate
 - Share a clip for Discord or WhatsApp, straight to the clipboard, also from Windows Explorer
 - Queue with folders and subfolders, move, copy and rename files and whole folders in it, all with undo

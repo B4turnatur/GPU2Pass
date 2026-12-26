@@ -2,6 +2,22 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.6.0] – 2026-12-26
+
+### Added
+- **Turbo takes almost any video.** AVI with DivX or Xvid, WMV, DVD files, DV, MPG, FLV, ProRes, GIF, old phone videos and much more. In our test, 105 of 105 different files worked, before it was about half. The quality and speed for all the files that already worked are unchanged.
+- **Up to 8K** instead of 4K, and very small videos too.
+- **Old recordings without stripes.** Footage from camcorder, DVD and TV becomes smooth full pictures.
+- **Any file name.** GPU2Pass knows 53 instead of 17 file extensions. If a file has an unknown extension or none, drag it in on its own and GPU2Pass recognizes it.
+
+### Fixed
+- **Many AVI files with DivX or Xvid lost frames** when they were made smaller with Smart 2-Pass or Turbo, and the video stuttered. GPU2Pass did not notice this. If you shrank such files with an older version, play the results and shrink them again while you still have the originals. The same happened with bare MPEG-2 files (`.m2v`)
+- Black-and-white H.264 videos came out as garbage in some cases
+- If a file is too damaged to read, GPU2Pass now says so and leaves it alone
+- Sound that doesn't fit into an MKV file is converted instead of stopping the job
+
+Transparency is lost, none of the output formats supports it.
+
 ## [6.5.0] – 2026-12-25
 
 ### Added
@@ -295,6 +311,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.6.0
 [6.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.5.0
 [6.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.1.0
 [6.0.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.0.0

@@ -40,7 +40,9 @@ With Smart 2-Pass you choose what matters most.
 | **File size** | upload limits |
 | **Bitrate** | devices or platforms with a fixed limit |
 
-**Turbo** works with the quality target and handles sources up to 4K. If Turbo can't process a file, GPU2Pass tells you why and leaves it unchanged. Pick a Smart profile for such a file, or switch Turbo off for the smallest files.
+**Turbo** works with the quality target and handles sources up to 8K. If Turbo can't process a file, GPU2Pass tells you why and leaves it unchanged. Switch Turbo off for the smallest files.
+
+**Which files work?** Almost all of them: MKV, MP4, MOV, AVI, WMV, MPG, VOB, TS, MTS, FLV, WebM, 3GP, MXF, GIF and many more. If GPU2Pass doesn't know the file extension, drag that single file in and it recognizes the content. Some old files need a moment of preparation and free disk space of about their own size. Transparency is lost.
 
 **Which video format?**
 

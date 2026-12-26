@@ -236,6 +236,8 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Videos, Musik und Bilder überall aus der Mediathek wählen, mit Vorschau und Filtern
 
 **Verkleinern**
+- Nimmt fast jedes Video: MKV, MP4, MOV, AVI, WMV, DVD, DV, MPG, TS, FLV, WebM, ProRes, GIF und viele mehr, bis 8K
+- Alte Aufnahmen von Kamera, DVD und Fernseher ohne Streifen
 - Ziel als Qualität, Prozent, Dateigröße oder Bitrate
 - Clip für Discord oder WhatsApp teilen, direkt in die Zwischenablage, auch aus dem Windows-Explorer
 - Warteschlange mit Ordnern und Unterordnern, Dateien und ganze Ordner darin verschieben und umbenennen, alles mit Rückgängig

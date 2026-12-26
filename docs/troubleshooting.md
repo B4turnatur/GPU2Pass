@@ -30,6 +30,10 @@ The value must match the SHA-256 on the release page. If it doesn't, delete the 
 
 ## Results
 
+**An AVI file stutters after shrinking.** Versions up to 6.5.0 lost frames in many AVI files with DivX or Xvid. Update GPU2Pass and shrink the original again.
+
+**Not enough space.** Some old files need a temporary copy. GPU2Pass uses the drive with more free space, either the one with your Windows temp folder or the one with the output.
+
 **The result was discarded.** *Keep only if smaller* is on and the new file didn't save enough. The original was probably compressed well already.
 
 **The original was not replaced.** GPU2Pass keeps the original whenever the result could not be checked, missed the quality target or didn't save enough. The reason is shown with the result.
