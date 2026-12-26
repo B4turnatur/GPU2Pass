@@ -139,6 +139,8 @@ Right-click a clip to **cut out silence** or **split at scenes**. The project me
 
 - Click a subtitle to correct it. **Next** or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> plays the following one.
 - **Replace…** corrects a word in all subtitles at once.
+- With the AI installed, **Improve with AI** decides whether it checks unclear words. **AI text…** below the list does it afterwards, for all subtitles or only the selected ones, and also brings back the text without AI. What you rewrote yourself stays.
+- **Language:** GPU2Pass recognises the common ones by itself. Pick Turkish, Russian, Ukrainian, Czech, Hungarian, Romanian or a Nordic language by hand, it then asks for a second download (584 MB).
 - The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker below.
 - Dotted words under **Write down what is said…** were not clear. Click one, correct it and press <kbd>Enter</kbd>. Names and game terms go under **AI → Speech recognition → Your own words**. If the AI is installed, it has already checked unclear words: a star marks what it changed, **Bring back the first text** undoes it.
 - A microphone on its own track is always recognised as you. Similar voices can be mixed up.
@@ -208,6 +210,8 @@ All of this is also there when you open a file elsewhere in GPU2Pass: double-cli
 1. Drag in a recording and press **Analyse**.
 2. Go through the moments: <kbd>J</kbd> keeps, <kbd>N</kbd> discards. The slider decides how many are shown.
 3. Save them as separate files, as one file or as chapters, or open them in the editor.
+
+**By hand:** press **Pick them yourself** instead of **Analyse**. Go to the spot, <kbd>I</kbd> sets the start and <kbd>O</kbd> the end, or drag across the range in the timeline. You can still analyse or use the AI later, your moments stay.
 
 Under **Custom search** you teach GPU2Pass a sound or a sign on the screen, for example a victory message. It then finds it in other recordings too. Expect some false hits, so look through the list before you save.
 

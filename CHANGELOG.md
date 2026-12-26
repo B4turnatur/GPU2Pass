@@ -2,6 +2,23 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.7.0] – 2026-12-26
+
+### Added
+- **Better speech recognition.** In our test with voices over game sound, wrong words went down from 10.5 to 7.3 percent, and subtitles match the spoken word more closely. The download is now 543 MB. If you already have speech recognition, GPU2Pass asks once whether to get the new one, and the old one keeps working until then.
+- **Better at telling who is speaking.** GPU2Pass counts the voices itself. In our test, 89 instead of 78 percent of the sentences were given to the right person, with four people 88 instead of 64. It needs 107 MB on top of speech recognition, before it was 63.
+- **Subtitles with or without AI.** Switch **Improve with AI** on or off in **Automatic subtitles…**. Afterwards, **AI text…** improves all subtitles or only the selected ones, or brings back the text without AI. Whatever you rewrote yourself stays.
+- **Pick highlights by hand.** **Pick them yourself** opens a recording right away, without analysing and without AI. <kbd>I</kbd> sets the start, <kbd>O</kbd> the end. Analysing and AI are separate steps now, and you can still use them later.
+
+### Changed
+- Some languages, such as Turkish, Russian, Ukrainian, Czech, Hungarian, Romanian and the Nordic ones, have to be chosen by hand and need a second download (584 MB). That one works as before
+- On new installations, shrunk videos keep the date of the original. If you already use GPU2Pass, your setting stays as it is
+
+### Fixed
+- Editor: the playback bar was sometimes greyed out and could not be clicked
+- Subtitles: when two people talked at once on separate audio tracks, their words were jumbled
+- Highlights: the panel on the right stayed empty if the AI was installed and no recording was selected
+
 ## [6.6.0] – 2026-12-26
 
 ### Added
@@ -311,6 +328,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.7.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.7.0
 [6.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.6.0
 [6.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.5.0
 [6.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.1.0
