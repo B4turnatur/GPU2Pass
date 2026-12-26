@@ -13,11 +13,11 @@
 
 **English** · [Deutsch](README.de.md)
 
-[Get started](#get-started) · [Speed](#much-faster-than-the-cpu) · [Features](#features) · [Guide](docs/guide.md) · [Questions](#questions)
+[Get started](#get-started) · [Formats](#almost-any-video-works) · [Speed](#much-faster-than-the-cpu) · [Features](#features) · [Guide](docs/guide.md) · [Questions](#questions)
 
 </div>
 
-GPU2Pass makes big videos small on your NVIDIA graphics card, **without visible loss**. It takes a fraction of the time that 2-pass encoding on the CPU needs, and you see the measured quality of every result.
+GPU2Pass makes big videos small on your NVIDIA graphics card, **without visible loss**. It takes a fraction of the time that 2-pass encoding on the CPU needs, and you see the measured quality of every result. Almost any video file works, from phone clips to old AVI files and DVDs.
 
 <img src="images/shrink.webp" alt="Four videos are encoded one after another. Progress and saved space grow; in the end 378.6 MB became 56.3 MB." width="100%">
 
@@ -42,6 +42,27 @@ Do you have a card that isn't tested yet? A short [report](../../issues/new?temp
 
 > [!NOTE]
 > The installer is not signed yet, so Windows may show a warning. The [release page](https://github.com/B4turnatur/GPU2Pass/releases/latest) has the checksum, and [this is how you compare it](docs/troubleshooting.md#installing).
+
+## Almost any video works
+
+<img src="images/formats.png" alt="MP4, MKV, MOV, AVI, DivX, Xvid, WMV, VOB, MPG, TS, DV, MTS, ProRes, GIF and many more go in, AV1, HEVC or H.264 comes out. 105 of 105 test files worked, up to 8K, with a measured VMAF of 93 to 95." width="100%">
+
+Old AVI files, DVDs, camcorder footage or huge ProRes files from editing: drag them in like any other video. They come out small, at the quality you chose.
+
+- **Old recordings look better on today's screens.** The stripes of DVD, DV and TV footage are gone, and motion is smooth.
+- **Whole folders at once**, with every format mixed together.
+- **Wrong or missing file extension?** Drag the file in on its own and GPU2Pass recognizes it.
+
+| 10 seconds of video | Before | After (AV1) | VMAF |
+|---|--:|--:|--:|
+| AVI with Xvid | 16.5 MB | **3.1 MB** | 93.5 |
+| WMV | 19.4 MB | **3.1 MB** | 93.7 |
+| DVD (VOB) | 31.2 MB | **6.4 MB** | 93.9 |
+| Camcorder (DV) | 36.0 MB | **6.2 MB** | 92.9 |
+| MOV with MJPEG | 49.1 MB | **5.0 MB** | 94.2 |
+| ProRes 422 | 143.0 MB | **4.7 MB** | 93.7 |
+
+<sub>Game footage that we saved in each format at high quality, target 93. How much you save depends on your files. VMAF estimates how good a picture looks, up to 100. Transparency is lost.</sub>
 
 ## Much faster than the CPU
 

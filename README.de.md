@@ -13,11 +13,11 @@
 
 [English](README.md) · **Deutsch**
 
-[Loslegen](#loslegen) · [Tempo](#viel-schneller-als-die-cpu) · [Funktionen](#funktionen) · [Anleitung (Englisch)](docs/guide.md) · [Fragen](#fragen)
+[Loslegen](#loslegen) · [Formate](#fast-jedes-video-geht) · [Tempo](#viel-schneller-als-die-cpu) · [Funktionen](#funktionen) · [Anleitung (Englisch)](docs/guide.md) · [Fragen](#fragen)
 
 </div>
 
-GPU2Pass macht große Videos auf deiner NVIDIA-Grafikkarte klein, **ohne sichtbaren Verlust**. Es braucht nur einen Bruchteil der Zeit von 2-Pass auf der CPU, und zu jedem Ergebnis siehst du die gemessene Qualität.
+GPU2Pass macht große Videos auf deiner NVIDIA-Grafikkarte klein, **ohne sichtbaren Verlust**. Es braucht nur einen Bruchteil der Zeit von 2-Pass auf der CPU, und zu jedem Ergebnis siehst du die gemessene Qualität. Fast jede Videodatei geht, vom Handyclip bis zu alten AVI-Dateien und DVDs.
 
 <img src="images/shrink.webp" alt="Vier Videos laufen nacheinander durch, Fortschritt und gesparte Größe wachsen. Am Ende sind aus 378,6 MB 56,3 MB geworden." width="100%">
 
@@ -42,6 +42,27 @@ Du hast eine Karte, die noch nicht getestet ist? Ein kurzer [Bericht](../../issu
 
 > [!NOTE]
 > Das Setup ist noch nicht signiert, deshalb warnt Windows möglicherweise. Die Prüfsumme steht auf der [Release-Seite](https://github.com/B4turnatur/GPU2Pass/releases/latest), und [so vergleichst du sie](docs/troubleshooting.md#installing) (Englisch).
+
+## Fast jedes Video geht
+
+<img src="images/formats-de.png" alt="MP4, MKV, MOV, AVI, DivX, Xvid, WMV, VOB, MPG, TS, DV, MTS, ProRes, GIF und viele mehr gehen hinein, AV1, HEVC oder H.264 kommt heraus. 105 von 105 Testdateien gingen, bis 8K, mit gemessener VMAF von 93 bis 95." width="100%">
+
+Alte AVI-Dateien, DVDs, Aufnahmen vom Camcorder oder riesige ProRes-Dateien aus dem Schnitt: Zieh sie einfach hinein wie jedes andere Video. Heraus kommen kleine Dateien in der Qualität, die du gewählt hast.
+
+- **Alte Aufnahmen sehen auf heutigen Bildschirmen besser aus.** Die Streifen von DVD, DV und Fernsehen sind weg, Bewegungen laufen flüssig.
+- **Ganze Ordner auf einmal**, auch mit bunt gemischten Formaten.
+- **Falsche oder fehlende Endung?** Zieh die Datei einzeln hinein, GPU2Pass erkennt sie trotzdem.
+
+| 10 Sekunden Video | Vorher | Nachher (AV1) | VMAF |
+|---|--:|--:|--:|
+| AVI mit Xvid | 16,5 MB | **3,1 MB** | 93,5 |
+| WMV | 19,4 MB | **3,1 MB** | 93,7 |
+| DVD (VOB) | 31,2 MB | **6,4 MB** | 93,9 |
+| Camcorder (DV) | 36,0 MB | **6,2 MB** | 92,9 |
+| MOV mit MJPEG | 49,1 MB | **5,0 MB** | 94,2 |
+| ProRes 422 | 143,0 MB | **4,7 MB** | 93,7 |
+
+<sub>Spielaufnahmen, die wir in jedem Format in hoher Qualität gespeichert haben, Ziel 93. Wie viel du sparst, hängt von deinen Dateien ab. VMAF schätzt, wie gut ein Bild aussieht, höchstens 100. Durchsichtigkeit geht verloren.</sub>
 
 ## Viel schneller als die CPU
 
