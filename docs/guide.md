@@ -137,11 +137,13 @@ Right-click a clip to **cut out silence** or **split at scenes**. The project me
 
 **Automatic subtitles:** open **Subtitles** on the left and press **Automatic subtitles…**. Pick a look and how many people are talking. The first time, GPU2Pass asks whether to download speech recognition. Then read through once, names are often misheard:
 
-- Click a subtitle to correct it. **Next** or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> plays the following one.
-- **Replace…** corrects a word in all subtitles at once.
-- With the AI installed, **Improve with AI** decides whether it checks unclear words. **AI text…** below the list does it afterwards, for all subtitles or only the selected ones, and also brings back the text without AI. What you rewrote yourself stays.
+- Click a subtitle in the list to correct it. **On to the next one** or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> plays the following one. You can also type right in the picture: click the subtitle, then click it again.
+- **Split** shows scissors between the words, click where the next subtitle should start. The button on the edge between two subtitles merges them.
+- **Word timing:** the words of the selected subtitle sit above the timeline. Drag one and you hear what is said there, hold <kbd>Shift</kbd> for fine steps. Or go to the right spot and press <kbd>H</kbd>. During playback, press <kbd>H</kbd> once for every word.
+- **Replace** corrects a word in all subtitles at once.
+- With the AI installed, **Improve with AI** decides whether it checks unclear words. **AI text** below the list does it afterwards, for all subtitles or only the selected ones, and also brings back the text without AI. What you rewrote yourself stays.
 - **Language:** GPU2Pass recognises the common ones by itself. Pick Turkish, Russian, Ukrainian, Czech, Hungarian, Romanian or a Nordic language by hand, it then asks for a second download (584 MB).
-- The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker below.
+- The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker on its card.
 - Dotted words under **Write down what is said…** were not clear. Click one, correct it and press <kbd>Enter</kbd>. Names and game terms go under **AI → Speech recognition → Your own words**. If the AI is installed, it has already checked unclear words: a star marks what it changed, **Bring back the first text** undoes it.
 - A microphone on its own track is always recognised as you. Similar voices can be mixed up.
 
@@ -207,11 +209,11 @@ All of this is also there when you open a file elsewhere in GPU2Pass: double-cli
 
 ## Highlights
 
-1. Drag in a recording and press **Analyse**.
-2. Go through the moments: <kbd>J</kbd> keeps, <kbd>N</kbd> discards. The slider decides how many are shown.
-3. Save them as separate files, as one file or as chapters, or open them in the editor.
+1. Drag in a recording. It plays right away, <kbd>F</kbd> shows it in full screen.
+2. Press **Analyse** on the right and go through the moments: <kbd>J</kbd> keeps, <kbd>N</kbd> discards. The slider decides how many are shown.
+3. **Preview first** plays everything that will be saved. Then save the moments as separate files, as one file or as chapters, or open them in the editor.
 
-**By hand:** press **Pick them yourself** instead of **Analyse**. Go to the spot, <kbd>I</kbd> sets the start and <kbd>O</kbd> the end, or drag across the range in the timeline. You can still analyse or use the AI later, your moments stay.
+**By hand:** go to the spot, <kbd>I</kbd> sets the start and <kbd>O</kbd> the end. Drag the edges of a moment to adjust it. You can still analyse or use the AI at any time, your moments stay.
 
 Under **Custom search** you teach GPU2Pass a sound or a sign on the screen, for example a victory message. It then finds it in other recordings too. Expect some false hits, so look through the list before you save.
 

@@ -141,7 +141,7 @@ Right-click a video, press **Share …**, then <kbd>Ctrl</kbd> + <kbd>V</kbd> in
 
 <img src="images/highlights.webp" alt="A long recording with three loud moments marked on the timeline" width="100%">
 
-Highlights goes through long recordings and marks loud and lively moments. Keep or discard each one, then save them as clips, put them in the queue or build a film cut to the beat of your music. Or skip the search and pick the moments yourself. All of this happens on your computer, without uploads.
+Highlights plays your recording right away, goes through long ones and marks loud and lively moments. Keep or discard each one, then save them as clips, put them in the queue or build a film cut to the beat of your music. Or skip the search and pick the moments yourself. All of this happens on your computer, without uploads.
 
 If you like, a small AI model on your own PC describes your clips and puts the best ones first. It is optional and not part of the installer: one click downloads it (3.4 GB), one click removes it. It can be wrong, so it marks its guesses.
 
@@ -153,7 +153,7 @@ You decide how it writes: your own rules, a different style for every game, a la
 
 ### Subtitles all by themselves
 
-GPU2Pass writes down what is said in your clip and puts finished subtitles on it, word by word if you like, glowing or moving, and with a colour for every voice. When two people talk at once, both are shown. Correct a misheard name once and it is right everywhere. Or cut by text: select a sentence, press <kbd>Del</kbd>, and it is gone from the film.
+GPU2Pass writes down what is said in your clip and puts finished subtitles on it, word by word if you like, glowing or moving, and with a colour for every voice. When two people talk at once, both are shown. Correct a misheard name once and it is right everywhere, or type right in the picture. Or cut by text: select a sentence, press <kbd>Del</kbd>, and it is gone from the film.
 
 Speech recognition is optional, runs only on your PC and works without a graphics card. One click downloads it (543 MB), one click removes it. With loud game sound or several people at once it mishears more often.
 
@@ -248,7 +248,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Clips from this day in earlier months and years, random clip, play all in a row, monthly and yearly recap
 - Find large files and duplicates, rename (<kbd>F2</kbd>) and sort with undo
 - Find loud and lively moments, your own sounds or on-screen signs, cut out loading screens
-- Or pick the moments by hand, without analysing
+- Or watch the recording and pick the moments by hand, with a preview before you save
 - Optional AI on your own PC that describes clips step by step, ranks them and can look at new ones while you are away
 - Let the AI name clips, with preview and undo, in your own style and different for every game
 - Chat with the AI about your clips and read how it came up with a title
@@ -293,7 +293,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Repair videos, edit tracks and subtitles, remove private details, split into parts
 
 **Editor**
-- Automatic subtitles in 16 looks with glow and motion, a colour for every voice, several at once, with or without AI, edit by text, cut out ums and pauses
+- Automatic subtitles in 16 looks with glow and motion, a colour for every voice, several at once, with or without AI, type right in the picture, set every word by ear, edit by text, cut out ums and pauses
 - Export with Turbo at the quality you choose
 - Write down what is said in a video, save it as SRT, VTT or text
 - Title templates, slow zoom and pan, freeze frame, speed changes

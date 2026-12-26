@@ -2,6 +2,22 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.8.0] – 2026-12-26
+
+### Added
+- **Subtitles are much easier to edit.** Every subtitle is a card: click it to correct, split or merge it. You can also type right in the picture: click a subtitle, then click it again.
+- **Put every word at the right moment.** The words of the selected subtitle sit above the timeline. Drag one and listen while you do, or press <kbd>H</kbd> when it is spoken, also during playback.
+- **Watch a recording before you cut it.** In Highlights the video plays right away, in full screen (<kbd>F</kbd>) and up to four times as fast. **Preview first** shows you the result before you save.
+
+### Changed
+- Bigger buttons and text and more space in the whole app, same colours. The installer has the same look now
+- Highlights: dragging in the timeline only scrubs and no longer creates moments. <kbd>I</kbd> sets the start, <kbd>O</kbd> the end, and you can still drag the edges of a moment
+
+### Fixed
+- Highlights: the start or end was sometimes off if you pressed <kbd>I</kbd> or <kbd>O</kbd> right after a click
+- Editor: in small windows some buttons below the preview were cut off, for example the one for sound
+- The installer showed too little disk space. GPU2Pass needs about 155 MB
+
 ## [6.7.0] – 2026-12-26
 
 ### Added
@@ -328,6 +344,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.8.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.0
 [6.7.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.7.0
 [6.6.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.6.0
 [6.5.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.5.0

@@ -141,7 +141,7 @@ Rechtsklick auf ein Video, **Teilen …**, dann <kbd>Strg</kbd> + <kbd>V</kbd> i
 
 <img src="images/highlights.webp" alt="Lange Aufnahme mit drei lauten Stellen, die in der Zeitleiste markiert sind" width="100%">
 
-Highlights geht lange Aufnahmen durch und markiert laute und bewegte Stellen. Du behältst oder verwirfst sie und speicherst sie als Clips, gibst sie in die Warteschlange oder baust einen Film im Takt deiner Musik. Oder du lässt das Suchen weg und wählst die Stellen selbst aus. Das alles läuft auf deinem Rechner, ohne Hochladen.
+Highlights spielt deine Aufnahme sofort ab, geht lange durch und markiert laute und bewegte Stellen. Du behältst oder verwirfst sie und speicherst sie als Clips, gibst sie in die Warteschlange oder baust einen Film im Takt deiner Musik. Oder du lässt das Suchen weg und wählst die Stellen selbst aus. Das alles läuft auf deinem Rechner, ohne Hochladen.
 
 Wenn du magst, beschreibt ein kleines KI-Modell auf deinem eigenen PC deine Clips und stellt die besten nach oben. Es ist freiwillig und steckt nicht im Setup: Ein Klick lädt es (3,4 GB), ein Klick entfernt es wieder. Es kann sich irren, deshalb markiert es Vermutungen.
 
@@ -153,7 +153,7 @@ Wie sie schreibt, bestimmst du: eigene Vorschriften, ein anderer Stil für jedes
 
 ### Untertitel von selbst
 
-GPU2Pass schreibt mit, was in deinem Clip gesagt wird, und legt fertige Untertitel darauf, auf Wunsch Wort für Wort, leuchtend oder bewegt und mit einer Farbe für jede Stimme. Reden zwei gleichzeitig, stehen beide da. Einen falsch verstandenen Namen verbesserst du einmal, dann stimmt er überall. Oder du schneidest am Text: Satz markieren, <kbd>Entf</kbd> drücken, und er ist aus dem Film.
+GPU2Pass schreibt mit, was in deinem Clip gesagt wird, und legt fertige Untertitel darauf, auf Wunsch Wort für Wort, leuchtend oder bewegt und mit einer Farbe für jede Stimme. Reden zwei gleichzeitig, stehen beide da. Einen falsch verstandenen Namen verbesserst du einmal, dann stimmt er überall, oder du schreibst direkt im Bild. Oder du schneidest am Text: Satz markieren, <kbd>Entf</kbd> drücken, und er ist aus dem Film.
 
 Die Spracherkennung ist freiwillig, läuft nur auf deinem PC und geht auch ohne Grafikkarte. Ein Klick lädt sie (543 MB), ein Klick entfernt sie wieder. Bei lautem Spielton oder wenn mehrere gleichzeitig reden, verhört sie sich öfter.
 
@@ -250,7 +250,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Clips von diesem Tag aus früheren Monaten und Jahren, zufälliger Clip, alles nacheinander abspielen, Rückblick auf Monat und Jahr
 - Große und doppelte Dateien finden, umbenennen (<kbd>F2</kbd>) und einsortieren mit Rückgängig
 - Laute und bewegte Stellen, eigene Geräusche oder Anzeigen finden, Ladebildschirme herausschneiden
-- Oder die Stellen von Hand wählen, ohne Auswerten
+- Oder die Aufnahme ansehen und Stellen von Hand wählen, mit Vorschau vor dem Speichern
 - Auf Wunsch eine KI auf deinem PC, die Clips Schritt für Schritt beschreibt, sortiert und neue ansieht, während du weg bist
 - Clips von der KI benennen lassen, mit Vorschau und Rückgängig, in deinem Stil und je Spiel anders
 - Mit der KI über deine Clips reden und nachlesen, wie sie auf einen Titel kam
@@ -295,7 +295,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Videos reparieren, Spuren und Untertitel bearbeiten, private Angaben entfernen, in Teile zerlegen
 
 **Editor**
-- Automatische Untertitel in 16 Stilen mit Leuchten und Bewegung, eine Farbe für jede Stimme, mehrere gleichzeitig, mit oder ohne KI, am Text schneiden, Ähs und Pausen entfernen
+- Automatische Untertitel in 16 Stilen mit Leuchten und Bewegung, eine Farbe für jede Stimme, mehrere gleichzeitig, mit oder ohne KI, direkt im Bild schreiben, jedes Wort nach Gehör setzen, am Text schneiden, Ähs und Pausen entfernen
 - Ausgabe mit Turbo in der Qualität, die du wählst
 - Aufschreiben, was in einem Video gesagt wird, als SRT, VTT oder Text
 - Titelvorlagen, Zoomfahrten, Standbild, Tempo ändern
