@@ -2,9 +2,9 @@
 
 [Back to the project page](../README.md) · [Troubleshooting](troubleshooting.md) · [Benchmarks](benchmarks.md)
 
-**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI on your PC](#the-ai-on-your-pc) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
+**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Target size](#target-size) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI on your PC](#the-ai-on-your-pc) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
 
-The bar on the left switches between the workspaces. The start page offers a card for every common job, and you can drop a video straight onto it. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
+The bar on the left switches between the workspaces. The start page shows the three main jobs, Smart 2-Pass, Target size and Editor, with the others below. You can drop a video straight onto a card. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
 
 ## Your first video
 
@@ -23,7 +23,7 @@ The queue also shows a rough estimate for every file, such as *much smaller* or 
 | Job | Use it to |
 |---|---|
 | **Smart 2-Pass** | shrink a video to the quality you choose |
-| **Simple encode** | use a fixed quality, bitrate or file size, or change speed, colour, text and other picture settings |
+| **Simple encode** | use a fixed quality or bitrate, or change speed, colour, text and other picture settings |
 | **Cut only** | cut without re-encoding. It takes seconds, but the start snaps to the keyframe before it |
 | **Audio only** | save the sound as MP3, M4A, Opus, FLAC or WAV |
 | **GIF / WebP** | make a short animated picture |
@@ -37,8 +37,9 @@ With Smart 2-Pass you choose what matters most.
 |---|---|
 | **Quality (VMAF)** | most videos. 93 is the default, 95 is larger and closer to the original, 97 is for archiving |
 | **Percent** | "make it half the size" |
-| **File size** | upload limits |
 | **Bitrate** | devices or platforms with a fixed limit |
+
+Need a certain size in MB, for example for an upload limit? Use [Target size](#target-size).
 
 **Turbo** works with the quality target and handles sources up to 8K. If Turbo can't process a file, GPU2Pass tells you why and leaves it unchanged. Switch Turbo off for the smallest files.
 
@@ -66,6 +67,19 @@ Click a finished file and press **Compare**, or press <kbd>V</kbd>.
 - <kbd>Ctrl</kbd> + <kbd>S</kbd> saves the comparison as a picture
 
 In the difference view, black means identical. Faint outlines along edges are normal for compressed video.
+
+## Target size
+
+For a video that has to fit a limit, for example 10 MB.
+
+1. Open **Target size** in the bar on the left and pick a size: drag the ruler, press one of the marks or type a number.
+2. Drop a video onto it. After a few seconds you see the original on the left and the result on the right.
+3. Press <kbd>Space</kbd> to let both play, scroll to zoom in, and drag the line to compare.
+4. Happy with it? Start. The file stays below the limit.
+
+- Everything is automatic at first. On the right you can choose the format, resolution, frame rate (up to 120 fps), picture, sound and file name yourself.
+- Not enough room for a good picture? Shorten the section, that helps the most.
+- H.264 plays everywhere. HEVC and AV1 look better at the same size, if the other side can play them.
 
 ## Share a clip
 

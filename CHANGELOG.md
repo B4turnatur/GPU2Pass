@@ -2,6 +2,23 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.0.0] – 2026-12-27
+
+### Added
+- **Target size.** A new workspace for one job: make a video fit a limit, for example 10 MB. You see original and result side by side before you start, with a magnifier and in motion. Leave everything automatic, or set the format, resolution, frame rate (up to 120 fps), picture, sound and file name yourself.
+- Links to the new website, [gpu2pass.com](https://www.gpu2pass.com), and a button to buy me a coffee. GPU2Pass stays free, and nothing is locked behind a donation
+
+### Changed
+- **Videos with a size limit look much better.** Four test films kept below 10 MB now reach 89 instead of 78 out of 100 on average (VMAF, RTX 5070 Ti). It takes a little longer, 27 instead of 18 seconds for all four. **Share** for Discord and WhatsApp gets the same improvement.
+- AV1 with Turbo is now saved in 10 bit: about 3 percent smaller at the same quality in twelve test clips, and almost as fast. If you prefer 8 bit, set **10 bit** to **Off** under **Fine-tuning**
+- Smart 2-Pass, Target size and Editor are now the big three on the start page and at the top of the sidebar. Audio moved next to Record
+- **File size** is no longer a target in Shrink, Target size replaces it. Your saved settings and profiles keep working
+
+### Fixed
+- Videos shrunk to a lower resolution could look a little soft
+- Files with a size limit could end up slightly larger than allowed
+- Share: phone videos that were already small enough still contained the place where they were recorded
+
 ## [6.8.2] – 2026-12-27
 
 ### Changed

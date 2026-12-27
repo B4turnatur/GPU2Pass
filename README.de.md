@@ -133,6 +133,10 @@ Ist dein Video schon stark komprimiert, lässt sich wenig sparen. GPU2Pass behä
 
 Nimm den Bildschirm, ein Fenster oder einen Ausschnitt auf, mit PC-Ton und Mikrofon auf getrennten Spuren. Der Replay-Puffer behält die letzten 15 Sekunden bis 10 Minuten. So kannst du einen Moment auch noch sichern, wenn er schon vorbei ist. Ohne dein Zutun wird nichts aufgenommen.
 
+### Auf die Wunschgröße bringen
+
+Sag, wie groß die Datei höchstens werden darf, zum Beispiel 10 MB, und sieh Original und Ergebnis nebeneinander, bevor du startest. Format, Auflösung, Bildrate, Bild und Ton gehen von selbst, oder du stellst sie selbst ein.
+
 ### Clip teilen in zwei Klicks
 
 Rechtsklick auf ein Video, **Teilen …**, dann <kbd>Strg</kbd> + <kbd>V</kbd> in Discord oder WhatsApp. GPU2Pass bringt den Clip unter die Größengrenze und sagt vorher, wie er aussehen wird. Im Spiel erledigt das eine einzige Taste mit deinem letzten Replay. Hochgeladen wird nichts.
@@ -260,7 +264,8 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 **Verkleinern**
 - Nimmt fast jedes Video: MKV, MP4, MOV, AVI, WMV, DVD, DV, MPG, TS, FLV, WebM, ProRes, GIF und viele mehr, bis 8K
 - Alte Aufnahmen von Kamera, DVD und Fernseher ohne Streifen
-- Ziel als Qualität, Prozent, Dateigröße oder Bitrate
+- Ziel als Qualität, Prozent oder Bitrate
+- Wunschgröße: ein Video unter eine Grenze in MB bringen, mit Vergleich vor dem Start
 - Clip für Discord oder WhatsApp teilen, direkt in die Zwischenablage, auch aus dem Windows-Explorer
 - Warteschlange mit Ordnern und Unterordnern, Dateien und ganze Ordner darin verschieben und umbenennen, alles mit Rückgängig
 - Zusammenfassung am Ende, Meilensteine für den gesparten Platz

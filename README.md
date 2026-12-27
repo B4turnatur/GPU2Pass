@@ -133,6 +133,10 @@ If your video is already heavily compressed, there is little to save. GPU2Pass c
 
 Record the screen, a window or a region, with PC sound and microphone on separate tracks. The replay buffer keeps the last 15 seconds to 10 minutes, so you can save a moment after it happened. Nothing is recorded until you start it.
 
+### Hit a target size
+
+Say how big the file may get, for example 10 MB, and see original and result side by side before you start. Format, resolution, frame rate, picture and sound are automatic, or yours to set.
+
 ### Share a clip in two clicks
 
 Right-click a video, press **Share …**, then <kbd>Ctrl</kbd> + <kbd>V</kbd> in Discord or WhatsApp. GPU2Pass makes it fit the size limit and tells you beforehand how it will look. In a game, one key does all of it with your last replay. Nothing is uploaded.
@@ -258,7 +262,8 @@ The test bench shrinks a short part of your video at several quality levels. You
 **Shrinking**
 - Takes almost any video: MKV, MP4, MOV, AVI, WMV, DVD, DV, MPG, TS, FLV, WebM, ProRes, GIF and many more, up to 8K
 - Old recordings from camcorder, DVD and TV without stripes
-- Target by quality, percentage, file size or bitrate
+- Target by quality, percentage or bitrate
+- Target size: fit a video into a limit in MB, with a comparison before you start
 - Share a clip for Discord or WhatsApp, straight to the clipboard, also from Windows Explorer
 - Queue with folders and subfolders, move, copy and rename files and whole folders in it, all with undo
 - Summary when the queue is done, milestones for the space you saved
