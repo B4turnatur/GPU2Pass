@@ -137,7 +137,11 @@ Nimm den Bildschirm, ein Fenster oder einen Ausschnitt auf, mit PC-Ton und Mikro
 
 <img src="images/target-size.webp" alt="Wunschgröße: Ein Video mit 146,7 MB soll 25 MB groß werden. Original und Ergebnis teilen sich das Bild, rechts stehen zwei Fassungen mit ihrer Note." width="100%">
 
-Sag, wie groß die Datei höchstens werden darf, zum Beispiel 10 MB, und sieh Original und Ergebnis nebeneinander, bevor du startest. Format, Auflösung, Bildrate, Bild und Ton gehen von selbst, oder du stellst sie selbst ein.
+Sag, wie groß die Datei höchstens werden darf, zum Beispiel 10 MB, und sieh Original und Ergebnis nebeneinander, bevor du startest. Format, Auflösung, Bildrate, Bild und Ton gehen von selbst, oder du stellst sie selbst ein. Das geht mit einem Clip oder mit einem ganzen Ordner auf einmal.
+
+### Ordner, die sich selbst aufräumen
+
+Wähle den Ordner, in dem deine Aufnahmen landen. Neue Videos darin werden von selbst kleiner, mit eigenen Einstellungen für jeden Ordner. Du siehst alle Videos als Bilder, was fertig ist und was noch offen ist, und ersetzt alle fertigen Originale mit einem Knopf.
 
 ### Clip teilen in zwei Klicks
 
@@ -267,11 +271,12 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Nimmt fast jedes Video: MKV, MP4, MOV, AVI, WMV, DVD, DV, MPG, TS, FLV, WebM, ProRes, GIF und viele mehr, bis 8K
 - Alte Aufnahmen von Kamera, DVD und Fernseher ohne Streifen
 - Ziel als Qualität, Prozent oder Bitrate
-- Wunschgröße: ein Video unter eine Grenze in MB bringen, mit Vergleich vor dem Start
+- Wunschgröße: ein Video oder eine ganze Liste unter eine Grenze in MB bringen, mit Vergleich vor dem Start
 - Clip für Discord oder WhatsApp teilen, direkt in die Zwischenablage, auch aus dem Windows-Explorer
 - Warteschlange mit Ordnern und Unterordnern, Dateien und ganze Ordner darin verschieben und umbenennen, alles mit Rückgängig
 - Zusammenfassung am Ende, Meilensteine für den gesparten Platz
-- Überwachte Ordner mit eigenem Profil, jederzeit Pause
+- Überwachte Ordner mit eigenen Einstellungen, ihren Videos als Bilder und Protokoll. Verpasste Aufnahmen werden nachgeholt
+- Jederzeit Pause
 - Erkennt Videos, die es schon verkleinert hat, auch nach dem Umbenennen
 - Drei Fragen, ein passender Vorschlag
 - Mehrere Fassungen einer Datei in einem Durchgang
@@ -286,6 +291,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - 10 Bit und HDR
 - Schätzung je Video, ob sich das Verkleinern lohnt
 - Original erst ersetzen, wenn genug gespart wurde und die Qualität stimmt
+- Viele Originale mit einem Knopf ersetzen, nach einem Blick auf jedes Paar
 
 **Bild**
 - Zuschneiden von Hand oder per Zahl, drehen, spiegeln, schwarze Ränder erkennen

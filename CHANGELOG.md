@@ -2,6 +2,23 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.1.0] – 2026-12-28
+
+### Added
+- **Watch, a workspace for watched folders.** For every folder you choose Smart 2-Pass, a target size or a profile, which videos count, where the result goes and what happens to the original. Recordings that arrived while GPU2Pass was closed are picked up at the next start.
+- **See what is in a watched folder.** All its videos as pictures, with what is done and what is still open. Play them, compare them, or select several and process them. **Check folder** shows what GPU2Pass has already shrunk.
+- **Target size for many videos at once.** Add videos and whole folders to a list, also straight from the library. You see beforehand whether each one fits and how it will look. Use one size for all, or give single videos their own.
+- **Replace all originals with one button**, in Shrink, Target size and Watch, or only the ones you selected. You first see every video with its old and new size. Anything that doesn't match, such as a cut-out part, is not ticked.
+
+### Changed
+- Watched folders moved from the settings to the new workspace. Your folders are taken over
+- A watched folder can now move originals to another folder or delete them right away. Deleting has to be switched on for each folder and comes with a clear warning
+
+### Fixed
+- Watched folders missed videos that arrived while GPU2Pass was closed
+- Watched folders ignored the minimum size, and their own target folder had no effect when originals were replaced
+- Clip names from the AI could miss the names of other players when the PC was busy
+
 ## [7.0.1] – 2026-12-27
 
 ### Fixed

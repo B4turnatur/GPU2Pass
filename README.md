@@ -137,7 +137,11 @@ Record the screen, a window or a region, with PC sound and microphone on separat
 
 <img src="images/target-size.webp" alt="Target size: a 146.7 MB video is set to 25 MB. Original and result share the picture, two versions with their score are on the right." width="100%">
 
-Say how big the file may get, for example 10 MB, and see original and result side by side before you start. Format, resolution, frame rate, picture and sound are automatic, or yours to set.
+Say how big the file may get, for example 10 MB, and see original and result side by side before you start. Format, resolution, frame rate, picture and sound are automatic, or yours to set. Works for a single clip or for a whole folder at once.
+
+### Let folders take care of themselves
+
+Pick the folder your recordings land in. New videos in it get smaller by themselves, with their own settings for each folder. You see all its videos as pictures, with what is done and what is still open, and replace all finished originals with one button.
 
 ### Share a clip in two clicks
 
@@ -265,11 +269,12 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Takes almost any video: MKV, MP4, MOV, AVI, WMV, DVD, DV, MPG, TS, FLV, WebM, ProRes, GIF and many more, up to 8K
 - Old recordings from camcorder, DVD and TV without stripes
 - Target by quality, percentage or bitrate
-- Target size: fit a video into a limit in MB, with a comparison before you start
+- Target size: fit one video or a whole list into a limit in MB, with a comparison before you start
 - Share a clip for Discord or WhatsApp, straight to the clipboard, also from Windows Explorer
 - Queue with folders and subfolders, move, copy and rename files and whole folders in it, all with undo
 - Summary when the queue is done, milestones for the space you saved
-- Watched folders with their own profile, pause at any time
+- Watched folders with their own settings, their videos as pictures and a log. Recordings you missed are picked up later
+- Pause at any time
 - Recognises videos it has already shrunk, even after renaming
 - Three questions, one fitting suggestion
 - Several versions of a file in one go
@@ -284,6 +289,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 - 10-bit and HDR
 - Estimate for every video whether shrinking is worth it
 - Replace the original only if enough space was saved and the quality is right
+- Replace many originals with one button, after a look at every pair
 
 **Picture**
 - Crop by hand or by numbers, rotate, mirror, detect black bars

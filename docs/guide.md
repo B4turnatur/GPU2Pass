@@ -2,7 +2,7 @@
 
 [Back to the project page](../README.md) · [Troubleshooting](troubleshooting.md) · [Benchmarks](benchmarks.md)
 
-**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Target size](#target-size) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI on your PC](#the-ai-on-your-pc) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
+**On this page:** [First video](#your-first-video) · [Pick a job](#pick-a-job) · [Pick a target](#pick-a-target) · [Check the result](#check-the-result) · [Target size](#target-size) · [Share a clip](#share-a-clip) · [Whole folders](#whole-folders) · [Watch folders](#watch-folders) · [Originals](#keep-or-replace-originals) · [Signature](#signature) · [Editor](#video-editor) · [Audio and formats](#audio-and-formats) · [Tools](#tools) · [Test bench](#test-bench) · [Record](#record) · [Library](#library) · [Highlights](#highlights) · [AI on your PC](#the-ai-on-your-pc) · [AI control](#ai-control) · [Settings and updates](#settings-and-updates) · [Shortcuts](#shortcuts)
 
 The bar on the left switches between the workspaces. The start page shows the three main jobs, Smart 2-Pass, Target size and Editor, with the others below. You can drop a video straight onto a card. The cog at the bottom left opens the settings for the whole app. The question mark at the top right opens the built-in help.
 
@@ -83,6 +83,8 @@ For a video that has to fit a limit, for example 10 MB.
 - Not enough room for a good picture? Shorten the section, that helps the most.
 - H.264 plays everywhere. HEVC and AV1 look better at the same size, if the other side can play them.
 
+**Many videos at once:** Drop several videos or whole folders onto it, or add them with the buttons above the list on the left. Each one shows beforehand how it will look, for example **Looks good**, **Gets blurry** or **Too long for 10 MB**. The size and format apply to **All**. Switch to **Only this one** to give a single video its own. The big button then does them one after the other, and all results end up in the clipboard together.
+
 ## Share a clip
 
 1. Right-click a video and press **Share …**. You can also drop a video onto **For sharing** on the start page.
@@ -107,7 +109,7 @@ For a video that has to fit a limit, for example 10 MB.
 - When the queue is done, a summary shows what you saved. Switch it off under **Settings → Notifications**.
 - <kbd>Del</kbd> only takes files off the list. <kbd>Ctrl</kbd> + <kbd>Del</kbd> puts the file itself into the recycle bin and always asks first. <kbd>Ctrl</kbd> + <kbd>Z</kbd> brings both back.
 - **Settings → Queue** can skip small or already efficient files and decides what happens at the end, for example shutting down the PC.
-- **Settings → Watch folders** adds new videos automatically while the app is open.
+- New recordings can join by themselves, see [Watch folders](#watch-folders).
 - **Settings → Queue → Rules for new files** picks a profile automatically, for example for everything from 1440p up.
 - The **⋯** menu above the queue finds duplicate videos, saves and loads the queue, and starts it at a set time.
 - **This file only** at the top right gives a single file its own settings. It appears as soon as there are two files in the queue.
@@ -116,6 +118,21 @@ For a video that has to fit a limit, for example 10 MB.
 - After a crash or power cut, GPU2Pass offers to carry on at the next start.
 - <kbd>F2</kbd> renames the selected video file itself. It also works in the editor, in Record and in the library. With several files selected, you rename them all with a pattern and a preview.
 - Select several files with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click. The right mouse button shows everything you can do with them.
+
+## Watch folders
+
+For recordings that should get smaller without you doing anything.
+
+1. Open **Watch** in the bar on the left, press **Add folder** and pick the folder your recordings land in. You can also drop it there.
+2. Under **Settings**, choose how: **Smart 2-Pass**, **Target size**, one of your profiles, or **As set** to use what is set in Shrink. **All settings …** opens the rest.
+3. That's it. New videos in it are processed while GPU2Pass is open. What was already there stays as it is.
+
+- **Videos** shows everything in the folder as pictures, with what is done and what is still open. Double-click plays a video, <kbd>V</kbd> compares it with the original. Select several with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click, then process them or replace their originals.
+- **Catch up on missed videos** also takes what arrived while GPU2Pass was closed.
+- You can leave out videos that are too small, too short or have a certain word in their name.
+- **Original afterwards** keeps the original, replaces it, moves it to another folder or deletes it right away.
+- **Check folder** shows what GPU2Pass has already shrunk there and what is still open. **Check all folders** does it for all of them.
+- **Log** lists what was found and processed, and why something was left out.
 
 ## Keep or replace originals
 
@@ -126,8 +143,10 @@ Originals are never touched unless you ask for it. Under **Output** you can set:
 - If the result can't be checked or misses the quality target, the original always stays.
 - **Delete directly, skip recycle bin**. The originals are then gone for good, so the app asks first.
 
+**Many at once:** When two or more videos are done, **Replace … originals** appears next to **Start**. To replace only some, select them in the queue first. Target size has the same button below its list, Watch above the videos. A window first shows every video with its old and new size. Anything that doesn't match is not ticked, such as a cut-out part or an original that has changed since. Until you choose otherwise, the originals go to the recycle bin.
+
 > [!WARNING]
-> Watched folders run without questions, even with direct deletion switched on.
+> Watched folders run without questions. If you switch on **Delete right away** for a folder, its originals are gone for good as soon as the result is done.
 
 ## Signature
 
@@ -267,7 +286,7 @@ By default, GPU2Pass asks you in its own window before it deletes, replaces or o
 
 ## Settings and updates
 
-The cog at the bottom left, or <kbd>Ctrl</kbd> + <kbd>,</kbd>, opens everything that applies to the whole app: language, colours, queue, working hours, notifications, watched folders and updates. Settings for a video stay on the right in Shrink.
+The cog at the bottom left, or <kbd>Ctrl</kbd> + <kbd>,</kbd>, opens everything that applies to the whole app: language, colours, queue, working hours, notifications and updates. Settings for a video stay on the right in Shrink.
 
 **Updates:** GPU2Pass asks GitHub for a new version once a day at most, downloads it, compares the checksum and installs it when you close the app. Your settings, queue and profiles stay. Under **Settings → Updates and about** you can update right away, be told only, or switch the automatic check off.
 
