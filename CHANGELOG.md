@@ -2,6 +2,18 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [6.8.2] – 2026-12-27
+
+### Changed
+- **Films with titles and subtitles export twice as fast with Turbo.** 20 seconds of 1440p60 with animated subtitles now take 3.5 instead of 7.4 seconds, 2.5 minutes take 19 instead of 41 (RTX 5070 Ti). They look the same.
+- Recordings with slightly uneven timing play a little smoother in these films
+
+### Fixed
+- Editor: videos with an odd width or height, for example 853×480, could not be exported in 6.8.1
+- Editor: an animated title with changed colours stopped the export
+- Editor: in rare cases a single frame was off by one
+- Editor: more accurate colours for 4:4:4 and 4:2:2 recordings
+
 ## [6.8.1] – 2026-12-27
 
 ### Changed
@@ -353,6 +365,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[6.8.2]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.2
 [6.8.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.1
 [6.8.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.0
 [6.7.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.7.0
