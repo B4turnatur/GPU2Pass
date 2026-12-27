@@ -19,7 +19,7 @@
 
 GPU2Pass makes big videos small on your NVIDIA graphics card, **without visible loss**. It takes a fraction of the time that 2-pass encoding on the CPU needs, and you see the measured quality of every result. Almost any video file works, from phone clips to old AVI files and DVDs.
 
-<img src="images/shrink.webp" alt="Four videos are encoded one after another. Progress and saved space grow; in the end 378.6 MB became 56.3 MB." width="100%">
+<img src="images/shrink.webp" alt="Four videos are encoded one after another. Progress and saved space grow; in the end 378.6 MB became 51.5 MB." width="100%">
 
 <sub>Four 1440p clips, 379 MB in, 56 MB out. Real recording of the app at normal speed.</sub>
 
@@ -87,9 +87,9 @@ On an RTX 5070 Ti, GPU2Pass reaches about 13× real time at 1080p60, 10× at 144
 
 ## See the difference, or don't
 
-<img src="images/compare.webp" alt="A slider moves across the enlarged picture. Left the original with 98.2 MB, right the result with 18.3 MB. No difference is visible." width="100%">
+<img src="images/compare.webp" alt="A slider moves across the enlarged picture. Left the original with 98.2 MB, right the result with 17.1 MB. No difference is visible." width="100%">
 
-The built-in comparison shows original and result frame by frame. Left 98.2 MB, right 18.3 MB. If you don't trust your eyes, switch to the difference view: everything black is identical.
+The built-in comparison shows original and result frame by frame. Left 98.2 MB, right 17.1 MB. If you don't trust your eyes, switch to the difference view: everything black is identical.
 
 ## Why not just encode normally?
 
@@ -125,7 +125,7 @@ If your video is already heavily compressed, there is little to save. GPU2Pass c
 
 ## Features
 
-<img src="images/start.webp" alt="Start page with eight ways to begin, from shrinking a video to finding the best moments" width="100%">
+<img src="images/start.webp" alt="Start page with Smart 2-Pass, Target size and Editor as large cards, more jobs and recent videos below" width="100%">
 
 ### Record your screen
 
@@ -135,6 +135,8 @@ Record the screen, a window or a region, with PC sound and microphone on separat
 
 ### Hit a target size
 
+<img src="images/target-size.webp" alt="Target size: a 146.7 MB video is set to 25 MB. Original and result share the picture, two versions with their score are on the right." width="100%">
+
 Say how big the file may get, for example 10 MB, and see original and result side by side before you start. Format, resolution, frame rate, picture and sound are automatic, or yours to set.
 
 ### Share a clip in two clicks
@@ -143,7 +145,7 @@ Right-click a video, press **Share …**, then <kbd>Ctrl</kbd> + <kbd>V</kbd> in
 
 ### Find the best moments
 
-<img src="images/highlights.webp" alt="A long recording with three loud moments marked on the timeline" width="100%">
+<img src="images/highlights.webp" alt="A long recording with two loud moments marked on the timeline" width="100%">
 
 Highlights plays your recording right away, goes through long ones and marks loud and lively moments. Keep or discard each one, then save them as clips, put them in the queue or build a film cut to the beat of your music. Or skip the search and pick the moments yourself. All of this happens on your computer, without uploads.
 
@@ -212,7 +214,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 </tr>
 <tr>
 <td width="50%"><img src="images/difference.webp" alt="Almost black difference picture" width="100%"></td>
-<td width="50%"><img src="images/history.webp" alt="History with four finished files and 322.3 MB saved" width="100%"></td>
+<td width="50%"><img src="images/history.webp" alt="History with four finished files and 327.1 MB saved" width="100%"></td>
 </tr>
 <tr>
 <td align="center"><sub>Difference view: black means identical</sub></td>

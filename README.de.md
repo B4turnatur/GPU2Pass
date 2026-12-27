@@ -19,7 +19,7 @@
 
 GPU2Pass macht große Videos auf deiner NVIDIA-Grafikkarte klein, **ohne sichtbaren Verlust**. Es braucht nur einen Bruchteil der Zeit von 2-Pass auf der CPU, und zu jedem Ergebnis siehst du die gemessene Qualität. Fast jede Videodatei geht, vom Handyclip bis zu alten AVI-Dateien und DVDs.
 
-<img src="images/shrink.webp" alt="Vier Videos laufen nacheinander durch, Fortschritt und gesparte Größe wachsen. Am Ende sind aus 378,6 MB 56,3 MB geworden." width="100%">
+<img src="images/shrink.webp" alt="Vier Videos laufen nacheinander durch, Fortschritt und gesparte Größe wachsen. Am Ende sind aus 378,6 MB 51,5 MB geworden." width="100%">
 
 <sub>Vier Clips in 1440p, 379 MB rein, 56 MB raus. Echte Aufnahme des Programms in normalem Tempo.</sub>
 
@@ -87,9 +87,9 @@ Auf einer RTX 5070 Ti schafft GPU2Pass rund 13-fache Echtzeit bei 1080p60, 10-fa
 
 ## Sieh den Unterschied, oder auch nicht
 
-<img src="images/compare.webp" alt="Ein Schieber fährt über das vergrößerte Bild. Links das Original mit 98,2 MB, rechts das Ergebnis mit 18,3 MB. Ein Unterschied ist nicht zu sehen." width="100%">
+<img src="images/compare.webp" alt="Ein Schieber fährt über das vergrößerte Bild. Links das Original mit 98,2 MB, rechts das Ergebnis mit 17,1 MB. Ein Unterschied ist nicht zu sehen." width="100%">
 
-Der eingebaute Vergleich zeigt Original und Ergebnis Bild für Bild. Links 98,2 MB, rechts 18,3 MB. Traust du deinen Augen nicht, schalte auf die Differenz um: Was schwarz ist, ist gleich.
+Der eingebaute Vergleich zeigt Original und Ergebnis Bild für Bild. Links 98,2 MB, rechts 17,1 MB. Traust du deinen Augen nicht, schalte auf die Differenz um: Was schwarz ist, ist gleich.
 
 ## Warum nicht einfach normal encodieren?
 
@@ -125,7 +125,7 @@ Ist dein Video schon stark komprimiert, lässt sich wenig sparen. GPU2Pass behä
 
 ## Funktionen
 
-<img src="images/start.webp" alt="Startseite mit acht Wegen, vom Verkleinern eines Videos bis zu den besten Momenten" width="100%">
+<img src="images/start.webp" alt="Startseite mit Smart 2-Pass, Wunschgröße und Editor als große Karten, darunter weitere Aufgaben und zuletzt benutzte Videos" width="100%">
 
 ### Bildschirm aufnehmen
 
@@ -135,6 +135,8 @@ Nimm den Bildschirm, ein Fenster oder einen Ausschnitt auf, mit PC-Ton und Mikro
 
 ### Auf die Wunschgröße bringen
 
+<img src="images/target-size.webp" alt="Wunschgröße: Ein Video mit 146,7 MB soll 25 MB groß werden. Original und Ergebnis teilen sich das Bild, rechts stehen zwei Fassungen mit ihrer Note." width="100%">
+
 Sag, wie groß die Datei höchstens werden darf, zum Beispiel 10 MB, und sieh Original und Ergebnis nebeneinander, bevor du startest. Format, Auflösung, Bildrate, Bild und Ton gehen von selbst, oder du stellst sie selbst ein.
 
 ### Clip teilen in zwei Klicks
@@ -143,7 +145,7 @@ Rechtsklick auf ein Video, **Teilen …**, dann <kbd>Strg</kbd> + <kbd>V</kbd> i
 
 ### Die besten Momente finden
 
-<img src="images/highlights.webp" alt="Lange Aufnahme mit drei lauten Stellen, die in der Zeitleiste markiert sind" width="100%">
+<img src="images/highlights.webp" alt="Lange Aufnahme mit zwei lauten Stellen, die in der Zeitleiste markiert sind" width="100%">
 
 Highlights spielt deine Aufnahme sofort ab, geht lange durch und markiert laute und bewegte Stellen. Du behältst oder verwirfst sie und speicherst sie als Clips, gibst sie in die Warteschlange oder baust einen Film im Takt deiner Musik. Oder du lässt das Suchen weg und wählst die Stellen selbst aus. Das alles läuft auf deinem Rechner, ohne Hochladen.
 
@@ -214,7 +216,7 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 </tr>
 <tr>
 <td width="50%"><img src="images/difference.webp" alt="Fast schwarzes Differenzbild" width="100%"></td>
-<td width="50%"><img src="images/history.webp" alt="Verlauf mit vier fertigen Dateien und 322,3 MB Ersparnis" width="100%"></td>
+<td width="50%"><img src="images/history.webp" alt="Verlauf mit vier fertigen Dateien und 327,1 MB Ersparnis" width="100%"></td>
 </tr>
 <tr>
 <td align="center"><sub>Differenz: Schwarz heißt gleich</sub></td>

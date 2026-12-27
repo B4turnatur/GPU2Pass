@@ -72,6 +72,8 @@ In the difference view, black means identical. Faint outlines along edges are no
 
 For a video that has to fit a limit, for example 10 MB.
 
+<img src="../images/target-size.webp" alt="Target size with the picture split between original and result, the timeline and the size ruler below" width="100%">
+
 1. Open **Target size** in the bar on the left and pick a size: drag the ruler, press one of the marks or type a number.
 2. Drop a video onto it. After a few seconds you see the original on the left and the result on the right.
 3. Press <kbd>Space</kbd> to let both play, scroll to zoom in, and drag the line to compare.
