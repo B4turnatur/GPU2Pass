@@ -4,7 +4,7 @@ title: "Card report: "
 body:
   - type: markdown
     attributes:
-      value: "So far only an RTX 5070 Ti has been tested. Every report from another card helps, also when everything works. The app can do most of it for you: Test bench → Test graphics card, then paste the text below."
+      value: "Every report about a card helps, also when everything works. The app can do most of it for you: Test bench → Test graphics card, then paste the text below."
   - type: input
     id: gpu
     attributes:

@@ -31,14 +31,14 @@ GPU2Pass macht große Videos auf deiner NVIDIA-Grafikkarte klein, **ohne sichtba
 
 GPU2Pass ist kostenlos und läuft unter Windows 10 und 11 (64 Bit) mit NVIDIA-Treiber 610 oder neuer.
 
-| Grafikkarte | AV1 | HEVC | H.264 | Stand |
+| Grafikkarte | AV1 | HEVC | H.264 | Hinweis |
 |---|:-:|:-:|:-:|---|
-| GeForce RTX 50 | ✅ | ✅ | ✅ | RTX 5070 Ti getestet |
-| GeForce RTX 40 | ✅ | ✅ | ✅ | noch nicht getestet |
-| GeForce RTX 30, RTX 20, GTX 16 | – | ✅ | ✅ | noch nicht getestet |
+| GeForce RTX 50 | ✅ | ✅ | ✅ | RTX 5050 bis 5090 |
+| GeForce RTX 40 | ✅ | ✅ | ✅ | RTX 4050 bis 4090 |
+| GeForce RTX 30, RTX 20, GTX 16 | – | ✅ | ✅ | GTX 1650 bis RTX 3090 Ti |
 | GeForce GTX 10 und älter | – | – | – | kein Treiber 610 verfügbar |
 
-Du hast eine Karte, die noch nicht getestet ist? Ein kurzer [Bericht](../../issues/new?template=graphics-card.yml) hilft sehr, auch wenn alles klappt.
+Wie läuft es auf deiner Karte? Ein kurzer [Bericht](../../issues/new?template=graphics-card.yml) hilft sehr, auch wenn alles klappt.
 
 > [!NOTE]
 > Das Setup ist noch nicht signiert, deshalb warnt Windows möglicherweise. Die Prüfsumme steht auf der [Release-Seite](https://github.com/B4turnatur/GPU2Pass/releases/latest), und [so vergleichst du sie](docs/troubleshooting.md#installing) (Englisch).
