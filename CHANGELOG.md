@@ -2,6 +2,12 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.0.1] – 2026-12-27
+
+### Fixed
+- **Target size and Share could not compare some videos.** The side-by-side pictures were missing, and the result could look worse than necessary. In our test this happened with 3 of 7 clips, now with none
+- Target size: one tab had the wrong name in English
+
 ## [7.0.0] – 2026-12-27
 
 ### Added
