@@ -97,14 +97,14 @@ Der eingebaute Vergleich zeigt Original und Ergebnis Bild für Bild. Links 98,2 
 
 Alle drei Verfahren liefen auf derselben Grafikkarte mit demselben AV1-Encoder.
 
-<img src="images/comparison-de.png" alt="Bei gleicher Dateigröße liegen mit fester Bitrate 41 Sekunden unter VMAF 90, mit fester Qualitätsstufe 13, mit GPU2Pass keine. Ohne schwache Sekunde braucht feste Bitrate 381 MB, GPU2Pass 215 MB, das Original hatte 1.208 MB." width="100%">
+<img src="images/comparison-de.png" alt="Bei gleicher Dateigröße liegen mit fester Bitrate 41 Sekunden unter VMAF 90, mit fester Qualitätsstufe 13, mit GPU2Pass keine. Ohne schwache Sekunde braucht feste Bitrate 377 MB, GPU2Pass 215 MB, das Original hatte 1.204 MB." width="100%">
 
 | Verfahren | Größe | Zeit | VMAF im Schnitt | Schwächste Sekunde | Sekunden unter 90 |
 |---|--:|--:|--:|--:|--:|
 | **GPU2Pass Turbo, Ziel 93** | **215 MB** | **13,2 s** | 93,7 | 90,2 | **0** |
-| Feste Qualitätsstufe (CQ 38,5) | 228 MB | 51,7 s | 94,3 | 87,1 | 13 |
-| Feste Bitrate (VBR) | 222 MB | 51,5 s | 92,9 | 80,8 | 41 |
-| Feste Bitrate, 1,75-mal so hoch | 381 MB | 51,4 s | **96,8** | **90,5** | **0** |
+| Feste Qualitätsstufe (CQ 38,5) | 224 MB | 51,7 s | 94,3 | 87,1 | 13 |
+| Feste Bitrate (VBR) | 218 MB | 51,5 s | 92,9 | 80,8 | 41 |
+| Feste Bitrate, 1,75-mal so hoch | 377 MB | 51,4 s | **96,8** | **90,5** | **0** |
 
 Im Durchschnitt liegt die feste Qualitätsstufe sogar leicht vorn. Sie lässt aber 13 Sekunden übrig, die sichtbar schwächer sind, GPU2Pass keine.
 

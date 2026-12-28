@@ -31,15 +31,16 @@ All methods used the same graphics card and the same AV1 encoder.
 | Method | Size | Time | Average VMAF | Weakest second | Seconds below 90 |
 |---|--:|--:|--:|--:|--:|
 | **GPU2Pass Turbo, target 93** | **215 MB** | **13.2 s** | 93.7 | 90.2 | **0** |
-| Fixed quality level (CQ 38.5) | 228 MB | 51.7 s | 94.3 | 87.1 | 13 |
-| Fixed bitrate (VBR) | 222 MB | 51.5 s | 92.9 | 80.8 | 41 |
-| Fixed bitrate, 1.5× as high | 329 MB | 51.4 s | 96.0 | 88.5 | 8 |
-| Fixed bitrate, 1.75× as high | 381 MB | 51.4 s | **96.8** | **90.5** | **0** |
+| Fixed quality level (CQ 38.5) | 224 MB | 51.7 s | 94.3 | 87.1 | 13 |
+| Fixed bitrate (VBR) | 218 MB | 51.5 s | 92.9 | 80.8 | 41 |
+| Fixed bitrate, 1.5× as high | 325 MB | 51.4 s | 96.0 | 88.5 | 8 |
+| Fixed bitrate, 1.75× as high | 377 MB | 51.4 s | **96.8** | **90.5** | **0** |
 
 **Method**
 - Source: a mixed game recording, H.264, 2560×1440, 60 fps, 162 seconds, 62 Mbit/s, 9,743 frames
 - Measured in December 2026 with GPU2Pass 7.1.0 (Turbo, AV1, 10 bit). The other two methods ran in 8 bit.
 - Fixed quality and fixed bitrate ran with the most thorough encoder preset (P7). Faster presets take less time.
+- File sizes are the picture track only, without sound.
 
 **Limits:** This is one clip. With a very uniform recording the gap was much smaller in an older test: fixed bitrate needed about 19% more space for similar weak spots.
 

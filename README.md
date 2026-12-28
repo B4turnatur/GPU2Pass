@@ -97,14 +97,14 @@ The built-in comparison shows original and result frame by frame. Left 98.2 MB, 
 
 All three methods ran on the same graphics card with the same AV1 encoder.
 
-<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 381 MB, GPU2Pass 215 MB; the original was 1,208 MB." width="100%">
+<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 377 MB, GPU2Pass 215 MB; the original was 1,204 MB." width="100%">
 
 | Method | Size | Time | Average VMAF | Weakest second | Seconds below 90 |
 |---|--:|--:|--:|--:|--:|
 | **GPU2Pass Turbo, target 93** | **215 MB** | **13.2 s** | 93.7 | 90.2 | **0** |
-| Fixed quality level (CQ 38.5) | 228 MB | 51.7 s | 94.3 | 87.1 | 13 |
-| Fixed bitrate (VBR) | 222 MB | 51.5 s | 92.9 | 80.8 | 41 |
-| Fixed bitrate, 1.75× as high | 381 MB | 51.4 s | **96.8** | **90.5** | **0** |
+| Fixed quality level (CQ 38.5) | 224 MB | 51.7 s | 94.3 | 87.1 | 13 |
+| Fixed bitrate (VBR) | 218 MB | 51.5 s | 92.9 | 80.8 | 41 |
+| Fixed bitrate, 1.75× as high | 377 MB | 51.4 s | **96.8** | **90.5** | **0** |
 
 On average, the fixed quality level is even slightly ahead. But it leaves 13 seconds that look noticeably weaker, GPU2Pass leaves none.
 
