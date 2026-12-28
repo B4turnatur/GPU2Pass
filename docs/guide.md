@@ -72,7 +72,7 @@ In the difference view, black means identical. Faint outlines along edges are no
 
 For a video that has to fit a limit, for example 10 MB.
 
-<img src="../images/target-size.webp" alt="Target size with the picture split between original and result, the timeline and the size ruler below" width="100%">
+<img src="../images/target-size.webp" alt="Target size with a list of four videos, the picture split between original and result, the timeline and the size ruler below" width="100%">
 
 1. Open **Target size** in the bar on the left and pick a size: drag the ruler, press one of the marks or type a number.
 2. Drop a video onto it. After a few seconds you see the original on the left and the result on the right.
@@ -122,6 +122,8 @@ For a video that has to fit a limit, for example 10 MB.
 ## Watch folders
 
 For recordings that should get smaller without you doing anything.
+
+<img src="../images/watch.webp" alt="Watch with the videos of a folder as pictures, four are done, thirteen are still open" width="100%">
 
 1. Open **Watch** in the bar on the left, press **Add folder** and pick the folder your recordings land in. You can also drop it there.
 2. Under **Settings**, choose how: **Smart 2-Pass**, **Target size**, one of your profiles, or **As set** to use what is set in Shrink. **All settings …** opens the rest.

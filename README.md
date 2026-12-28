@@ -21,7 +21,7 @@ GPU2Pass makes big videos small on your NVIDIA graphics card, **without visible 
 
 <img src="images/shrink.webp" alt="Four videos are encoded one after another. Progress and saved space grow; in the end 378.6 MB became 51.5 MB." width="100%">
 
-<sub>Four 1440p clips, 379 MB in, 56 MB out. Real recording of the app at normal speed.</sub>
+<sub>Four 1440p clips, 379 MB in, 51 MB out. Real recording of the app at normal speed.</sub>
 
 ## Get started
 
@@ -66,22 +66,22 @@ Old AVI files, DVDs, camcorder footage or huge ProRes files from editing: drag t
 
 ## Much faster than the CPU
 
-<img src="images/speed.webp" alt="Race between 2-pass encoding on the CPU and GPU2Pass for 60 seconds of 1440p60 video. HEVC 149.9 against 6.9 seconds, AV1 114.5 against 7.6, H.264 33.1 against 8.0." width="100%">
+<img src="images/speed.webp" alt="Race between 2-pass encoding on the CPU and GPU2Pass for 60 seconds of 1440p60 video. HEVC 149.9 against 6.3 seconds, AV1 114.6 against 7.1, H.264 33.1 against 7.1." width="100%">
 
 Quality comparable to 2-pass encoding on the CPU in a fraction of the time, and the weak spots are better protected:
 
 | 60 s of 1440p60 | Time | File size | Average VMAF | Weakest second | Seconds below 90 |
 |---|--:|--:|--:|--:|--:|
-| **GPU2Pass, HEVC** | **6.9 s** | 123.6 MB | **94.4** | **91.3** | **0** |
-| x265 medium, 2-pass | 149.9 s | **115.8 MB** | 93.7 | 86.2 | 7 |
-| **GPU2Pass, AV1** | **7.6 s** | **94.2 MB** | 93.8 | **90.2** | **0** |
-| SVT-AV1 preset 6, 2-pass | 114.5 s | 95.9 MB | **94.4** | 86.8 | 7 |
-| **GPU2Pass, H.264** | **8.0 s** | 151.1 MB | 94.4 | **91.9** | **0** |
-| x264 medium, 2-pass | 33.1 s | **149.9 MB** | **94.6** | 89.3 | 2 |
+| **GPU2Pass, HEVC** | **6.3 s** | 117.9 MB | **94.4** | **91.3** | **0** |
+| x265 medium, 2-pass | 149.9 s | **110.4 MB** | 93.7 | 86.2 | 7 |
+| **GPU2Pass, AV1** | **7.1 s** | **86.8 MB** | 93.7 | **90.2** | **0** |
+| SVT-AV1 preset 6, 2-pass | 114.6 s | 91.4 MB | **94.4** | 86.8 | 7 |
+| **GPU2Pass, H.264** | **7.1 s** | 144.1 MB | 94.4 | **91.9** | **0** |
+| x264 medium, 2-pass | 33.1 s | **143.0 MB** | **94.6** | 89.3 | 2 |
 
 <sub>One clip, RTX 5070 Ti against Ryzen 9 9950X. [How this was measured](docs/benchmarks.md#gpu2pass-and-2-pass-encoding-on-the-cpu)</sub>
 
-On an RTX 5070 Ti, GPU2Pass reaches about 13× real time at 1080p60, 10× at 1440p60 and 5× to 7× at 4K60 ([all figures](docs/benchmarks.md#speed-by-resolution)).
+On an RTX 5070 Ti, GPU2Pass reaches 12× to 14× real time at 1080p60 and 1440p60, and 6× to 7× at 4K60 ([all figures](docs/benchmarks.md#speed-by-resolution)).
 
 [VMAF](https://github.com/Netflix/vmaf) is a measurement method by Netflix. It estimates how good a picture looks to people, on a scale up to 100.
 
@@ -95,14 +95,14 @@ The built-in comparison shows original and result frame by frame. Left 98.2 MB, 
 
 All three methods ran on the same graphics card with the same AV1 encoder.
 
-<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 381 MB, GPU2Pass 226 MB; the original was 1,208 MB." width="100%">
+<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 381 MB, GPU2Pass 215 MB; the original was 1,208 MB." width="100%">
 
 | Method | Size | Time | Average VMAF | Weakest second | Seconds below 90 |
 |---|--:|--:|--:|--:|--:|
-| **GPU2Pass Turbo, target 93** | 226 MB | **14.6 s** | 93.7 | **90.2** | **0** |
-| Fixed quality level (CQ 38.5) | 228 MB | 51.7 s | **94.3** | 87.1 | 13 |
-| Fixed bitrate (VBR) | **222 MB** | 51.5 s | 92.9 | 80.8 | 41 |
-| Fixed bitrate, 1.75× as high | 381 MB | 51.4 s | 96.8 | 90.5 | 0 |
+| **GPU2Pass Turbo, target 93** | **215 MB** | **13.2 s** | 93.7 | 90.2 | **0** |
+| Fixed quality level (CQ 38.5) | 228 MB | 51.7 s | 94.3 | 87.1 | 13 |
+| Fixed bitrate (VBR) | 222 MB | 51.5 s | 92.9 | 80.8 | 41 |
+| Fixed bitrate, 1.75× as high | 381 MB | 51.4 s | **96.8** | **90.5** | **0** |
 
 On average, the fixed quality level is even slightly ahead. But it leaves 13 seconds that look noticeably weaker, GPU2Pass leaves none.
 
@@ -123,6 +123,27 @@ If your video is already heavily compressed, there is little to save. GPU2Pass c
 
 <sub>As of December 2026. "–" means: not described in the tool's documentation. Something out of date? Please open an issue.</sub>
 
+### Who gets the best picture below 10 MB?
+
+Discord and many others stop at 10 MB. Every program got the same four free films and had to bring each one below that limit. In every format, GPU2Pass kept the best picture. Only programs that gave up more of it were faster.
+
+| Four films below 10 MB | Time | Average VMAF | Weakest second | Made it |
+|---|--:|--:|--:|--:|
+| **GPU2Pass, AV1** | 37.2 s | **92.6** | **81.3** | 4 of 4 |
+| **GPU2Pass, HEVC** | 30.2 s | 91.2 | 78.5 | 4 of 4 |
+| Video Shrink, CPU, AV1 | 45.2 s | 91.1 | 75.3 | 4 of 4 |
+| **GPU2Pass, H.264** | 30.0 s | 89.4 | 74.9 | 4 of 4 |
+| Video Shrink, GPU H.265 | 40.1 s | 87.2 | 55.9 | 4 of 4 |
+| CompressO, GPU, H.264 | 34.1 s | 87.2 | 65.8 | 4 of 4 |
+| Video Shrink, GPU, H.264 | 21.0 s | 86.7 | 56.6 | 4 of 4 |
+| HandBrake, Social preset, H.264 | 29.2 s | 84.5 | 64.3 | 4 of 4 |
+| FFmpeg, 2-pass, H.264 | 29.7 s | 82.5 | 49.0 | 4 of 4 |
+| FFmpeg, GPU, H.264 | 15.6 s | 81.9 | 43.1 | 3 of 4 |
+| HandBrake, by hand, H.264 | 49.0 s | 81.7 | 48.2 | 4 of 4 |
+| CompressO, CPU, H.264 | 57.7 s | 81.5 | 50.0 | 4 of 4 |
+
+<sub>Time for all four films together, RTX 5070 Ti and Ryzen 9 9950X. [How this was measured](docs/benchmarks.md#against-other-programs-below-10-mb), with more comparisons</sub>
+
 ## Features
 
 <img src="images/start.webp" alt="Start page with Smart 2-Pass, Target size and Editor as large cards, more jobs and recent videos below" width="100%">
@@ -135,11 +156,13 @@ Record the screen, a window or a region, with PC sound and microphone on separat
 
 ### Hit a target size
 
-<img src="images/target-size.webp" alt="Target size: a 146.7 MB video is set to 25 MB. Original and result share the picture, two versions with their score are on the right." width="100%">
+<img src="images/target-size.webp" alt="Target size: four videos on the left are each set to 10 MB. Original and result share the picture, the score of 94 is on the right." width="100%">
 
 Say how big the file may get, for example 10 MB, and see original and result side by side before you start. Format, resolution, frame rate, picture and sound are automatic, or yours to set. Works for a single clip or for a whole folder at once.
 
 ### Let folders take care of themselves
+
+<img src="images/watch.webp" alt="A watched folder with 17 videos as pictures, four are done and up to 89 percent smaller" width="100%">
 
 Pick the folder your recordings land in. New videos in it get smaller by themselves, with their own settings for each folder. You see all its videos as pictures, with what is done and what is still open, and replace all finished originals with one button.
 
