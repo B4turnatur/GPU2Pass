@@ -127,21 +127,21 @@ If your video is already heavily compressed, there is little to save. GPU2Pass c
 
 ### Who gets the best picture below 10 MB?
 
-Discord and many others stop at 10 MB. Every program got the same four free films and had to bring each one below that limit. In every format, GPU2Pass kept the best picture. Only programs that gave up more of it were faster.
+Discord and many others stop at 10 MB. Every program got the same four free films and had to bring each one below that limit. In H.264 and HEVC, GPU2Pass kept the best picture on average. With AV1, Video Shrink on the CPU is almost level. Only programs that gave up more of it were faster.
 
 | Four films below 10 MB | Time | Average VMAF | Weakest second | Made it |
 |---|--:|--:|--:|--:|
 | **GPU2Pass, AV1** | 37.2 s | **92.6** | **81.3** | 4 of 4 |
+| Video Shrink, CPU, AV1 | 45.2 s | 92.3 | 77.8 | 4 of 4 |
 | **GPU2Pass, HEVC** | 30.2 s | 91.2 | 78.5 | 4 of 4 |
-| Video Shrink, CPU, AV1 | 45.2 s | 91.1 | 75.3 | 4 of 4 |
 | **GPU2Pass, H.264** | 30.0 s | 89.4 | 74.9 | 4 of 4 |
-| Video Shrink, GPU H.265 | 40.1 s | 87.2 | 55.9 | 4 of 4 |
-| CompressO, GPU, H.264 | 34.1 s | 87.2 | 65.8 | 4 of 4 |
-| Video Shrink, GPU, H.264 | 21.0 s | 86.7 | 56.6 | 4 of 4 |
-| HandBrake, Social preset, H.264 | 29.2 s | 84.5 | 64.3 | 4 of 4 |
+| Video Shrink, GPU H.265 | 40.1 s | 88.2 | 58.8 | 4 of 4 |
+| Video Shrink, GPU, H.264 | 21.0 s | 87.7 | 60.1 | 4 of 4 |
+| CompressO, GPU, H.264 | 34.1 s | 87.2 | 65.7 | 4 of 4 |
+| HandBrake, Social preset, H.264 | 29.2 s | 85.6 | 64.3 | 4 of 4 |
+| HandBrake, by hand, H.264 | 49.0 s | 82.7 | 48.2 | 4 of 4 |
 | FFmpeg, 2-pass, H.264 | 29.7 s | 82.5 | 49.0 | 4 of 4 |
 | FFmpeg, GPU, H.264 | 15.6 s | 81.9 | 43.1 | 3 of 4 |
-| HandBrake, by hand, H.264 | 49.0 s | 81.7 | 48.2 | 4 of 4 |
 | CompressO, CPU, H.264 | 57.7 s | 81.5 | 50.0 | 4 of 4 |
 
 <sub>Time for all four films together, RTX 5070 Ti and Ryzen 9 9950X. [How this was measured](docs/benchmarks.md#against-other-programs-below-10-mb), with more comparisons</sub>

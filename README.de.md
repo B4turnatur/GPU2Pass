@@ -127,21 +127,21 @@ Ist dein Video schon stark komprimiert, lässt sich wenig sparen. GPU2Pass behä
 
 ### Wer hat unter 10 MB das beste Bild?
 
-Bei Discord und vielen anderen ist bei 10 MB Schluss. Jedes Programm bekam dieselben vier freien Filme und musste jeden unter diese Grenze bringen. In jedem Format hatte GPU2Pass das beste Bild. Schneller waren nur Programme, die beim Bild mehr abgeben.
+Bei Discord und vielen anderen ist bei 10 MB Schluss. Jedes Programm bekam dieselben vier freien Filme und musste jeden unter diese Grenze bringen. In H.264 und HEVC hatte GPU2Pass im Schnitt das beste Bild. Mit AV1 ist Video Shrink auf dem Prozessor fast gleichauf. Schneller waren nur Programme, die beim Bild mehr abgeben.
 
 | Vier Filme unter 10 MB | Zeit | VMAF im Schnitt | Schwächste Sekunde | Geschafft |
 |---|--:|--:|--:|--:|
 | **GPU2Pass, AV1** | 37,2 s | **92,6** | **81,3** | 4 von 4 |
+| Video Shrink, CPU, AV1 | 45,2 s | 92,3 | 77,8 | 4 von 4 |
 | **GPU2Pass, HEVC** | 30,2 s | 91,2 | 78,5 | 4 von 4 |
-| Video Shrink, CPU, AV1 | 45,2 s | 91,1 | 75,3 | 4 von 4 |
 | **GPU2Pass, H.264** | 30,0 s | 89,4 | 74,9 | 4 von 4 |
-| Video Shrink, GPU H.265 | 40,1 s | 87,2 | 55,9 | 4 von 4 |
-| CompressO, GPU, H.264 | 34,1 s | 87,2 | 65,8 | 4 von 4 |
-| Video Shrink, GPU, H.264 | 21,0 s | 86,7 | 56,6 | 4 von 4 |
-| HandBrake, Vorgabe Social, H.264 | 29,2 s | 84,5 | 64,3 | 4 von 4 |
+| Video Shrink, GPU H.265 | 40,1 s | 88,2 | 58,8 | 4 von 4 |
+| Video Shrink, GPU, H.264 | 21,0 s | 87,7 | 60,1 | 4 von 4 |
+| CompressO, GPU, H.264 | 34,1 s | 87,2 | 65,7 | 4 von 4 |
+| HandBrake, Vorgabe Social, H.264 | 29,2 s | 85,6 | 64,3 | 4 von 4 |
+| HandBrake, von Hand, H.264 | 49,0 s | 82,7 | 48,2 | 4 von 4 |
 | FFmpeg, 2-Pass, H.264 | 29,7 s | 82,5 | 49,0 | 4 von 4 |
 | FFmpeg, GPU, H.264 | 15,6 s | 81,9 | 43,1 | 3 von 4 |
-| HandBrake, von Hand, H.264 | 49,0 s | 81,7 | 48,2 | 4 von 4 |
 | CompressO, CPU, H.264 | 57,7 s | 81,5 | 50,0 | 4 von 4 |
 
 <sub>Zeit für alle vier Filme zusammen, RTX 5070 Ti und Ryzen 9 9950X. [Wie gemessen wurde](docs/benchmarks.md#against-other-programs-below-10-mb), mit weiteren Vergleichen (Englisch)</sub>
