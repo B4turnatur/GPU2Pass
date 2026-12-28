@@ -11,6 +11,8 @@
 
 <a href="https://github.com/B4turnatur/GPU2Pass/releases/latest/download/GPU2Pass-Setup.exe"><img src="https://img.shields.io/badge/Download%20f%C3%BCr%20Windows-a8e85a?style=for-the-badge" alt="Download für Windows" height="38"></a>
 
+**[www.gpu2pass.com](https://www.gpu2pass.com/de/)**
+
 [English](README.md) · **Deutsch**
 
 [Loslegen](#loslegen) · [Formate](#fast-jedes-video-geht) · [Tempo](#viel-schneller-als-die-cpu) · [Funktionen](#funktionen) · [Anleitung (Englisch)](docs/guide.md) · [Fragen](#fragen)
@@ -393,6 +395,7 @@ GPU2Pass ist zurzeit nicht quelloffen. Eine Veröffentlichung ist für später g
 
 ## Hilfe und Rückmeldung
 
+- [Webseite](https://www.gpu2pass.com/de/): Blindtest machen, ein Video in 3D drehen und schätzen, was deine eigenen Videos wiegen würden
 - [Anleitung](docs/guide.md): jeder Schritt vom ersten Video bis zu ganzen Ordnern (Englisch)
 - [Problemlösung](docs/troubleshooting.md): Meldungen und was dagegen hilft (Englisch)
 - [Änderungen](CHANGELOG.md): was neu ist (Englisch)

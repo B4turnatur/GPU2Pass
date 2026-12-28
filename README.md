@@ -11,6 +11,8 @@
 
 <a href="https://github.com/B4turnatur/GPU2Pass/releases/latest/download/GPU2Pass-Setup.exe"><img src="https://img.shields.io/badge/Download%20for%20Windows-a8e85a?style=for-the-badge" alt="Download for Windows" height="38"></a>
 
+**[www.gpu2pass.com](https://www.gpu2pass.com)**
+
 **English** · [Deutsch](README.de.md)
 
 [Get started](#get-started) · [Formats](#almost-any-video-works) · [Speed](#much-faster-than-the-cpu) · [Features](#features) · [Guide](docs/guide.md) · [Questions](#questions)
@@ -391,6 +393,7 @@ GPU2Pass is not open source at the moment. A release is planned for later, witho
 
 ## Help and feedback
 
+- [Website](https://www.gpu2pass.com): try the blind test, turn a video in 3D and estimate what your own videos would weigh
 - [User guide](docs/guide.md): every step from the first video to whole folders
 - [Troubleshooting](docs/troubleshooting.md): messages and what to do about them
 - [Changelog](CHANGELOG.md): what is new
