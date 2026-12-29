@@ -126,7 +126,7 @@ For a video that has to fit a limit, for example 10 MB.
 
 For recordings that should get smaller without you doing anything.
 
-<img src="../images/watch.webp" alt="Watch with the videos of a folder as pictures, four are done, thirteen are still open" width="100%">
+<img src="../images/watch.webp" alt="Watch with the videos of a folder as pictures, four are done, thirteen are still open. The subfolders on the left show their own numbers" width="100%">
 
 1. Open **Watch** in the bar on the left, press **Add folder** and pick the folder your recordings land in. You can also drop it there.
 2. Under **Settings**, choose how: **Smart 2-Pass**, **Target size**, one of your profiles, or **As set** to use what is set in Shrink. **All settings …** opens the rest.

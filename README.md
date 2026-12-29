@@ -164,7 +164,7 @@ Say how big the file may get, for example 10 MB, and see original and result sid
 
 ### Let folders take care of themselves
 
-<img src="images/watch.webp" alt="A watched folder with 17 videos as pictures, four are done and up to 89 percent smaller" width="100%">
+<img src="images/watch.webp" alt="A watched folder with 17 videos as pictures, four are done and up to 89 percent smaller. On the left, every subfolder shows what is done and what is still open" width="100%">
 
 Pick the folder your recordings land in. New videos in it get smaller by themselves, with their own settings for each folder. You see all its videos as pictures, with what is done and what is still open, and replace all finished originals with one button.
 

@@ -16,6 +16,8 @@ The value must match the SHA-256 on the release page. If it doesn't, delete the 
 
 **The update didn't work.** Your current version is still there, nothing was mixed up. Usually GPU2Pass was still open in a second window. Close it and try again, or run the new installer by hand. If the app says that this copy can't update itself, it was not installed with the installer.
 
+**The update stays at 0 %.** The installer waits until the old version has closed completely, for up to 90 seconds. After that it tells you what is in the way.
+
 ## Graphics card
 
 | Message | What to do |
@@ -39,6 +41,12 @@ The value must match the SHA-256 on the release page. If it doesn't, delete the 
 **The original was not replaced.** GPU2Pass keeps the original whenever the result could not be checked, missed the quality target or didn't save enough. The reason is shown with the result.
 
 **It says the file already exists.** Under **Output**, choose what should happen: number the files, skip or overwrite them, or change the name suffix.
+
+**A finished video counts as not done.** If the result wasn't smaller, GPU2Pass kept the original, and that stays open. If the signature is missing, right-click the video in the library and choose **Sign …**.
+
+**Signing videos takes long.** For videos without a reserved place for the signature, GPU2Pass writes a new copy and compares it with the old file, so nothing gets lost. On a network drive all of that goes through the network, which can take a minute or more per GB. You can cancel at any time, signed videos stay signed and the others stay unchanged.
+
+**GPU2Pass refuses to sign an MKV file.** This happens in 7.3.0 with MKV files made from NVIDIA recordings. The file stays unchanged. We are working on it.
 
 **The cut starts too early.** *Cut only* copies the video, so it can only start at a keyframe. Use *Smart 2-Pass* or *Simple encode* for a cut on the exact frame.
 

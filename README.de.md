@@ -164,7 +164,7 @@ Sag, wie groß die Datei höchstens werden darf, zum Beispiel 10 MB, und sieh Or
 
 ### Ordner, die sich selbst aufräumen
 
-<img src="images/watch.webp" alt="Ein überwachter Ordner mit 17 Videos als Bildern, vier sind fertig und bis zu 89 Prozent kleiner" width="100%">
+<img src="images/watch.webp" alt="Ein überwachter Ordner mit 17 Videos als Bildern, vier sind fertig und bis zu 89 Prozent kleiner. Links steht bei jedem Unterordner, was fertig und was noch offen ist" width="100%">
 
 Wähle den Ordner, in dem deine Aufnahmen landen. Neue Videos darin werden von selbst kleiner, mit eigenen Einstellungen für jeden Ordner. Du siehst alle Videos als Bilder, was fertig ist und was noch offen ist, und ersetzt alle fertigen Originale mit einem Knopf.
 
@@ -400,7 +400,7 @@ GPU2Pass ist zurzeit nicht quelloffen. Eine Veröffentlichung ist für später g
 - [Webseite](https://www.gpu2pass.com/de/): Blindtest machen, ein Video in 3D drehen und schätzen, was deine eigenen Videos wiegen würden
 - [Anleitung](docs/guide.md): jeder Schritt vom ersten Video bis zu ganzen Ordnern (Englisch)
 - [Problemlösung](docs/troubleshooting.md): Meldungen und was dagegen hilft (Englisch)
-- [Änderungen](CHANGELOG.md): was neu ist (Englisch)
+- [Änderungen](https://github.com/B4turnatur/GPU2Pass/releases): was neu ist, ab 7.3.0 auch auf Deutsch. [Alle Versionen](CHANGELOG.md) auf Englisch
 - [Issue schreiben](../../issues/new/choose): Fehler, Ideen und Berichte zu deiner Grafikkarte, gern auf Deutsch
 
 ## Lizenz
