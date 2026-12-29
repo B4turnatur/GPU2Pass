@@ -301,8 +301,10 @@ Der Prüfstand verkleinert ein kurzes Stück deines Videos in mehreren Stufen. D
 - Warteschlange mit Ordnern und Unterordnern, Dateien und ganze Ordner darin verschieben und umbenennen, alles mit Rückgängig
 - Zusammenfassung am Ende, Meilensteine für den gesparten Platz
 - Überwachte Ordner mit eigenen Einstellungen, ihren Videos als Bilder und Protokoll. Verpasste Aufnahmen werden nachgeholt
+- Je Unterordner sehen, was fertig und was noch offen ist, einzelne ausschließen
+- Nach einem Neustart gleich bereit, auch mit vielen Videos auf einem Netzlaufwerk
 - Jederzeit Pause
-- Erkennt Videos, die es schon verkleinert hat, auch nach dem Umbenennen
+- Erkennt Videos, die es schon verkleinert hat, auch nach dem Umbenennen. Du kannst Videos auch selbst als erledigt markieren
 - Drei Fragen, ein passender Vorschlag
 - Mehrere Fassungen einer Datei in einem Durchgang
 - Nur nachts arbeiten, Pause bei Spiel, Akku oder heißer Karte

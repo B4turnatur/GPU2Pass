@@ -299,8 +299,10 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Queue with folders and subfolders, move, copy and rename files and whole folders in it, all with undo
 - Summary when the queue is done, milestones for the space you saved
 - Watched folders with their own settings, their videos as pictures and a log. Recordings you missed are picked up later
+- See for every subfolder what is done and what is still open, exclude single ones
+- Ready right after a restart, even with many videos on a network drive
 - Pause at any time
-- Recognises videos it has already shrunk, even after renaming
+- Recognises videos it has already shrunk, even after renaming. You can also mark videos as done yourself
 - Three questions, one fitting suggestion
 - Several versions of a file in one go
 - Work only at night, pause for games, on battery or when the card gets hot

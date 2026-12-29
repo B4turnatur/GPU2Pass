@@ -2,6 +2,20 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.3.0] – 2026-12-29
+
+### Added
+- **Subfolders in Watch.** Expand a watched folder and see for every subfolder how much is done and how much is still open. Click one to see only its videos. You can exclude single subfolders, videos in them are not touched
+- **Sign videos yourself.** In the library, mark single videos, a folder or everything as done with **Sign …**, also with a right-click in Watch. If a video is not demonstrably from GPU2Pass, it gets its own badge, **By hand**, which you can remove again. Picture and sound stay exactly the same
+- **Measure quality with VMAF or SSIMULACRA 2.** VMAF remains the default. SSIMULACRA 2 is stricter: fast games come out about twice as big at its default target. You find it in Smart 2-Pass under the more advanced settings. It needs Turbo, HDR videos are still measured with VMAF
+
+### Changed
+- **Ready much faster after a restart, especially on a network drive.** Shrink and Watch now only read new and changed videos. In our test with 200 videos on a NAS, that took 0.4 instead of 11 seconds. If you close GPU2Pass halfway through, it carries on from there. After the update, your videos are read once more
+- **The library goes through large folders almost three times as fast.** In our test on a NAS with thousands of videos and folders, it took 9 instead of 25 seconds
+
+### Fixed
+- If another program, such as a virus scanner, held on to the finished file, the video could end up without a signature and later count as not done. Sometimes the result was even lost. GPU2Pass now waits and tells you if something is missing. Affected videos are recognized
+
 ## [7.2.2] – 2026-12-29
 
 ### Changed

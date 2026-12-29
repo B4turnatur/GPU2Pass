@@ -39,6 +39,8 @@ With Smart 2-Pass you choose what matters most.
 | **Percent** | "make it half the size" |
 | **Bitrate** | devices or platforms with a fixed limit |
 
+Quality is measured with VMAF. If you trust SSIMULACRA 2 more, switch to it with **Measure quality with** in the advanced settings of Smart 2-Pass. It has its own scale, 60 is the default. It is stricter, so fast games get much larger. It works with Turbo and SDR videos.
+
 Need a certain size in MB, for example for an upload limit? Use [Target size](#target-size).
 
 **Turbo** works with the quality target and handles sources up to 8K. If Turbo can't process a file, GPU2Pass tells you why and leaves it unchanged. Switch Turbo off for the smallest files.
@@ -131,6 +133,7 @@ For recordings that should get smaller without you doing anything.
 3. That's it. New videos in it are processed while GPU2Pass is open. What was already there stays as it is.
 
 - **Videos** shows everything in the folder as pictures, with what is done and what is still open. Double-click plays a video, <kbd>V</kbd> compares it with the original. Select several with <kbd>Ctrl</kbd> or <kbd>Shift</kbd> and click, then process them or replace their originals.
+- **Subfolders:** the arrow next to a folder shows its subfolders, each with what is done and what is still open. Click one to see only its videos. Right-click, **Exclude** leaves a subfolder alone.
 - **Catch up on missed videos** also takes what arrived while GPU2Pass was closed.
 - You can leave out videos that are too small, too short or have a certain word in their name.
 - **Original afterwards** keeps the original, replaces it, moves it to another folder or deletes it right away.
@@ -157,6 +160,7 @@ Finished videos carry a small signature, so GPU2Pass recognises them later, even
 
 - It holds the version, date, format, quality and the size before, never names or paths.
 - Switch it off under **Output → More about the output**.
+- **Sign videos yourself:** in the library, right-click one or more videos and choose **Sign …**. Right-click a folder on the left for everything in it, or use **⋯ → Sign all videos …**. Videos that are not demonstrably from GPU2Pass get the badge **By hand** and count as done, so whole folders and Watch skip them. Don't sign originals you still want to shrink. **File … → Remove signature** takes the badge away again.
 - For older videos, press <kbd>Ctrl</kbd> + <kbd>K</kbd> and search for **Sign existing videos**. Picture and sound stay exactly the same.
 - It prevents mix-ups. It is not proof against deliberate forgery.
 
