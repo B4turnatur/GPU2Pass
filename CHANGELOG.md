@@ -2,6 +2,11 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.2.2] – 2026-12-29
+
+### Changed
+- **The speed display shows the current speed.** It used to show the average since the start of the video, so on long videos the number kept climbing for minutes. Now it shows the last ten seconds, and you see right away when something really slows down. The speed curve under System load follows it
+
 ## [7.2.1] – 2026-12-29
 
 ### Fixed
@@ -422,6 +427,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[7.2.2]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.2
 [7.2.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.1
 [7.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.0
 [7.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.1.0
