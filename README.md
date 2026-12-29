@@ -68,22 +68,22 @@ Old AVI files, DVDs, camcorder footage or huge ProRes files from editing: drag t
 
 ## Much faster than the CPU
 
-<img src="images/speed.webp" alt="Race between 2-pass encoding on the CPU and GPU2Pass for 60 seconds of 1440p60 video. HEVC 149.9 against 6.3 seconds, AV1 114.6 against 7.1, H.264 33.1 against 7.1." width="100%">
+<img src="images/speed.webp" alt="Race between 2-pass encoding on the CPU and GPU2Pass for 60 seconds of 1440p60 video. HEVC 149.9 against 5.3 seconds, AV1 114.6 against 6.3, H.264 33.1 against 6.1." width="100%">
 
 Quality comparable to 2-pass encoding on the CPU in a fraction of the time, and the weak spots are better protected:
 
 | 60 s of 1440p60 | Time | File size | Average VMAF | Weakest second | Seconds below 90 |
 |---|--:|--:|--:|--:|--:|
-| **GPU2Pass, HEVC** | **6.3 s** | 117.9 MB | **94.4** | **91.3** | **0** |
+| **GPU2Pass, HEVC** | **5.3 s** | 112.8 MB | **94.0** | **90.7** | **0** |
 | x265 medium, 2-pass | 149.9 s | **110.4 MB** | 93.7 | 86.2 | 7 |
-| **GPU2Pass, AV1** | **7.1 s** | **86.8 MB** | 93.7 | **90.2** | **0** |
+| **GPU2Pass, AV1** | **6.3 s** | **84.7 MB** | 93.4 | **91.0** | **0** |
 | SVT-AV1 preset 6, 2-pass | 114.6 s | 91.4 MB | **94.4** | 86.8 | 7 |
-| **GPU2Pass, H.264** | **7.1 s** | 144.1 MB | 94.4 | **91.9** | **0** |
-| x264 medium, 2-pass | 33.1 s | **143.0 MB** | **94.6** | 89.3 | 2 |
+| **GPU2Pass, H.264** | **6.1 s** | **138.5 MB** | 94.0 | **90.4** | **0** |
+| x264 medium, 2-pass | 33.1 s | 143.0 MB | **94.6** | 89.3 | 2 |
 
 <sub>One clip, RTX 5070 Ti against Ryzen 9 9950X. [How this was measured](docs/benchmarks.md#gpu2pass-and-2-pass-encoding-on-the-cpu)</sub>
 
-On an RTX 5070 Ti, GPU2Pass reaches 12× to 14× real time at 1080p60 and 1440p60, and 6× to 7× at 4K60 ([all figures](docs/benchmarks.md#speed-by-resolution)).
+On an RTX 5070 Ti, GPU2Pass reaches 12× to 16× real time at 1080p60 and 1440p60, and 6× to 8× at 4K60 ([all figures](docs/benchmarks.md#speed-by-resolution)).
 
 [VMAF](https://github.com/Netflix/vmaf) is a measurement method by Netflix. It estimates how good a picture looks to people, on a scale up to 100.
 
@@ -97,14 +97,14 @@ The built-in comparison shows original and result frame by frame. Left 98.2 MB, 
 
 All three methods ran on the same graphics card with the same AV1 encoder.
 
-<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 377 MB, GPU2Pass 215 MB; the original was 1,204 MB." width="100%">
+<img src="images/comparison.png" alt="At equal file size, fixed bitrate leaves 41 seconds below VMAF 90, fixed quality 13, GPU2Pass none. With no weak second, fixed bitrate needs 377 MB, GPU2Pass 213 MB; the original was 1,204 MB." width="100%">
 
 | Method | Size | Time | Average VMAF | Weakest second | Seconds below 90 |
 |---|--:|--:|--:|--:|--:|
-| **GPU2Pass Turbo, target 93** | **215 MB** | **13.2 s** | 93.7 | 90.2 | **0** |
+| **GPU2Pass Turbo, target 93** | **213 MB** | **13.9 s** | 93.6 | **91.0** | **0** |
 | Fixed quality level (CQ 38.5) | 224 MB | 51.7 s | 94.3 | 87.1 | 13 |
 | Fixed bitrate (VBR) | 218 MB | 51.5 s | 92.9 | 80.8 | 41 |
-| Fixed bitrate, 1.75× as high | 377 MB | 51.4 s | **96.8** | **90.5** | **0** |
+| Fixed bitrate, 1.75× as high | 377 MB | 51.4 s | **96.8** | 90.5 | **0** |
 
 On average, the fixed quality level is even slightly ahead. But it leaves 13 seconds that look noticeably weaker, GPU2Pass leaves none.
 
@@ -131,10 +131,10 @@ Discord and many others stop at 10 MB. Every program got the same four free film
 
 | Four films below 10 MB | Time | Average VMAF | Weakest second | Made it |
 |---|--:|--:|--:|--:|
-| **GPU2Pass, AV1** | 37.2 s | **92.6** | **81.3** | 4 of 4 |
+| **GPU2Pass, AV1** | 38.4 s | **92.6** | **81.2** | 4 of 4 |
 | Video Shrink, CPU, AV1 | 45.2 s | 92.3 | 77.8 | 4 of 4 |
-| **GPU2Pass, HEVC** | 30.2 s | 91.2 | 78.5 | 4 of 4 |
-| **GPU2Pass, H.264** | 30.0 s | 89.4 | 74.9 | 4 of 4 |
+| **GPU2Pass, HEVC** | 31.1 s | 91.2 | 78.5 | 4 of 4 |
+| **GPU2Pass, H.264** | 30.6 s | 89.4 | 74.9 | 4 of 4 |
 | Video Shrink, GPU H.265 | 40.1 s | 88.2 | 58.8 | 4 of 4 |
 | Video Shrink, GPU, H.264 | 21.0 s | 87.7 | 60.1 | 4 of 4 |
 | CompressO, GPU, H.264 | 34.1 s | 87.2 | 65.7 | 4 of 4 |

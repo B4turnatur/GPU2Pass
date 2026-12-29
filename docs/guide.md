@@ -108,6 +108,7 @@ For a video that has to fit a limit, for example 10 MB.
 - **Rename folder …** and **Move folder to …** in a folder's right-click menu change the folder on your drive, with everything in it. This works across drives too: the old folder goes only after everything has been copied and compared.
 - When the queue is done, a summary shows what you saved. Switch it off under **Settings → Notifications**.
 - <kbd>Del</kbd> only takes files off the list. <kbd>Ctrl</kbd> + <kbd>Del</kbd> puts the file itself into the recycle bin and always asks first. <kbd>Ctrl</kbd> + <kbd>Z</kbd> brings both back.
+- **Work ahead:** while one video finishes, the next ones already start. Videos of up to five minutes even start before you click **Start**, as soon as they are in the list. Your originals are not touched before that, and GPU2Pass waits while a game runs in full screen or the PC is on battery. Switch it off under **Settings → Queue**.
 - **Settings → Queue** can skip small or already efficient files and decides what happens at the end, for example shutting down the PC.
 - New recordings can join by themselves, see [Watch folders](#watch-folders).
 - **Settings → Queue → Rules for new files** picks a profile automatically, for example for everything from 1440p up.

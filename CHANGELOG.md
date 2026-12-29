@@ -2,6 +2,17 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.2.0] – 2026-12-29
+
+### Added
+- **Short videos start before you do.** GPU2Pass begins with videos of up to five minutes as soon as they are in the list. When you click **Start**, they are often already done. Your originals are not touched before that. GPU2Pass waits while a game runs in full screen and on battery power. You can turn this off in Settings, Queue, **Work ahead**
+- A help article about it, and a clearer description of the **Archive** profile: only about half the loss of the default, almost as fast, and files about 1.7 times as big
+
+### Changed
+- **Lists of short clips finish two to three times as fast.** Twelve clips of 5 seconds now take 6.4 instead of 20.4 seconds, nine clips of 15 seconds take 12.0 instead of 25.7 (1440p60 to AV1, RTX 5070 Ti). Size and quality stay practically the same
+- **Single short videos take about a fifth less time.** Long 1440p videos take about as long as before
+- **More even quality.** The weakest second of a video now looks better in most of our tests. Added up, files stay as small as before, a single short clip can come out a few percent smaller or larger
+
 ## [7.1.0] – 2026-12-28
 
 ### Added
@@ -405,6 +416,10 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[7.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.0
+[7.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.1.0
+[7.0.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.0.1
+[7.0.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.0.0
 [6.8.2]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.2
 [6.8.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.1
 [6.8.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v6.8.0
