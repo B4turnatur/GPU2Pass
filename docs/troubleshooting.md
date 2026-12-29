@@ -44,9 +44,9 @@ The value must match the SHA-256 on the release page. If it doesn't, delete the 
 
 **A finished video counts as not done.** If the result wasn't smaller, GPU2Pass kept the original, and that stays open. If the signature is missing, right-click the video in the library and choose **Sign …**.
 
-**Signing videos takes long.** For videos without a reserved place for the signature, GPU2Pass writes a new copy and compares it with the old file, so nothing gets lost. On a network drive all of that goes through the network, which can take a minute or more per GB. You can cancel at any time, signed videos stay signed and the others stay unchanged.
+**Signing videos takes long.** Update to 7.4.0 or newer, there it takes about a second or less per video, on a network drive too. Only a few unusual files still have to be copied first, GPU2Pass does that by itself.
 
-**GPU2Pass refuses to sign an MKV file.** This happens in 7.3.0 with MKV files made from NVIDIA recordings. The file stays unchanged. We are working on it.
+**GPU2Pass refuses to sign an NVIDIA recording.** This happened up to 7.3.0. The file stayed unchanged. Update to 7.4.0 or newer and sign it again.
 
 **The cut starts too early.** *Cut only* copies the video, so it can only start at a keyframe. Use *Smart 2-Pass* or *Simple encode* for a cut on the exact frame.
 

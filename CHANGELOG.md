@@ -2,6 +2,25 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.4.0] – 2026-12-29
+
+### Added
+- **Files and folders work the same everywhere.** Shrink, Target size, the editor, Watch and the library now share the same folders, right-click menus and keys. Whatever you can do with a file or folder in one place, you can do in the others
+- **Folders with subfolders in Target size and the editor.** Expand and collapse them, search, sort, and filter by open, finished or failed
+- **Drag files onto a folder** to move them, hold Ctrl to copy. Ctrl+Z brings moved and deleted files back
+- **More in the right-click menu of a folder:** watch it, add it to the library, rename or move it, create a subfolder, paste files, sign everything inside
+- A search box in Watch, and a help article about files and folders
+
+### Changed
+- **Signing is instant.** GPU2Pass no longer rewrites the video, picture and sound stay untouched. In our test with a 563 MB recording on a NAS, it took half a second instead of 30. Several videos are signed at the same time
+- **Remove signature** now leaves such a video exactly as it was before you signed it
+- If the power or the network fails while a video is being signed, GPU2Pass puts the file right by itself the next time it starts
+
+### Fixed
+- NVIDIA recordings could not be signed. GPU2Pass copied them completely first and then refused
+- After a restart, videos in Target size could keep showing "ffmpeg hasn't been found yet"
+- A moved or renamed file now appears in its new folder right away
+
 ## [7.3.0] – 2026-12-29
 
 ### Added
@@ -441,6 +460,8 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[7.4.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.4.0
+[7.3.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.3.0
 [7.2.2]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.2
 [7.2.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.1
 [7.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.0
