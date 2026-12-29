@@ -2,6 +2,12 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.2.1] – 2026-12-29
+
+### Fixed
+- **Long lists no longer slow down.** In 7.2.0, a little graphics memory stayed in use after every video. After a few dozen videos the card could be full, and everything became several times slower
+- If you start a game in the middle of a long list, GPU2Pass adapts to the remaining graphics memory within a few minutes. 7.2.0 only checked at the beginning
+
 ## [7.2.0] – 2026-12-29
 
 ### Added
@@ -416,6 +422,7 @@ First public version.
 - Live view of graphics card and encoder load
 - English and German interface
 
+[7.2.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.1
 [7.2.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.2.0
 [7.1.0]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.1.0
 [7.0.1]: https://github.com/B4turnatur/GPU2Pass/releases/tag/v7.0.1
