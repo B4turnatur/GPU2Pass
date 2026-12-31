@@ -54,6 +54,8 @@ The value must match the SHA-256 on the release page. If it doesn't, delete the 
 
 **HDR files are larger than expected.** VMAF rates HDR too high, so GPU2Pass aims higher for HDR videos to be on the safe side.
 
+**Turkish sentences are missing from the text.** **Detect automatically** does not recognise Turkish. Choose **Turkish**, or **Several languages** if you also speak others in the same video (7.5.0 or newer). For a video that is already written down, click **Transcribe again** at the bottom of the window.
+
 **WebP, stabilisation, text overlays or burned-in subtitles are missing.** They need a full ffmpeg on your computer, in `C:\ffmpeg\bin` or in the PATH. Titles in the editor work without it.
 
 ## Reporting a bug

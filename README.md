@@ -333,7 +333,7 @@ The test bench shrinks a short part of your video at several quality levels. You
 - Repair videos, edit tracks and subtitles, remove private details, split into parts
 
 **Editor**
-- Automatic subtitles in 16 looks with glow and motion, a colour for every voice, several at once, with or without AI, type right in the picture, set every word by ear, edit by text, cut out ums and pauses
+- Automatic subtitles in 16 looks with glow and motion, a colour for every voice, several languages in one video, several people at once, with or without AI, type right in the picture, set every word by ear, edit by text, cut out ums and pauses
 - Fast export with Turbo at the quality you choose
 - Write down what is said in a video, save it as SRT, VTT or text
 - Title templates, slow zoom and pan, freeze frame, speed changes

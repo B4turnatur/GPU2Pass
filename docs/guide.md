@@ -39,7 +39,9 @@ With Smart 2-Pass you choose what matters most.
 | **Percent** | "make it half the size" |
 | **Bitrate** | devices or platforms with a fixed limit |
 
-Quality is measured with VMAF. If you trust SSIMULACRA 2 more, switch to it with **Measure quality with** in the advanced settings of Smart 2-Pass. It has its own scale, 60 is the default. It is stricter, so fast games get much larger. It works with Turbo and SDR videos.
+Quality is measured with VMAF. If you trust SSIMULACRA 2 more, switch to it with **Measure quality with** in the advanced settings of Smart 2-Pass. It has its own scale, 60 is the default. It is stricter, so fast games get much larger. It works with Turbo and SDR videos. **CVVDP** is the third choice: it also looks at colour and flicker and works with HDR too. Its scale goes up to 10, and 9.55, the default, gives files about as large as VMAF 93.
+
+**Nicer calm scenes** gives calm pictures more quality and fast motion a little less. The file stays about the same size. It is off by default, compare both on one of your own clips.
 
 Need a certain size in MB, for example for an upload limit? Use [Target size](#target-size).
 
@@ -184,7 +186,8 @@ Right-click a clip to **cut out silence** or **split at scenes**. The project me
 - **Word timing:** the words of the selected subtitle sit above the timeline. Drag one and you hear what is said there, hold <kbd>Shift</kbd> for fine steps. Or go to the right spot and press <kbd>H</kbd>. During playback, press <kbd>H</kbd> once for every word.
 - **Replace** corrects a word in all subtitles at once.
 - With the AI installed, **Improve with AI** decides whether it checks unclear words. **AI text** below the list does it afterwards, for all subtitles or only the selected ones, and also brings back the text without AI. What you rewrote yourself stays.
-- **Language:** GPU2Pass recognises the common ones by itself. Pick Turkish, Russian, Ukrainian, Czech, Hungarian, Romanian or a Nordic language by hand, it then asks for a second download (584 MB).
+- **Language:** GPU2Pass recognises the common ones by itself. Pick Turkish, Russian, Ukrainian, Czech, Hungarian, Romanian or a Nordic language by hand, it then asks for a second download (37 MB for Turkish, 584 MB for the others).
+- **Several languages in one video:** choose **Several languages** and tap the ones that occur, for example German, English and Turkish. Every sentence is written in its own language. It works best when a sentence ends before the language changes. To make it the default everywhere, set it under **AI → Speech recognition**.
 - The buttons above the list change the name and colour of a speaker or merge two. If a line belongs to someone else, click it and change the speaker on its card.
 - Dotted words under **Write down what is said…** were not clear. Click one, correct it and press <kbd>Enter</kbd>. Names and game terms go under **AI → Speech recognition → Your own words**. If the AI is installed, it has already checked unclear words: a star marks what it changed, **Bring back the first text** undoes it.
 - A microphone on its own track is always recognised as you. Similar voices can be mixed up.

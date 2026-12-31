@@ -2,6 +2,19 @@
 
 All public versions of GPU2Pass. Downloads and checksums are on the [release page](https://github.com/B4turnatur/GPU2Pass/releases).
 
+## [7.5.0] – 2026-12-31
+
+### Added
+- **Several languages in one video.** Do you switch between German, Turkish and English while you play? Choose **Several languages** under **Spoken language** and tap the ones that occur. Every sentence is written in its own language, in the text and in automatic subtitles. In our test with mixed clips, 16 to 19 out of 100 words were wrong. Before, it was 46 to 48, because Turkish was missing completely
+- **Measure quality with CVVDP.** A third choice next to VMAF and SSIMULACRA 2, developed at the University of Cambridge. It also looks at colour and flicker and works with HDR videos. You find it in the advanced settings of Smart 2-Pass, it needs Turbo. VMAF remains the default
+- **Nicer calm scenes.** A new switch in Smart 2-Pass: calm pictures look better, fast motion gets a little less, and the file stays about the same size. It is off by default. In our blind tests it did not help with every video, so try it on your own clips
+
+### Changed
+- **Turkish is understood better,** especially with game sound: 20 instead of 28 out of 100 words were wrong in our test. The download for it is only 37 MB, before it was 584 MB. If you already have the old one, GPU2Pass asks once whether you want to switch
+
+### Fixed
+- Turkish subtitles in styles with capital letters, such as Shorts, now use the right letters (İ instead of I)
+
 ## [7.4.0] – 2026-12-29
 
 ### Added
